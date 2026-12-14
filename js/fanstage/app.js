@@ -1480,8 +1480,10 @@
     $('btnImpBack').onclick = () => setImportStep(Math.max(1, state.imp.step - 1));
     $('btnImpNext').onclick = () => { renderImportStep3(); setImportStep(3); };
     $('btnImpGen').onclick = applyImport;
+    $('btnSampleShowcase').onclick = () => fillImportSample('showcase');
     $('btnSampleDsl').onclick = () => fillImportSample('dsl');
     $('btnSamplePlain').onclick = () => fillImportSample('plain');
+    if ($('btnShowcase')) $('btnShowcase').onclick = () => loadSample('showcase');
     $$('input[name="impmode"]').forEach((r) => r.onchange = () => {
       const mode = currentModeRadio().value;
       $('modeDsl').classList.toggle('on', mode === 'dsl');
@@ -1556,14 +1558,17 @@
   /* ================= 示例 / 启动 ================= */
   function loadSample(mode) {
     const S = globalThis.FANSTAGE_SAMPLES || {};
-    const text = mode === 'plain' ? S.plain : S.dsl;
+    const key = mode === 'plain' ? 'plain' : (mode === 'showcase' ? 'showcase' : 'dsl');
+    const parseMode = key === 'plain' ? 'plain' : 'dsl';
+    const text = S[key];
     if (!text) { say('示例未加载'); return; }
     // 直接走导入流程的最终态：省一步点击
-    const res = analyzeText(text, mode, { autofill: true, bridge: true });
-    state.title = res.parsed.meta.title || (mode === 'plain' ? '归航（示例）' : '雨夜的重逢');
-    state.meta.author = res.parsed.meta.author || (mode === 'plain' ? '阿溯' : '二创');
+    const res = analyzeText(text, parseMode, { autofill: true, bridge: true });
+    const dfltTitle = key === 'plain' ? '归航（示例）' : (key === 'showcase' ? '全特效与口型检阅（67特效 + Live2D口型）' : '雨夜的重逢');
+    state.title = res.parsed.meta.title || dfltTitle;
+    state.meta.author = res.parsed.meta.author || (key === 'plain' ? '阿溯' : '二创');
     state.source = text;
-    state.mode = mode;
+    state.mode = parseMode;
     state.parsed = res.parsed;
     state.scenes = res.scenes;
     state.rows = res.rows;
@@ -1572,19 +1577,21 @@
     recompute();
     refreshAll();
     selectRow(firstTextRow(state.rows, 0));
-    say('已载入示例（' + (mode === 'dsl' ? 'DSL' : '纯文本') + '）：' + state.title);
+    say('已载入示例（' + (parseMode === 'dsl' ? 'DSL' : '纯文本') + '）：' + state.title);
   }
 
   /** 导入弹层里的「载入示例」：只填文本 + 切模式，不立刻替换当前项目。 */
   function fillImportSample(mode) {
     const S = globalThis.FANSTAGE_SAMPLES || {};
-    const text = mode === 'plain' ? S.plain : S.dsl;
+    const key = mode === 'plain' ? 'plain' : (mode === 'showcase' ? 'showcase' : 'dsl');
+    const parseMode = key === 'plain' ? 'plain' : 'dsl';
+    const text = S[key];
     if (!text) { say('示例未加载'); return; }
     $('impText').value = text;
-    $$('input[name="impmode"]').forEach((r) => { r.checked = r.value === mode; });
-    $('modeDsl').classList.toggle('on', mode === 'dsl');
-    $('modePlain').classList.toggle('on', mode === 'plain');
-    say('已填入示例（' + (mode === 'dsl' ? 'DSL' : '纯文本') + '），点「解析文本」继续');
+    $$('input[name="impmode"]').forEach((r) => { r.checked = r.value === parseMode; });
+    $('modeDsl').classList.toggle('on', parseMode === 'dsl');
+    $('modePlain').classList.toggle('on', parseMode === 'plain');
+    say('已填入示例（' + (parseMode === 'dsl' ? 'DSL' : '纯文本') + '），点「解析文本」继续');
   }
 
   async function boot() {
@@ -1623,7 +1630,7 @@
         const raw = localStorage.getItem(LS_KEY);
         if (raw) { loadProjectData(JSON.parse(raw)); restored = true; }
       } catch (_) { /* 草稿损坏就当没有 */ }
-      if (!restored) loadSample('dsl');
+      if (!restored) loadSample('showcase');
       setStatus('素材 ' + data.counts.backgrounds + ' 背景 / ' + data.counts.characters + ' 角色 / ' + data.counts.bgm + ' 曲 / ' + data.counts.se + ' 音效');
     } catch (e) {
       console.error(e);

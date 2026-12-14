@@ -39,6 +39,7 @@
       <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 8V1M3 4l3-3 3 3M1 8v2.5h10V8" stroke="currentColor" stroke-width="1.1"/></svg>
       导入文本
     </button>
+    <button class="fs-btn" id="btnShowcase" title="一键载入包含全部 67 项剧情特效、Live2D 有声/无声口型与 CG 音效的检阅剧本">全特效检阅</button>
     <button class="fs-btn" id="btnAutofill" title="按官方惯用定式补齐当前剧本缺失的演出指令">按定式补全</button>
     <button class="fs-btn" id="btnCheck" title="官方口径 / 可录制性 检查">检查 <span class="fs-chip red" id="checkBadge" style="height:16px;padding:0 4px">0</span></button>
     <span class="fs-sep"></span>
@@ -49,6 +50,7 @@
     <button class="fs-btn ghost" id="btnSave" title="保存到浏览器本地（Ctrl+S）">保存</button>
     <button class="fs-btn ghost" id="btnHelp" title="快捷键与工作流">?</button>
     <span class="fs-sep"></span>
+    <a class="fs-btn ghost" href="index.html" title="回到官方剧情播放器">官方剧情</a>
     <button class="fs-btn rec" id="btnRecord" title="把剧情录成视频（AutoDriver + 按文本长度留白；非默认产物）">
       <span class="fs-rec-dot"></span>录制
     </button>
@@ -266,6 +268,7 @@
               <input type="radio" name="impmode" value="plain">
               <div><div class="t">纯文本（散文台词）</div><div class="d">只认 角色：台词 与（旁白）/【场景】；背景/音乐/表情/站位全部按官方定式生成。</div></div>
             </label>
+            <button class="fs-btn small" id="btnSampleShowcase">载入示例：全特效与口型检阅（67特效）</button>
             <button class="fs-btn small" id="btnSampleDsl">载入示例：雨夜的重逢（DSL）</button>
             <button class="fs-btn small" id="btnSamplePlain">载入示例：归航（纯文本）</button>
             <div class="note" style="font:10px var(--c-mono);color:var(--c-text-faint);line-height:1.7">

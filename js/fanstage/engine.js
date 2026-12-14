@@ -15,6 +15,46 @@
 
   const VISUAL_CMDS = new Set(['ChangeMessageWindow', 'Bg', 'BgOff', 'Character', 'CharacterOff', 'Bgm', 'StopBgm', 'Se', 'StopSe', 'Particle', 'ParticleOff']);
 
+  /** 裁剪前缀：已关闭的粒子与历史单次音效不重复回放，只保留跳转点仍生效的状态。 */
+  function compactPrefix(rows, idx) {
+    const out = [];
+    const activeFx = [];
+    const activeLoopSe = [];
+    for (let i = 0; i < idx; i++) {
+      const r = rows[i];
+      if (!r || !VISUAL_CMDS.has(r.cmd)) continue;
+      const a = r.args || {};
+      if (r.cmd === 'Particle') {
+        activeFx.push(r);
+        continue;
+      }
+      if (r.cmd === 'ParticleOff') {
+        const name = String(a.name || '');
+        const layer = String(a.layer || 'EffectLayer');
+        for (let k = activeFx.length - 1; k >= 0; k--) {
+          const fn = String((activeFx[k].args && activeFx[k].args.name) || '');
+          const fl = String((activeFx[k].args && activeFx[k].args.layer) || 'EffectLayer');
+          if (!name || fn === name || fl === layer) activeFx.splice(k, 1);
+        }
+        continue;
+      }
+      if (r.cmd === 'Se') {
+        if (String(a.loop || '').toUpperCase() === 'TRUE') activeLoopSe.push(r);
+        continue;
+      }
+      if (r.cmd === 'StopSe') {
+        const name = String(a.name || '');
+        for (let k = activeLoopSe.length - 1; k >= 0; k--) {
+          const sn = String((activeLoopSe[k].args && activeLoopSe[k].args.name) || '');
+          if (!name || sn === name || sn.includes(name)) activeLoopSe.splice(k, 1);
+        }
+        continue;
+      }
+      out.push(r);
+    }
+    return out.concat(activeLoopSe, activeFx);
+  }
+
   class FanStage {
     constructor() {
       this.ready = false;
@@ -69,8 +109,7 @@
       this.rows = rows;
       const target = rows[Math.max(0, Math.min(idx, rows.length - 1))];
       if (!target) return null;
-      const prefixRows = [];
-      for (let i = 0; i < idx; i++) if (VISUAL_CMDS.has(rows[i].cmd)) prefixRows.push(rows[i]);
+      const prefixRows = compactPrefix(rows, idx);
       const tail = [];
       const item = global.FanExport.rowToTimeline(target, 0);
       if (item) {
@@ -93,8 +132,7 @@
     playFrom(rows, idx, { auto = true } = {}) {
       this.rows = rows;
       const start = Math.max(0, Math.min(idx, rows.length - 1));
-      const prefixRows = [];
-      for (let i = 0; i < start; i++) if (VISUAL_CMDS.has(rows[i].cmd)) prefixRows.push(rows[i]);
+      const prefixRows = compactPrefix(rows, start);
       const tl = this.timelineOf(prefixRows).concat(this.timelineOf(rows.slice(start)));
       this._load(tl);
       this.mode = 'play';
