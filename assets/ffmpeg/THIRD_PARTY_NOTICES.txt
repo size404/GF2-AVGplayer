@@ -1,0 +1,17 @@
+FFmpeg recorder dependencies
+
+The FFmpeg.wasm JavaScript wrapper for @ffmpeg/ffmpeg 0.12.10 and
+@ffmpeg/util 0.12.1 is distributed under the MIT license. See ffmpeg-wasm.LICENSE.
+
+Wrapper source:
+  https://github.com/ffmpegwasm/ffmpeg.wasm/tree/e0d4c62a229ba58ea0c6e6b881e289f2fefe97c4/packages/ffmpeg
+  https://github.com/ffmpegwasm/ffmpeg.wasm/tree/130e096bcc9d365f8637d00255d083f4094dda67/packages/util
+
+@ffmpeg/core 0.12.6 includes FFmpeg n5.1.4 and third-party libraries. The
+upstream build enables GPL components, including x264 and x265. See
+FFmpeg.LICENSE.md and FFmpeg.COPYING.GPLv2 for FFmpeg's core licensing terms.
+
+Core source and build recipe, including dependency versions and build scripts:
+  https://github.com/FFmpeg/FFmpeg/tree/n5.1.4
+  https://github.com/ffmpegwasm/ffmpeg.wasm/tree/e0d4c62a229ba58ea0c6e6b881e289f2fefe97c4
+  https://github.com/ffmpegwasm/ffmpeg.wasm/blob/e0d4c62a229ba58ea0c6e6b881e289f2fefe97c4/Dockerfile

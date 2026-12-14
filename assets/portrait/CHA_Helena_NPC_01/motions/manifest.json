@@ -1,0 +1,35 @@
+{
+ "_comment": "由 tools/dump_live2d_motions.py 生成；items[state] 是本地导出动作。authoritative=false 表示该角色 animationData 原本没有此 state，曲线取自同名的其它角色发布数据（参数集按 cdi3 交集校验）。",
+ "items": {
+  "balloff": {
+   "authoritative": true,
+   "file": "motions/Balloff.motion3.json",
+   "sha1": "74e26d472f0a38923d073e202f844cefff9c51b9",
+   "source": "animationData.clip"
+  },
+  "balloffcontinue": {
+   "authoritative": true,
+   "file": "motions/BalloffContinue.motion3.json",
+   "sha1": "bfd7e398f3e7690a1540b3b386022e9517820830",
+   "source": "animationData.clip"
+  },
+  "ballon": {
+   "authoritative": true,
+   "file": "motions/Ballon.motion3.json",
+   "sha1": "fc7f0ed06ccebfd223bf4649936f0c318baa1383",
+   "source": "animationData.clip"
+  },
+  "balloncontinue": {
+   "authoritative": true,
+   "file": "motions/BallonContinue.motion3.json",
+   "sha1": "80f26ad57d7cee11a32d4ce5acc86374d8005fa9",
+   "source": "animationData.clip"
+  },
+  "noball": {
+   "authoritative": true,
+   "file": "motions/Noball.motion3.json",
+   "sha1": "a8bc92de1d4ddb5e10744361e6be09c73ceb2082",
+   "source": "animationData.clip"
+  }
+ }
+}

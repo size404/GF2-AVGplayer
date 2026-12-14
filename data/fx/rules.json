@@ -1,0 +1,37 @@
+{
+ "_comment": "Utage RuleFade 规则遮罩清单。tools/build_fx_rules.py 产物，不要手改。",
+ "_usage": "js/utage-stage.js 的 AddEffect/RuleFade dissolve：灰度阈值+Vague 软边",
+ "rules": {
+  "SenCharEff_CommunStart_holo_01": {
+   "png": "assets/fx/rules/SenCharEff_CommunStart_holo_01.png",
+   "w": 32,
+   "h": 128
+  },
+  "SenCharEff_CommunStart_holo_02": {
+   "png": "assets/fx/rules/SenCharEff_CommunStart_holo_02.png",
+   "w": 32,
+   "h": 128
+  },
+  "SenCharEff_Plot_CommunStart_holo_02": {
+   "png": "assets/fx/rules/SenCharEff_CommunStart_holo_02.png",
+   "w": 32,
+   "h": 128
+  },
+  "SenCharEff_CommunStart_holo_03": {
+   "png": "assets/fx/rules/SenCharEff_CommunStart_holo_03.png",
+   "w": 32,
+   "h": 128
+  },
+  "SenCharEff_CommunStart_holo_04": {
+   "png": "assets/fx/rules/SenCharEff_CommunStart_holo_04.png",
+   "w": 32,
+   "h": 128
+  }
+ },
+ "_map": {
+  "SenCharEff_CommunStart_holo_01": "SenCharEff_CommunStart_holo_01",
+  "SenCharEff_Plot_CommunStart_holo_02": "SenCharEff_CommunStart_holo_02",
+  "SenCharEff_CommunStart_holo_03": "SenCharEff_CommunStart_holo_03",
+  "SenCharEff_CommunStart_holo_04": "SenCharEff_CommunStart_holo_04"
+ }
+}

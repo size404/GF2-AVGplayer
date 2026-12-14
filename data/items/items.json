@@ -1,0 +1,901 @@
+{
+ "_comment": "物品 Sprite 真值清单（tools/export_item_sprites.py 生成，勿手改）。w/h 是贴图原生尺寸；scale 来自 Adv.setting Textures 表（官方缩放）。",
+ "_source": "data/utage_setting.json textures + bundles 索引（gf2_core）",
+ "items": {
+  "ITEM_Advertisement_01": {
+   "file": "assets/items/png/ITEM_Advertisement_01.png",
+   "w": 1023,
+   "h": 854,
+   "texType": "Sprite",
+   "fileName": "2DRes/7suomi/Plot_items/ITEM_Advertisement_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Assembly_01": {
+   "file": "assets/items/png/ITEM_Assembly_01.png",
+   "w": 1775,
+   "h": 739,
+   "texType": "BgPrefab",
+   "fileName": "AVG/2sangduolaixi/Item/ITEM_Assembly_01.prefab",
+   "scale": 40
+  },
+  "ITEM_Bow_01": {
+   "file": "assets/items/png/ITEM_Bow_01.png",
+   "w": 413,
+   "h": 451,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Bow_01.png",
+   "scale": 0.36
+  },
+  "ITEM_Boxandclothe": {
+   "file": "assets/items/png/ITEM_Boxandclothe.png",
+   "w": 490,
+   "h": 458,
+   "texType": "Sprite",
+   "fileName": "2DRes/24.5feitusa/Plot_items/ITEM_Boxandclothe.png",
+   "scale": 0.78
+  },
+  "ITEM_Boxandclothes_01": {
+   "file": "assets/items/png/ITEM_Boxandclothes_01.png",
+   "w": 419,
+   "h": 310,
+   "texType": "Sprite",
+   "fileName": "2DRes/5maqiduo/Plot_items/ITEM_Boxandclothes_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Bracelet_01": {
+   "file": "assets/items/png/ITEM_Bracelet_01.png",
+   "w": 291,
+   "h": 361,
+   "texType": "Sprite",
+   "fileName": "2DRes/6wuerlide/Plot_items/ITEM_Bracelet_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Capsule_01": {
+   "file": "assets/items/png/ITEM_Capsule_01.png",
+   "w": 314,
+   "h": 303,
+   "texType": "Sprite",
+   "fileName": "2DRes/19fuluolun/Plot_items/ITEM_Capsule_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Catalogue_01": {
+   "file": "assets/items/png/ITEM_Catalogue_01.png",
+   "w": 1017,
+   "h": 425,
+   "scale": 1,
+   "texType": "BgPrefab",
+   "fileName": "AVG/2sangduolaixi/Item/ITEM_Catalogue_01.prefab",
+   "fileType": "Custom2DBg",
+   "source": {
+    "method": "prefab-composite",
+    "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+    "rootPathID": 7928836154396586197,
+    "canvas": "1920x1080",
+    "bbox": [
+     451,
+     248,
+     1468,
+     673
+    ],
+    "deps": {
+     "bundles_loaded": 3,
+     "external_resolve": 3,
+     "fallback_pid": 3
+    }
+   },
+   "textHints": [
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/TextName1",
+     "text": "闪电",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/TextName2",
+     "text": "克罗丽科",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/TextName3",
+     "text": "寇尔芙",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/TextName4",
+     "text": "纳美西丝",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/TextName5",
+     "text": "维普蕾",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/Text1",
+     "text": "查看",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/Text2",
+     "text": "编辑",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_01/Panel/GrpText/Text3",
+     "text": "删除",
+     "resolved": true
+    }
+   ],
+   "confidence": "reconstructed-from-prefab"
+  },
+  "ITEM_Catalogue_02": {
+   "file": "assets/items/png/ITEM_Catalogue_02.png",
+   "w": 1017,
+   "h": 425,
+   "scale": 1,
+   "texType": "BgPrefab",
+   "fileName": "AVG/2sangduolaixi/Item/ITEM_Catalogue_02.prefab",
+   "fileType": "Custom2DBg",
+   "source": {
+    "method": "prefab-composite",
+    "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+    "rootPathID": -2874823943309294714,
+    "canvas": "1920x1080",
+    "bbox": [
+     451,
+     248,
+     1468,
+     673
+    ],
+    "deps": {
+     "bundles_loaded": 3,
+     "external_resolve": 17,
+     "fallback_pid": 17
+    }
+   },
+   "textHints": [
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/TextName1",
+     "text": "闪电",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/TextName2",
+     "text": "克罗丽科",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/TextName3",
+     "text": "寇尔芙",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/TextName4",
+     "text": "纳美西丝",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/TextName5",
+     "text": "维普蕾",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/Text1",
+     "text": "查看",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/Text2",
+     "text": "编辑",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Panel/GrpText/Text3",
+     "text": "删除",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Dialog2/ImgBg/Text1",
+     "text": "确认释放人形所属？",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Dialog2/ImgBg/TextBtn1",
+     "text": "是",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_02/Dialog2/ImgBg/TextBtn2",
+     "text": "否",
+     "resolved": true
+    }
+   ],
+   "confidence": "reconstructed-from-prefab",
+   "layers": [
+    {
+     "path": "Panel",
+     "box": [
+      451.0,
+      247.0,
+      1018.0,
+      426.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Panel.png",
+     "imageBox": [
+      451,
+      248,
+      1017,
+      425
+     ]
+    },
+    {
+     "path": "Dialog2",
+     "box": [
+      451.0,
+      247.0,
+      1018.0,
+      426.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true
+    },
+    {
+     "path": "Dialog2/ImgMask",
+     "box": [
+      451.0,
+      247.0,
+      1018.0,
+      426.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgMask.png",
+     "imageBox": [
+      451,
+      248,
+      1017,
+      423
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg",
+     "box": [
+      660.0,
+      293.0,
+      600.0,
+      326.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg.png",
+     "imageBox": [
+      672,
+      293,
+      576,
+      326
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/Text1",
+     "box": [
+      723.0,
+      367.0,
+      474.0,
+      118.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__Text1.png",
+     "imageBox": [
+      870,
+      417,
+      170,
+      21
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/ImgBtnDot1",
+     "box": [
+      739.0,
+      527.5,
+      216.0,
+      37.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__ImgBtnDot1.png",
+     "imageBox": [
+      739,
+      528,
+      216,
+      37
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/ImgBtnBg1",
+     "box": [
+      742.0,
+      529.0,
+      210.0,
+      34.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": false,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__ImgBtnBg1.png",
+     "imageBox": [
+      742,
+      529,
+      210,
+      34
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/TextBtn1",
+     "box": [
+      743.0,
+      526.0,
+      210.0,
+      40.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__TextBtn1.png",
+     "imageBox": [
+      839,
+      539,
+      17,
+      17
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/ImgBtnDot2",
+     "box": [
+      965.0,
+      527.5,
+      216.0,
+      37.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__ImgBtnDot2.png",
+     "imageBox": [
+      965,
+      528,
+      216,
+      37
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/ImgBtnBg2",
+     "box": [
+      968.0,
+      529.0,
+      210.0,
+      34.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__ImgBtnBg2.png",
+     "imageBox": [
+      968,
+      529,
+      210,
+      34
+     ]
+    },
+    {
+     "path": "Dialog2/ImgBg/TextBtn2",
+     "box": [
+      969.0,
+      526.0,
+      210.0,
+      40.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ],
+     "alpha": 1.0,
+     "active": true,
+     "file": "assets/items/png/ITEM_Catalogue_02__Dialog2__ImgBg__TextBtn2.png",
+     "imageBox": [
+      1066,
+      540,
+      17,
+      15
+     ]
+    }
+   ]
+  },
+  "ITEM_Catalogue_03": {
+   "file": "assets/items/png/ITEM_Catalogue_03.png",
+   "w": 1017,
+   "h": 425,
+   "scale": 1,
+   "texType": "BgPrefab",
+   "fileName": "AVG/2sangduolaixi/Item/ITEM_Catalogue_03.prefab",
+   "fileType": "Custom2DBg",
+   "source": {
+    "method": "prefab-composite",
+    "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+    "rootPathID": -1674221337340586404,
+    "canvas": "1920x1080",
+    "bbox": [
+     451,
+     248,
+     1468,
+     673
+    ],
+    "deps": {
+     "bundles_loaded": 3,
+     "external_resolve": 5,
+     "fallback_pid": 5
+    }
+   },
+   "textHints": [
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/TextName1",
+     "text": "闪电",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/TextName2",
+     "text": "克罗丽科",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/TextName3",
+     "text": "寇尔芙",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/TextName4",
+     "text": "纳美西丝",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/TextName5",
+     "text": "维普蕾",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/Text1",
+     "text": "查看",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/Text2",
+     "text": "编辑",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Panel/GrpText/Text3",
+     "text": "删除",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Catalogue_03/Dialog1/Text",
+     "text": "删除成功",
+     "resolved": true
+    }
+   ],
+   "confidence": "reconstructed-from-prefab"
+  },
+  "ITEM_Cheetalock_01": {
+   "file": "assets/items/png/ITEM_Cheetalock_01.png",
+   "w": 492,
+   "h": 373,
+   "texType": "Sprite",
+   "fileName": "2DRes/13chuntian/Plot_items/ITEM_Cheetalock_01.png",
+   "scale": 1
+  },
+  "ITEM_Cheetalock_02": {
+   "file": "assets/items/png/ITEM_Cheetalock_02.png",
+   "w": 512,
+   "h": 457,
+   "texType": "Sprite",
+   "fileName": "2DRes/13chuntian/Plot_items/ITEM_Cheetalock_02.png",
+   "scale": 1
+  },
+  "ITEM_CrashedCake_01": {
+   "file": "assets/items/png/ITEM_CrashedCake_01.png",
+   "w": 431,
+   "h": 408,
+   "texType": "Sprite",
+   "fileName": "2DRes/25yinghua/Plot_items/ITEM_CrashedCake_01.png",
+   "scale": 0.6
+  },
+  "ITEM_CrimeFloorPlan_01": {
+   "file": "assets/items/png/ITEM_CrimeFloorPlan_01.png",
+   "w": 427,
+   "h": 370,
+   "texType": "Sprite",
+   "fileName": "2DRes/26weierde/Plot_items/ITEM_CrimeFloorPlan_01.png",
+   "scale": 0.78
+  },
+  "ITEM_CrimeFloorPlan_02": {
+   "file": "assets/items/png/ITEM_CrimeFloorPlan_02.png",
+   "w": 427,
+   "h": 370,
+   "texType": "Sprite",
+   "fileName": "2DRes/26weierde/Plot_items/ITEM_CrimeFloorPlan_02.png",
+   "scale": 0.78
+  },
+  "ITEM_Dinergate_01": {
+   "file": "assets/items/png/ITEM_Dinergate_01.png",
+   "w": 456,
+   "h": 412,
+   "texType": "Sprite",
+   "fileName": "2DRes/5maqiduo/Plot_items/ITEM_Dinergate_01.png",
+   "scale": 0.9
+  },
+  "ITEM_EvidenceBox_01": {
+   "file": "assets/items/png/ITEM_EvidenceBox_01.png",
+   "w": 459,
+   "h": 483,
+   "texType": "Sprite",
+   "fileName": "2DRes/9.5mishiti/Plot_items/ITEM_EvidenceBox_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Evidence_01": {
+   "file": "assets/items/png/ITEM_Evidence_01.png",
+   "w": 335,
+   "h": 492,
+   "texType": "Sprite",
+   "fileName": "2DRes/9.5mishiti/Plot_items/ITEM_Evidence_01.png",
+   "scale": 0.45
+  },
+  "ITEM_Excel_01": {
+   "file": "assets/items/png/ITEM_Excel_01.png",
+   "w": 410,
+   "h": 465,
+   "texType": "Sprite",
+   "fileName": "2DRes/38pohuaizhe/Plot_items/ITEM_Excel_01.png",
+   "scale": 0.78
+  },
+  "ITEM_FlipPhone": {
+   "file": "assets/items/png/ITEM_FlipPhone.png",
+   "w": 277,
+   "h": 436,
+   "texType": "Sprite",
+   "fileName": "2DRes/39kaluo/Plot_items/ITEM_FlipPhone.png",
+   "scale": 0.78
+  },
+  "ITEM_Gift_01": {
+   "file": "assets/items/png/ITEM_Gift_01.png",
+   "w": 423,
+   "h": 507,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Gift_01.png",
+   "scale": 0.36
+  },
+  "ITEM_Gift_02": {
+   "file": "assets/items/png/ITEM_Gift_02.png",
+   "w": 848,
+   "h": 719,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Gift_02.png",
+   "scale": 0.36
+  },
+  "ITEM_HelmetBlood": {
+   "file": "assets/items/png/ITEM_HelmetBlood.png",
+   "w": 416,
+   "h": 385,
+   "texType": "Sprite",
+   "fileName": "2DRes/39kaluo/Plot_items/ITEM_HelmetBlood.png",
+   "scale": 0.78
+  },
+  "ITEM_Hotelmap_01": {
+   "file": "assets/items/png/ITEM_Hotelmap_01.png",
+   "w": 489,
+   "h": 245,
+   "texType": "Sprite",
+   "fileName": "2DRes/13chuntian/Plot_items/ITEM_Hotelmap_01.png",
+   "scale": 1
+  },
+  "ITEM_Interview_01": {
+   "file": "assets/items/png/ITEM_Interview_01.png",
+   "w": 450,
+   "h": 374,
+   "texType": "Sprite",
+   "fileName": "2DRes/17laiya/Plot_items/ITEM_Interview_01.png",
+   "scale": 1
+  },
+  "ITEM_Leathershoes_01": {
+   "file": "assets/items/png/ITEM_Leathershoes_01.png",
+   "w": 494,
+   "h": 484,
+   "texType": "Sprite",
+   "fileName": "2DRes/37dailiren/Plot_items/ITEM_Leathershoes_01.png",
+   "scale": 0.78
+  },
+  "ITEM_Letter_01": {
+   "file": "assets/items/png/ITEM_Letter_01.png",
+   "w": 495,
+   "h": 298,
+   "texType": "Sprite",
+   "fileName": "2DRes/7suomi/Plot_items/ITEM_Letter_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Meci_01": {
+   "file": "assets/items/png/ITEM_Meci_01.png",
+   "w": 442,
+   "h": 244,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Meci_01.png",
+   "scale": 0.36
+  },
+  "ITEM_Message_01": {
+   "file": "assets/items/png/ITEM_Message_01.png",
+   "w": 1017,
+   "h": 425,
+   "scale": 1,
+   "texType": "BgPrefab",
+   "fileName": "AVG/0ob/Item/ITEM_Message_01.prefab",
+   "fileType": "Custom2DBg",
+   "source": {
+    "method": "prefab-composite",
+    "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+    "rootPathID": 7188222167821799509,
+    "canvas": "1920x1080",
+    "bbox": [
+     451,
+     247,
+     1468,
+     672
+    ],
+    "deps": {
+     "bundles_loaded": 2,
+     "external_resolve": 2,
+     "fallback_pid": 2
+    }
+   },
+   "textHints": [
+    {
+     "node": "ITEM_Message_01/Root/Text1",
+     "text": "信息来源： 未知",
+     "resolved": true
+    },
+    {
+     "node": "ITEM_Message_01/Root/Text2",
+     "text": "遇到麻烦，更改见面地点，SE998DW_H34XF2",
+     "resolved": true
+    }
+   ],
+   "confidence": "reconstructed-from-prefab"
+  },
+  "ITEM_Module_01": {
+   "file": "assets/items/png/ITEM_Module_01.png",
+   "w": 504,
+   "h": 487,
+   "texType": "Sprite",
+   "fileName": "2DRes/17laiya/Plot_items/ITEM_Module_01.png",
+   "scale": 1
+  },
+  "ITEM_Mysticphoto_01": {
+   "file": "assets/items/png/ITEM_Mysticphoto_01.png",
+   "w": 295,
+   "h": 350,
+   "texType": "Sprite",
+   "fileName": "2DRes/6wuerlide/Plot_items/ITEM_Mysticphoto_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Newspaper_01": {
+   "file": "assets/items/png/ITEM_Newspaper_01.png",
+   "w": 434,
+   "h": 354,
+   "texType": "Sprite",
+   "fileName": "2DRes/17laiya/Plot_items/ITEM_Newspaper_01.png",
+   "scale": 1
+  },
+  "ITEM_Paintball_01": {
+   "file": "assets/items/png/ITEM_Paintball_01.png",
+   "w": 458,
+   "h": 293,
+   "texType": "Sprite",
+   "fileName": "2DRes/17laiya/Plot_items/ITEM_Paintball_01.png",
+   "scale": 1
+  },
+  "ITEM_Pocketwatch_01": {
+   "file": "assets/items/png/ITEM_Pocketwatch_01.png",
+   "w": 386,
+   "h": 511,
+   "texType": "Sprite",
+   "fileName": "2DRes/10weiketuo/Plot_items/ITEM_Pocketwatch_01.png",
+   "scale": 0.45
+  },
+  "ITEM_Presentbox_01": {
+   "file": "assets/items/png/ITEM_Presentbox_01.png",
+   "w": 437,
+   "h": 437,
+   "texType": "Sprite",
+   "fileName": "2DRes/15youxi/Plot_items/ITEM_Presentbox_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Reasoningsandbox_01": {
+   "file": "assets/items/png/ITEM_Reasoningsandbox_01.png",
+   "w": 1604,
+   "h": 910,
+   "texType": "Sprite",
+   "fileName": "2DRes/34kelaida/Plot_items/ITEM_Reasoningsandbox_01.png",
+   "scale": 0.78
+  },
+  "ITEM_Reasoningsandbox_02": {
+   "file": "assets/items/png/ITEM_Reasoningsandbox_02.png",
+   "w": 1604,
+   "h": 910,
+   "texType": "Sprite",
+   "fileName": "2DRes/34kelaida/Plot_items/ITEM_Reasoningsandbox_02.png",
+   "scale": 0.78
+  },
+  "ITEM_Reasoningsandbox_03": {
+   "file": "assets/items/png/ITEM_Reasoningsandbox_03.png",
+   "w": 1604,
+   "h": 910,
+   "texType": "Sprite",
+   "fileName": "2DRes/34kelaida/Plot_items/ITEM_Reasoningsandbox_03.png",
+   "scale": 0.78
+  },
+  "ITEM_SakuraBell_01": {
+   "file": "assets/items/png/ITEM_SakuraBell_01.png",
+   "w": 264,
+   "h": 425,
+   "texType": "Sprite",
+   "fileName": "2DRes/25yinghua/Plot_items/ITEM_SakuraBell_01.png",
+   "scale": 0.6
+  },
+  "ITEM_Scrapbook_01": {
+   "file": "assets/items/png/ITEM_Scrapbook_01.png",
+   "w": 463,
+   "h": 366,
+   "texType": "Sprite",
+   "fileName": "2DRes/19fuluolun/Plot_items/ITEM_Scrapbook_01.png",
+   "scale": 1
+  },
+  "ITEM_Stone_01": {
+   "file": "assets/items/png/ITEM_Stone_01.png",
+   "w": 362,
+   "h": 150,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Stone_01.png",
+   "scale": 0.36
+  },
+  "ITEM_Storagebox_01": {
+   "file": "assets/items/png/ITEM_Storagebox_01.png",
+   "w": 450,
+   "h": 363,
+   "texType": "Sprite",
+   "fileName": "2DRes/17laiya/Plot_items/ITEM_Storagebox_01.png",
+   "scale": 1
+  },
+  "ITEM_String_01": {
+   "file": "assets/items/png/ITEM_String_01.png",
+   "w": 454,
+   "h": 481,
+   "texType": "Sprite",
+   "fileName": "2DRes/38pohuaizhe/Plot_items/ITEM_String_01.png",
+   "scale": 0.78
+  },
+  "ITEM_String_03": {
+   "file": "assets/items/png/ITEM_String_03.png",
+   "w": 420,
+   "h": 475,
+   "texType": "Sprite",
+   "fileName": "2DRes/38pohuaizhe/Plot_items/ITEM_String_03.png",
+   "scale": 0.78
+  },
+  "ITEM_String_04": {
+   "file": "assets/items/png/ITEM_String_04.png",
+   "w": 455,
+   "h": 490,
+   "texType": "Sprite",
+   "fileName": "2DRes/38pohuaizhe/Plot_items/ITEM_String_04.png",
+   "scale": 0.78
+  },
+  "ITEM_Vaccine_01": {
+   "file": "assets/items/png/ITEM_Vaccine_01.png",
+   "w": 474,
+   "h": 349,
+   "texType": "Sprite",
+   "fileName": "2DRes/17laiya/Plot_items/ITEM_Vaccine_01.png",
+   "scale": 1
+  },
+  "ITEM_Wolfthepin_01": {
+   "file": "assets/items/png/ITEM_Wolfthepin_01.png",
+   "w": 268,
+   "h": 336,
+   "texType": "Sprite",
+   "fileName": "2DRes/5maqiduo/Plot_items/ITEM_Wolfthepin_01.png",
+   "scale": 0.6
+  },
+  "box": {
+   "file": "assets/items/png/box.png",
+   "w": 545,
+   "h": 1659,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Box_01.png",
+   "scale": 0.58
+  },
+  "map": {
+   "file": "assets/items/png/map.png",
+   "w": 1775,
+   "h": 739,
+   "texType": "Sprite",
+   "fileName": "2DRes/0ob/Plot_items/ITEM_Map_01.png",
+   "scale": 0.7
+  },
+  "地图": {
+   "file": "assets/items/png/地图.png",
+   "w": 1775,
+   "h": 739,
+   "texType": "BgPrefab",
+   "fileName": "AVG/0ob/Item/ITEM_Map_01.prefab",
+   "scale": 40
+  },
+  "海伦娜地图": {
+   "file": "assets/items/png/海伦娜地图.png",
+   "w": 1775,
+   "h": 770,
+   "texType": "BgPrefab",
+   "fileName": "AVG/0ob/Item/ITEM_Helena_01.prefab",
+   "scale": 40
+  },
+  "瓦良格地图": {
+   "file": "assets/items/png/瓦良格地图.png",
+   "w": 1775,
+   "h": 770,
+   "texType": "BgPrefab",
+   "fileName": "AVG/0ob/Item/ITEM_Varjager_01.prefab",
+   "scale": 40
+  },
+  "通讯地图": {
+   "file": "assets/items/png/通讯地图.png",
+   "w": 1775,
+   "h": 770,
+   "texType": "BgPrefab",
+   "fileName": "AVG/0ob/Item/ITEM_Communication_01.prefab",
+   "scale": 40
+  }
+ }
+}

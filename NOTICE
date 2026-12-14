@@ -1,0 +1,29 @@
+GF2 Story Player — unofficial research project
+===============================================
+
+This repository is not affiliated with, endorsed by, or sponsored by Sunborn
+Network Technology or the publishers of Girls' Frontline 2: Exilium.
+"Girls' Frontline", "Girls' Frontline 2: Exilium" and related characters,
+scripts, artwork, audio, video and other assets are trademarks and copyrights
+of their respective owners.
+
+The repository does not distribute the game itself, nor image, audio, video or
+Live2D model assets. Those must be exported by the user from a game installation
+they own. Small structured data files under data/ (story index, layer settings,
+item table, effect parameters) are metadata extracted from the game for
+interoperability research; they remain the property of their respective owners
+and are not licensed by this project.
+
+The Live2D Cubism Core and Cubism Web Framework files under js/vendor/ are
+subject to the Live2D Proprietary Software License Agreement. See
+https://www.live2d.com/en/sdk/license/ .
+
+PIXI.js is used under the MIT License; its copyright notice is retained in
+js/vendor/pixi.min.js.
+
+Source code in this repository is provided for research and personal use. No
+license is granted for redistribution of the code or the derived game data
+until the author states otherwise.
+
+If you are a rights holder and want content removed, please open an issue or
+contact the maintainer.

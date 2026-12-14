@@ -1,0 +1,10118 @@
+{
+ "_comment": "AVG 角色预制体根变换（tools/dump_char_prefabs.py 生成）。player 用它复算官方立绘画布位置：localScale=1300 恒定，localPosition 来自预制体（全量实测恒为 0，偏移在运行时由 -RenderRect.xy/pixelsToUnits 施加）。",
+ "count": 438,
+ "items": {
+  "CHA_AnshangQ_NPC_01": {
+   "bundle": "0fc4eea5dee802f1547441f42e854cc2.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "雅各布"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Drachen_NPC_01": {
+   "bundle": "0fc4eea5dee802f1547441f42e854cc2.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "德拉臣"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Springfield_SSR_01": {
+   "bundle": "0fc4eea5dee802f1547441f42e854cc2.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "春田SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Aminda_NPC_01": {
+   "bundle": "0fc4eea5dee802f1547441f42e854cc2.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "阿米达"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Faye_SSR_01": {
+   "bundle": "0fc4eea5dee802f1547441f42e854cc2.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绯SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MAwomen_NPC_01": {
+   "bundle": "12a8ac4d612db35fe01cc7383369f379.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "中年女性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bowen_NPC_01": {
+   "bundle": "1690704fa5be58ed865b5f14967be2de.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "波文"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yoohee_SSR_01": {
+   "bundle": "1690704fa5be58ed865b5f14967be2de.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "幼熙SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lumi_NPC_01": {
+   "bundle": "1690704fa5be58ed865b5f14967be2de.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卢米"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Commander2_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "指挥官"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Commander1_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "指挥官一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Researcher_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "技术人员男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_SoliderMale_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "普通军人男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nemesis_Gnosis_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝SP"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_OTs-14_NPC_SP": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_Suit_Dress_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电礼服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_Losses_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电战损"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_OTs-14_Wedding_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑闪电婚纱"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_OTs-14_02": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑闪电战斗"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_OTs-14_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑闪电投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cloak_Losses_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "斗篷人"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Researcher_02": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "技术人员女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_SoliderFemale_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "普通军人女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Darture_Losses_01": {
+   "bundle": "187708b0c27bd0ea237a408e09baa09c.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑眼战损"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Berser_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "布瑟尔",
+    "瓦良格A",
+    "瓦良格B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Inspector_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "检察员"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lieutenant_NPC_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "驻军中尉",
+    "长城列车军上尉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Consignor_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "委托人"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ussery_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "厄舍上尉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vladimir_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "弗拉基米尔准尉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Poludnitsa_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "佩妮泽"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nemesis_R_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝R"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nemesis_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nemesis_Rest_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝Rest"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Peritya_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "佩里缇亚SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Saga_NPC_01": {
+   "bundle": "40aa0de780e3f5744d82605e525678af.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "萨珈"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helianthus_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "赫丽安图丝"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lind_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "琳德SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Mosinnagant_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莫辛纳甘SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Springfield_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "春田咖啡馆"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_R_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电R"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_SR_01": {
+   "bundle": "45d0a55bfbd254a209d4ea4cf89ecb06.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电SR",
+    "闪电SR（黑）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_Rest_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电Rest"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Charolic_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克罗丽科SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Charolic_SR_01": {
+   "bundle": "8a0cd544604ce1d2acf1a7d7b95da385.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克罗丽科SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Charolic_Rest_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克罗丽科Rest"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenna_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娜SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Levva_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娅西装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kalina_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "格琳娜西装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Persicaria_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "帕斯卡莉亚"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sexdwarf_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "六分仪一形态"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Tololo_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "托洛洛SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Qiongjiu_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "琼玖SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sabrina_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "塞布丽娜SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Mayling_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "美玲"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colphne_N_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "寇尔芙N"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colphne_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "寇尔芙SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colphne_Rest_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "寇尔芙Rest"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Darcular_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑眼一形态"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helena_NPC_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜",
+    "海伦娜A"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vepley_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "维普蕾SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vepley_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "维普蕾SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vepley_Rest_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "维普蕾Rest"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nagant_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳甘SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sharkry_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "夏克里SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sharkry_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "夏克里SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cheeta_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奇塔SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Centaureissi_SSR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "桑朵莱希SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ksenia_SR_01": {
+   "bundle": "1e2c4a60f42f26aa23309b6e94bf9251.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "科谢尼娅SR"
+   ],
+   "hasDrawables": true
+  },
+  "greencat": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "格琳喵"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_URNCofficer_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "军方代表"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kryuger_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克鲁格"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_6P62_BOSS_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "6P62BOSS"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Voymastina_SSR_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "威玛西娜SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Acicular_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "针"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Chiloveig_NPC_02": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奇洛薇格"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Chiloveig_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奇洛薇格白大褂"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kalina_Suit_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "格琳娜病服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Orpheoreon_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "欧菲露妮研究员"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Orpheoreon_NPC_02": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "欧菲露妮正装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ange_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "安洁莉娅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ange_Suit_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "安洁莉娅武装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_RPK-16_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "RPK-16"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_AK12_NPC_01": {
+   "bundle": "37eea72a201e5697087c2a8a112f69a4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "AK-12"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Koshmar_NPC_01": {
+   "bundle": "3d58c73985a65cbd7a194bd90c9fc10a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "喀什玛"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vector_SSR_01": {
+   "bundle": "3d58c73985a65cbd7a194bd90c9fc10a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "维克托SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ruchey_SSR_01": {
+   "bundle": "3d58c73985a65cbd7a194bd90c9fc10a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乌琪SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Harpsy_SSR_01": {
+   "bundle": "3d58c73985a65cbd7a194bd90c9fc10a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "哈卜茜SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Welrod_SSR_01": {
+   "bundle": "3d58c73985a65cbd7a194bd90c9fc10a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "维尔德SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_GuardMale_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卫队成员男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Pavel_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "帕维尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Pegaso_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "珀伽索"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Liushi_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "刘莳"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_GuardFemale_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卫队成员女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Type56-1_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "知穗NPC"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vera_01": {
+   "bundle": "4079d41666d6d0d843bdc37e63509436.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "薇拉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Davey_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "戴维"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_RichMale01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区男性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_NormalMale01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绿区男性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_NormalMale01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区男性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Carmen_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卡门"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Inessa_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "伊涅萨"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nikita_SSR_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "妮基塔SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_RichFemale01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区女性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_NormalFemale01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绿区女性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_NormalFemale01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区女性"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_RichBoy01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区男孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_RichGirl01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区女孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_NormalBoy01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绿区男孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_NormalGirl01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绿区女孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_NormalBoy01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区男孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_NormalGirl01_NPC_01": {
+   "bundle": "423acb74ee4ea0d04e496543d17ff867.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区女孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bibi_NPC_01": {
+   "bundle": "4dcb91b7e0cbdbcb8459dcbf976d3bd4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "小哔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bibi_NPC_02": {
+   "bundle": "4dcb91b7e0cbdbcb8459dcbf976d3bd4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "小哔原型"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Farkas_NPC_01": {
+   "bundle": "4dcb91b7e0cbdbcb8459dcbf976d3bd4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "佛尔卡什"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenna_SSR_02": {
+   "bundle": "4dcb91b7e0cbdbcb8459dcbf976d3bd4.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娜日常装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_IsomerN_01": {
+   "bundle": "50caa96d30d67d2ef88b29efed3259c0.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝异构体",
+    "纳美西丝异构体A",
+    "纳美西丝异构体B",
+    "纳美西丝异构体C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dandely_Lose_01": {
+   "bundle": "50caa96d30d67d2ef88b29efed3259c0.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "丹德莱炸毛"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sextans_01": {
+   "bundle": "50caa96d30d67d2ef88b29efed3259c0.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "六分仪投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MysteryWoman_NPC_01": {
+   "bundle": "50caa96d30d67d2ef88b29efed3259c0.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "母亲"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Starvoid_01": {
+   "bundle": "50caa96d30d67d2ef88b29efed3259c0.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星渊（幼）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ivan_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "伊万"
+   ],
+   "hasDrawables": true
+  },
+  "6P62BOSS_S": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "6P62星光"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dragon_Big_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乔扎（成年）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Wolfgang_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "沃夫加"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Enfield_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "李恩菲尔德"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Agent_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "代理人"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Agent_02": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "代理人战斗"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Asteria_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "阿斯缇亚投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dandelion_02": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "丹德莱战斗"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dandelion_M4_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "M4A1"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kalina_Suit_02": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "格琳娜战斗"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Chiloveig_Fight_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奇洛薇格涅托"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Machlian_NPC_SP": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "玛赫莲"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Tokarev_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "托卡列夫"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dreamer_01": {
+   "bundle": "63741e88275c6cd157549a437511cdb3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "梦想家"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Aegis_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "军方人形"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colonel_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "上校"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Aegis_Colonel_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "上校（军方人形）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colonelprotect_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "上校（防护服）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Craftsman_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "大工匠",
+    "大工匠02"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Beak_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "喙一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Beak_02": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "喙摩托一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ouroboros_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "衔尾蛇一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Destroyer_02": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "破坏者",
+    "破坏者投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Destroyer_03": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "破坏者BOSS"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Justice_01": {
+   "bundle": "64f020d84b0c39456f947e27352ce9c6.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "法官一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_V3_01": {
+   "bundle": "7320347b0c43068b3339fbae1abbb546.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "V3机器人"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Daria_NPC_01": {
+   "bundle": "7320347b0c43068b3339fbae1abbb546.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "达莉娅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Delilah_01": {
+   "bundle": "7320347b0c43068b3339fbae1abbb546.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黛拉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Misia_NPC_01": {
+   "bundle": "7320347b0c43068b3339fbae1abbb546.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "米希亚"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_OldRichMale01_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区老人男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_OldNormalMale01_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绿区老人男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PSAMale01_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区工作人员男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sloane_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "斯隆"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Mityl_01": {
+   "bundle": "bb46179d524f16e4931802ddefa48126.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "米蒂尔投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kuro_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卡萝NPC"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Agatha_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "阿加莎"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bellis_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "贝丽丝"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_OldRichFemale01_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区老人女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Green_OldNormalFemale01_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绿区老人女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PSAFemale01_01": {
+   "bundle": "73a0d2dbc7eb21f64440fdd499af1af1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白区工作人员女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Zimmermann_NPC_02": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "齐默尔曼（里）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Pavel_NPC_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "巴维尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_6P62_xinyuanguaidao_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "6P62怪盗"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_EngineerA_NPC_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白怀德"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_ManagerB_NPC_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乔治"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_ManagerB_NPC_02": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乔治年轻"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_FacilitatorC_NPC_02": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "瓦西尔监禁"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_FacilitatorC_NPC_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "瓦西尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_FacilitatorC_NPC_03": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "瓦西尔年轻"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ullrid_Mask_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乌尔丽德面具"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lorelei_SSR_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗蕾莱SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lorelei_SSR_02": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗蕾莱狱警"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_Mask_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电面具"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Charolic_Mask_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克罗丽科面具"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_BlackGroza_NPC_01": {
+   "bundle": "89537ed8a8c49801d782904b936c81a7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑闪电"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sia_NPC_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "希娅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Gaia_NPC_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "盖娅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Suomi_Mask_01": {
+   "bundle": "7627634cc1ff0a93eb085ddd8198985b.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "索米面具"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Medquinn_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "梅德"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Medquinn_Suit_daily_02": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "梅德常服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Medquinn_Suit_daily_03": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "梅德雨中"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_FatOfficial1_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗联官员胖男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MaleVeteran01_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗联军官老年男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_AdultWorker_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "工人男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_U_NPC_SP": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱特一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Pose_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "铁鲱"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Hunter_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "斯派克"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PSAMale_03": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "治安管理部门男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PSAMale_02": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "非军管男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ullrid_SSR_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乌尔丽德SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lampetia_NPC_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "兰珀蒂娅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ankyrie_01_Tactical": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "安吉莉常服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ankyrie_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "安吉莉军装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Starvoid_02": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星渊（少女）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Shadowless_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "夏朵利兹"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_kano_01": {
+   "bundle": "f697e75a03b6e9cde33cbf944f60541e.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卡诺"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Blackmountain_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黑山雄鹰"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dusevnyj_SSR_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "杜莎妮SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Rosaline_NPC_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗莎琳"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_RegularDoll_NPC_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "普通人形",
+    "普通人形A",
+    "普通人形B",
+    "普通人形C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Alva_Suit_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "埃芙西装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ange_NPC_SP": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "安洁莉娅一代战损"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_RPK16_NPC_SP": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "RPK-16一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_AK12_NPC_SP": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克莱妲一代战损"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Koleda_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克莱妲投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Friday_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星期五闭眼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Friday_SuitOpen eyes_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星期五睁眼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Friday_SuitBroken_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星期五战损闭眼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Friday_SuitBroken_02": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星期五战损睁眼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Narcissus_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "水仙花"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Koleda_NPC_SP": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克莱妲一代涅托"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Mechelin_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "萨德"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PSAFemale_03": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "治安管理部门女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PSAFemale_02": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "非军管女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Papasha_SSR_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "波波沙SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Littara_SR_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莉塔拉SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Suomi_SSR_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "索米SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bathilda_NPC_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "巴希达"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lotta_SR_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "洛塔SR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Liberty_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗贝蒂工程师"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Liberty_02": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗贝蒂曼尼安保"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_YoungWorker_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "工人少年"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Idestam_01": {
+   "bundle": "795d372c4caf2b72bb2a780246376aa8.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "苏维"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MaleCouriers_NPC_01": {
+   "bundle": "7c17b79a2ff6d50523dacdf0522f3395.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "配送员B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_predecessor_NPC_01": {
+   "bundle": "955fa5119f09de4dd465708e0b8ed405.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "货车前辈"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_manager_NPC_01": {
+   "bundle": "7c17b79a2ff6d50523dacdf0522f3395.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "配送站站长"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_FemaleCouriers_NPC_01": {
+   "bundle": "7c17b79a2ff6d50523dacdf0522f3395.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "配送员A"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sakura_SSR_01": {
+   "bundle": "b16827495c66ae433c2db7731e842cd7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "樱花SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sakura_NPC_01": {
+   "bundle": "7c17b79a2ff6d50523dacdf0522f3395.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "樱花快递员"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Konny_Suit_Nyto_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "柯尼涅托"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Walker‌_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "沃尔科"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Zelenskyy_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "泽林斯基"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiEmployee_NPC_02": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "曼尼安保B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiEmployee_NPC_03": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "曼尼安保C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiEmployee_NPC_04": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "曼尼安保D"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenten_Suit_Mayor_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "兰汀正装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Agent_03": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "代理人投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Agent_04": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "代理人投放战斗"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Gager_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "计量官"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Iris_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "鸢尾花"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Alchemist_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "炼金术士一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Gager_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "计量官一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Hunter_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "猎手一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Romy_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "罗密一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Acicular_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "针投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Acicular_02": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "针往日"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Acicular_Meta_02": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "针兵器02"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Tracy_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "反派研究员女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Executioner_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "行裁者一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Scarecrow_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "稻草人一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Architect_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "建筑师一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Architect_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "建筑师"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Intruder_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "干扰者一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colphne_SSR_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "寇尔芙SP"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ateraxis_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "星渊（幼解放）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Joza_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乔扎（龙娘）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Destroyer_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "破坏者一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dreamer_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "梦想家一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Elisa_NPC_SP": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "伊莱莎一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helena001_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜001"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_H-35_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "欧菲露妮海伦娜"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_O-201_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "指伦娜"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_O-201_02": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "指伦娜制服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MassHelena_01": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜量产",
+    "海伦娜量产B",
+    "海伦娜量产C",
+    "海伦娜量产D",
+    "海伦娜量产E"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MassHelena_02": {
+   "bundle": "885e1063598a320b5dd82b165c87023a.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜量产02",
+    "海伦娜量产02B",
+    "海伦娜量产02C",
+    "海伦娜量产02D"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Karl_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卡尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yakov_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "雅科夫"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lonnie_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "朗尼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Seele_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "希尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Orphina_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奥尔菲娅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Isha_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "伊莎"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenna_Suit_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娜潜入装"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lene_SSR_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱妮SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lene_Suit_ump40_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱妮蝴蝶"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Levva_Suit_ump45_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娅一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Levva_Suit_ump45_02": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娅蝴蝶"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_UnsearchableGirl_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "神秘女孩"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Elnida_NPC_01": {
+   "bundle": "8ed54b13e8c2de3a704b3657bd0fd0e1.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "艾琳达"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dmitriy_NPC_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "德米特里年长"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Soldier01_NPC_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "勘测部队士兵A"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Soldier01_NPC_02": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "勘测部队士兵B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Liaison_NPC_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "勘测部队联络员"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Loring_NPC_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "洛林"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Deele_NPC_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "德尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Blusphere_NPC_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "蓝雪球"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Clukay_SSR_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "可露凯SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Biyoca_SSR_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "比悠卡SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Mechty_SSR_01": {
+   "bundle": "a4ffbe68907498163a800a8996ed9bfd.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "米什缇SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Beelneith_NPC_01": {
+   "bundle": "a61411242cb9dc81d30fa7f3ece2c022.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "贝欧尼斯"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PersicariaDoll_NPC_01": {
+   "bundle": "a61411242cb9dc81d30fa7f3ece2c022.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "人形帕斯卡"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lewis_SSR_01": {
+   "bundle": "a61411242cb9dc81d30fa7f3ece2c022.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "刘易斯SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_SopModJr_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "JR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MysteryMan_NPC_02": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "神秘人2"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Krasso_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克拉索"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dragon_02": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乔扎（幼）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dragon_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "乔扎（幼）展翅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_ArmedMale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "官方武装人员男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_ELID__01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "通用生骸",
+    "通用生骸A",
+    "通用生骸B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PMCMale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "雇佣兵男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MedicalMale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "医护人员男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_SpecialAgentMale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "特工男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nemesis_Human_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝人类"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenten_Suit_Protection_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "兰汀防护服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cocoon_Suit_levelup_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "茧二阶段"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Robella_Suit_GriffinUniform_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "洛贝拉一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Soppo_02": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "索普投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Soppo_GriffinUniform_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "索普一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kalina_Suit_Daily_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "格琳娜休闲服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kalina_Suit_InvesGroup_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "格琳娜防护服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Caldwell_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "科德韦尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Caldwell_Teacher_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "科德韦尔年轻"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Caldwell_Suit_Protection_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "科德韦尔防护服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lisa_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "丽萨"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nele_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奈乐"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_PMCFemale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "雇佣兵女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_ArmedFemale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "官方武装人员女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MedicalFemale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "医护人员女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_SpecialAgentFemale01_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "特工女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Laibnis_Suit_InvesGroup_01": {
+   "bundle": "a65f6efd1c89e03eaa3643e98c1578a9.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱布妮丝防护服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_NobleGuardian_01": {
+   "bundle": "c0eac335c7b8f654c4a47eb41c53ac4f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "财团人形"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Basti_01": {
+   "bundle": "c0eac335c7b8f654c4a47eb41c53ac4f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "贝丝蒂"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lydia_01": {
+   "bundle": "c0eac335c7b8f654c4a47eb41c53ac4f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莉迪亚"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Ada_01": {
+   "bundle": "c0eac335c7b8f654c4a47eb41c53ac4f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "佐伊"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_G41_01": {
+   "bundle": "c0eac335c7b8f654c4a47eb41c53ac4f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "芙铃"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_RNDmale_NPC_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "男性路人"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_RNDmale_NPC_02": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "男性路人戴帽子"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Flagg_NPC_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "弗拉格"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Daiyan_SSR_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黛烟SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Zhaohui_SSR_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "朝晖SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Jiangyu_SSR_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "绛雨SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Macqiato_SSR_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "玛绮朵SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Esther_NPC_01": {
+   "bundle": "c85994156a49b58010dbb6f2b271f828.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "埃丝特"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_CensorLeo_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "监察官雷欧"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_CaptainKellen_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "远征队长凯伦",
+    "莫科什誓卫军",
+    "莫科什誓卫军B",
+    "莫科什誓卫军C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiKnellA_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "噩兆小队A"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiKnellB_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "噩兆小队B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiKnellC_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "噩兆小队C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiKnellD_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "噩兆小队D"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nemesis_Paradeus_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "纳美西丝Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenten_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "兰汀"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Groza_Paradeus_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "闪电Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Charolic_Paradeus_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克罗丽科Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dandelion_NPC_02": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "丹德莱度假"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nyto_NPC_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "涅托"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sexdwarf_Paradeus_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "六分仪一形态Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Qiuhua_SSR_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "秋桦SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helena_Paradeus_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Vepley_Paradeus_01": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "维普蕾Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helena_NPC_02": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜附体"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helena_NPC_03": {
+   "bundle": "d128ae35cbd5ef1c3665a7f9fd2e419f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦娜D68"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_WomanA_NPC_01": {
+   "bundle": "d2916d42cd6c0b1f40362c6bbdf03200.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "埃斯梅"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Florence_SSR_01": {
+   "bundle": "d2916d42cd6c0b1f40362c6bbdf03200.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "芙洛伦SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Griffin_NPC_01": {
+   "bundle": "d4c7d3caef2370527c255ba10011795f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "爵士"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Havier_NPC_01": {
+   "bundle": "d4c7d3caef2370527c255ba10011795f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "哈维尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Olek_NPC_01": {
+   "bundle": "d4c7d3caef2370527c255ba10011795f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "奥列克"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Voymastina_SSR_02": {
+   "bundle": "d4c7d3caef2370527c255ba10011795f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "威玛西娜机甲"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bathilda_SSR_01": {
+   "bundle": "d4c7d3caef2370527c255ba10011795f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "巴希达SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Orpheoreon_Kid_01": {
+   "bundle": "d4c7d3caef2370527c255ba10011795f.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "欧菲露妮幼年"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_OldNormalMale01_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区老人男"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Snavel_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "斯奈贝尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Strauss_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "施特劳斯"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_WildHunt__01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "狂猎",
+    "狂猎B",
+    "狂猎C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_M16_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "白烨戈NPC"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_OldNormalFemale01_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区老人女"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Anonymous_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "米卡"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Fuchin_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "芙铃投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sasha_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "萨沙"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Valya_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "瓦利亚"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kamil_01": {
+   "bundle": "d6e467ecf70e3a21508ab1aa151054d7.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卡米尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Fernando_01": {
+   "bundle": "d91fbec101b699fb8abd342f817489ea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "费尔南"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sergey_01": {
+   "bundle": "d91fbec101b699fb8abd342f817489ea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "塞缪尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Katia_01": {
+   "bundle": "d91fbec101b699fb8abd342f817489ea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卡佳"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Chloe_01": {
+   "bundle": "d91fbec101b699fb8abd342f817489ea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "克洛伊"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Anya_01": {
+   "bundle": "d91fbec101b699fb8abd342f817489ea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "梅芙"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Celia_01": {
+   "bundle": "d91fbec101b699fb8abd342f817489ea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "希丽雅投放",
+    "希丽雅（桑朵版）"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Zimmermann_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "齐默尔曼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Konny_NPC_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "柯尼"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Easley_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "伊斯雷"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Jude_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "裘德"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Luca_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "卢卡"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Lenten_NPC_02": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "兰汀一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Acicular_Meta_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "针兵器"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helen_SSR_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helen_Suit_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helen_SSR_02": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦礼服"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helen_Suit_02": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦曼尼安保"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Helen_Suit_03": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海伦摊牌"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Giselle_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "吉塞拉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dusevnyj_Suit_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "杜莎妮一代"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Bereifel_NPC_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "贝瑞菲尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Eagletta_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "伊格蕾塔投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Hazel_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "海泽尔"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Intruder_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "干扰者"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Heli_NPC_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "赫利"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cordyceps_01": {
+   "bundle": "e5fff16fe083f15d50146165d61b8e98.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "珂狄赛普",
+    "珂狄赛普A",
+    "珂狄赛普B"
+   ],
+   "hasDrawables": true
+  },
+  "SoundOnly_02": {
+   "bundle": "e8a9ec37a51331ecf734af4a1af6aaf3.bundle",
+   "pos": [
+    0.0,
+    540.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 1,
+   "charLabels": [
+    "SoundOnly_02",
+    "声道讯息",
+    "声道讯息B"
+   ],
+   "hasDrawables": false
+  },
+  "SoundOnly_03": {
+   "bundle": "e8a9ec37a51331ecf734af4a1af6aaf3.bundle",
+   "pos": [
+    0.0,
+    540.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 1,
+   "charLabels": [
+    "SoundOnly_03"
+   ],
+   "hasDrawables": false
+  },
+  "CHA_Bibi_NPC_03": {
+   "bundle": "eb159176c1d42f59ba14d6b8a30eec76.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "小哔丹德莱"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Springfield_NPC_SP": {
+   "bundle": "eb159176c1d42f59ba14d6b8a30eec76.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "春田少1"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Peri_SSR_01": {
+   "bundle": "eb159176c1d42f59ba14d6b8a30eec76.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "佩莉SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Mopro1.5_NPC_01": {
+   "bundle": "eb159176c1d42f59ba14d6b8a30eec76.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莫普1.5"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Suomi_Rest_01": {
+   "bundle": "eccbf71c95596e491dc36e4ad40b0c88.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "索米Rest"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Unitas_NPC_01": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "帕拉蒂斯徒从"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Unitas_NPC_02": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "年轻帕拉蒂斯徒从"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Crifium_NPC_01": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "赫瑞尤"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Macqiato_SSR_02": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "玛绮朵小熊"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Andoris_SSR_01": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "安朵丝SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Colphne_Paradeus_01": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "寇尔芙Paradeus"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Niter_NPC_01": {
+   "bundle": "edcb1731cf161581ceffb28341605b32.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "妮特",
+    "妮特A",
+    "妮特B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Dmitriy_Young_NPC": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "德米特里年轻"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Nikolay_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "尼古拉"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MysteryMan_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "神秘人"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_MangiEmployee_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "曼尼安保成员",
+    "曼尼安保成员B",
+    "曼尼安保成员A",
+    "曼尼安保成员C"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Fadei_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "斐狄"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Rurik_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "留里克"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Blusphere_NPC_02": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "蓝雪球战损"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cocoon_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "茧"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Levva_SSR_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱娅SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Alf_SSR_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "埃芙SSR",
+    "埃芙B"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Robella_SSR_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "洛贝拉SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sop_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "索普NPC"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_G11_Suit_MaidUniform": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "G11女仆"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Laibnis_NPC_01": {
+   "bundle": "f66a0dbfbe0ba7445858f80dbf44b839.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莱布妮丝"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Phaetusa_SSR_01": {
+   "bundle": "f8dd18e1aef1ccf3415e32c244c215b3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "翡图萨SSR"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Sweeper_NPC_01": {
+   "bundle": "f8dd18e1aef1ccf3415e32c244c215b3.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "清道夫"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_CaptainKellen_NPC_02": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莫科什誓卫军D"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_CaptainKellen_NPC_03": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莫科什誓卫军E"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_CaptainKellen_NPC_04": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "莫科什誓卫军F"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Yellow_FemaleWorker_01": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "黄区女工"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cheyanne_01": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "夏安"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cheyanne_02": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "夏安战损"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Cheyanne_03": {
+   "bundle": "fcf11d8a4a182c9314cdf3d780e39cad.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 3,
+   "charLabels": [
+    "夏安仓管"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Tuck_01": {
+   "bundle": "f2d4fa3dd3b53b0918cdfa71180c4aea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 1,
+   "charLabels": [
+    "塔克喵"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Kuro_02": {
+   "bundle": "f2d4fa3dd3b53b0918cdfa71180c4aea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 1,
+   "charLabels": [
+    "卡萝投放"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_Serika_01": {
+   "bundle": "f2d4fa3dd3b53b0918cdfa71180c4aea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 1,
+   "charLabels": [
+    "塞莉卡"
+   ],
+   "hasDrawables": true
+  },
+  "CHA_C19_01": {
+   "bundle": "f2d4fa3dd3b53b0918cdfa71180c4aea.bundle",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1300.0,
+    1300.0,
+    1.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "childCount": 1,
+   "charLabels": [
+    "C19"
+   ],
+   "hasDrawables": true
+  }
+ }
+}

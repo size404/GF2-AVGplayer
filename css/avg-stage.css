@@ -1,0 +1,1679 @@
+/* =========================================================
+ * GF2 AVG Stage — 舞台视觉唯一源（<link> 在内联 </style> 之后，别往 index.html 里加）
+ *
+ * 真值来源（按可信度排序，改之前先看第一手）：
+ *   1) 运行时采样 tools/avg_runtime_probe.py → _analyze/runtime/（材质、TMP、相机投影）
+ *   2) 真机抓屏  tools/watch_avg_live.py → _analyze/ref/live_avg_*.png / narr_*.png
+ *      （客户区 3840x2160，÷2 得 1080 空间；对白与旁白的位置已按此校准到 ±1px）
+ *   3) 预制体    tools/dump_avg_ui_layout.py → docs/prefabs/avg_ui/README.md
+ *      （字号、配色、层级可信；**rect 不可信**，Utage 运行时会重排文字块）
+ *   4) B 站录像  _analyze/ref/frames/（有损，只用来交叉验证）
+ *
+ * 窗口四态（主线 887 本里的用量）：AVGWindow 12355 / AVGNarrator 11037 /
+ *   AVGCg 85 / AVGWindowFull 59。普通对白底板使用官方黑色渐变贴图，
+ *   旁白底板使用独立的 rgb(15,26,30)/.94 面板，贴底并随行数长高。
+ * ========================================================= */
+
+/* 游戏 UI 真正用的中文字体：Unity Font 对象名叫「Noto Sans S Chinese」，
+   m_FontNames 暴露出实际是 HarmonyOS Sans SC。按剧情 4064 个字符重剪成 woff2，
+   见 tools/export_ui_font.py 与 assets/font/font_manifest.json。 */
+@font-face {
+  font-family: "GF2 UI";
+  src: url("../assets/font/gf2-ui-medium.woff2") format("woff2");
+  font-weight: 400 500;
+  font-display: block;
+}
+@font-face {
+  font-family: "GF2 UI";
+  src: url("../assets/font/gf2-ui-bold.woff2") format("woff2");
+  font-weight: 600 900;
+  font-display: block;
+}
+
+.stage {
+  --tx: #ffffff;
+  --tx-dim: #cccccc;      /* Utage readColor 0.8 */
+  --tx-white: #f2f4f5;
+  --gold: #e8c56a;
+  /* 舞台内元素（.log-panel / .corner-deco / .choice）自己要用到的主题变量。
+   * 这些值原本只在 css/index.css 的 :root 里，工坊那页没有 → 缺了会静默退回继承值
+   * （日志条的字号、角标颜色、选项字号都会不对）。
+   * 声明在 .stage 上：两页自动都有，且作用域就限在舞台内。值与 index.css 同值。 */
+  --c-speak: #f7ae04;
+  --font-l: clamp(1.05rem, .7rem + .9vw, 1.55rem);
+  --c-text-hi: #ece8dc;
+  --c-amber-dim: #8a6118;
+  font-family: "GF2 UI", "Noto Sans SC", "Microsoft YaHei", "Noto Sans", sans-serif;
+  letter-spacing: .04em;
+}
+
+/* 回想日志浮层头部的角标（原本在 css/index.css） */
+.corner-deco { color: var(--c-amber-dim); display: flex; margin-bottom: -2px; }
+
+.avg-layer { position: absolute; z-index: 10; }
+
+/* ---- AVGWindow 对白（真值：bundle 885eea9fcca73bdadde4ecd6a3af1312 / env60
+   预制体 AVGWindow，画布 1920x1080，1cqw=19.2px、1cqh=10.8px）----
+     GrpBottom/GrpDialogue      0,794 1920x286   → 预制体静态矩形
+     GrpName/Text_Name        135,876 1701x36    TMP 字号 28  → 左 7.03cqw
+     GrpName/GrpSound          88,883 28x22      声波图标
+     Content/GrpContent       135,914 1660x150   TMP 字号 24
+     GrpArrow/IconArrow       1835,1032 20x20    Icon_AVG_Btn_Next */
+/* 位置按**真机抓屏**校准（tools/watch_avg_live.py → _analyze/ref/live_avg_*.png，
+   3840x2160 客户区 ÷2 得 1080 空间）：名字墨迹左 163 / 顶 838，台词墨迹左 164 / 顶 889，
+   四帧完全一致。预制体写的 135/876 是编辑器里的静态值，运行时 Utage 会重排文字块，
+   所以这里以抓屏为准；字号仍按预制体 TMP 28/24（墨迹高 30/27px 正好印证）。 */
+.avg-window {
+  left: 0; right: 0; top: 76.3cqh; bottom: 0;
+  min-height: 0; padding: 0 10cqw 0 8.49cqw;
+  background: none; box-shadow: none;
+  color: #fff; z-index: 10;
+}
+/* 原版 Img_AVG_Frame_Bg / 顶点 alpha 232/255，在 R8G8B8A8_SRGB 线性空间混合；
+   SVG feFuncA 把 alpha ramp 按线性衰减等价换算到浏览器 sRGB 混合域，避免底部压过暗。 */
+.avg-window.dialogue::before {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 31.5cqh;
+  background: url("../assets/gf2ui/avg_frame_bg.png") center / 100% 100% no-repeat;
+  opacity: .9098;
+  filter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='l' color-interpolation-filters='sRGB'%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0.0239 0.0484 0.0735 0.0993 0.1260 0.1534 0.1818 0.2112 0.2418 0.2736 0.3068 0.3417 0.3785 0.4175 0.4592 0.5042 0.5534 0.6081 0.6707 0.7458'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3C/svg%3E#l");
+  pointer-events: none;
+  z-index: -1;
+}
+.avg-window .voice-ic { position: absolute; left: 6.04cqw; top: .65cqh; height: 2.04cqh; }
+.avg-window .voice-ic img { height: 100%; width: auto; display: block; filter: drop-shadow(0 1px 2px #000c); }
+.avg-window .voice-ic.hidden { display: none; }
+/* 语音声波：官方预制体 AVGWindow/Root/.../GrpName/GrpSound/SoundWave 是 MonoBehaviour
+ * （字段 AudioSourcer / ImagePath / ImageMaxSize / ImageSpacing / Range）—— 也就是**按
+ * 语音响度画环形声波**，不是一张静态图。官方贴图已导出（assets/avg_ui/Sprites/
+ * Img_AVG_SoundOnly_Round1..4 / Shadow / Shadow1 / Dot1 / Arrow1..2），本作的
+ * SoundWave 是 `Img_AVG_SoundOnly_Wave4.png` 一张静止图。
+ * 这里用 canvas 叠在图标上：响度取 StoryAudio.voiceLevel()（与 Live2D 口型同一个
+ * AnalyserNode 旁路取样），按响度把 Round1..4 画成一组向外扩散的弧。
+ * 注意只服务**对白窗**（旁白/全屏/CG/回忆窗里没有 GrpSound 节点，见下方各 display:none）。 */
+.avg-window .voice-ic .voice-wave {
+  position: absolute; left: 50%; top: 50%;
+  width: 3.4cqh; height: 3.4cqh; transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.avg-window .voice-ic .voice-wave.hidden { display: none; }
+.avg-window .speaker {
+  color: #fff; font-size: 3.15cqh; font-weight: 700; letter-spacing: .02em;
+  line-height: 3.33cqh; height: 3.33cqh; margin-bottom: 1.76cqh;
+  text-shadow: 0 1px 3px #000d, 0 0 10px #0009;
+}
+.avg-window .speaker:empty { display: none; }
+.avg-window .text {
+  color: #fff; font-size: 2.59cqh; font-weight: 500;
+  white-space: pre-wrap; line-height: 1.5;
+  text-shadow: 0 1px 3px #000d, 0 0 10px #0009;
+}
+.avg-window .text.read { color: #cccccc; }
+
+/* ---- GF1 复古消息窗（GF1AVGWindow）---------------------------------------
+ * 几何/字号由 utage-stage `_applyWindowGeometry('gf1')` 内联落（backboard 1584×228、
+ * 名字 TMP28、正文 TMP24，见 docs/prefabs/avg_ui/GF1AVGWindow.layout.md）。
+ * 这里补贴图层：window 的 background-image 是 ImgBg（Img_AVGVersion1Panel_Bg，
+ * Sprite 9-slice 492×120 border 377/55/110/57）；::before 是 ImgDot1-4 的低透明度
+ * 点阵（Img_AVGVersion1Panel_Dot，tiled，颜色 .937 × alpha .031）；::after 是
+ * ImgMask（黑色 #000 × alpha .031）。素材都在 assets/avg_ui/Sprites/。 */
+.avg-window.gf1 {
+  padding: 0;
+  border: 0;
+  color: #efefef;
+}
+.avg-window.gf1 .speaker { color: #efefef; text-shadow: 0 1px 2px #000b; }
+.avg-window.gf1 .text { color: #efefef; text-shadow: 0 1px 2px #000b; }
+/* 背板 9-slice：Sprite.m_Border = 377/55/110/57（left/bottom/right/top，sprite 492×120）。
+ * 用独立子层承载，border-width 会吃掉 content box、影响名字/正文的绝对坐标，所以
+ * 不直接放在 window 上；slice 宽度换 cq 单位（377/1920 cqw 等）随舞台缩放。 */
+.avg-window.gf1 > .gf1-skin {
+  position: absolute; inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  border-style: solid;
+  border-width: 5.2778cqh 5.7292cqw 5.0926cqh 19.6354cqw;
+  border-image-source: url("../assets/avg_ui/Sprites/Img_AVGVersion1Panel_Bg.png");
+  border-image-slice: 57 110 55 377;
+  border-image-width: 5.2778cqh 5.7292cqw 5.0926cqh 19.6354cqw;
+  border-image-repeat: stretch;
+  background: rgba(8, 10, 14, .92);
+}
+.avg-window.gf1::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("../assets/avg_ui/Sprites/Img_AVGVersion1Panel_Dot.png");
+  background-repeat: repeat;
+  background-size: 1.0417cqw 1.0417cqw;
+  opacity: .031;
+  pointer-events: none;
+  z-index: 1;
+}
+.avg-window.gf1::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: rgba(0, 0, 0, .031);
+  pointer-events: none;
+  z-index: 1;
+}
+.avg-window.gf1 .speaker,
+.avg-window.gf1 .text { z-index: 2; }
+
+/* ---- GF1 窗口 chrome（GrpTop：记录 / 自动 / 画面 / 跳过）---------------------
+ * 官方 GF1AVGWindow 是整窗 1920×1080 预制体：底部对话背板（ImgBg）之外，顶部还有
+ * GrpTop 的四个按钮。本仓在 GF1 模式用独立覆盖层 #gf1-chrome 扛这些按钮，并把
+ * Global 顶栏隐藏，避免两套控件并存。图标全部官方 sprite，位置按 layout.md 的
+ * 1920 画布矩形换算 cq 单位。 */
+#stage.gf1-mode .avg-topbar { display: none; }
+.gf1-chrome {
+  position: absolute; inset: 0;
+  z-index: 12;
+  pointer-events: none;
+}
+.gf1-chrome.hidden { display: none; }
+.gf1-chrome button {
+  position: absolute;
+  background: none; border: 0; padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  filter: drop-shadow(0 1px 2px #000a);
+}
+.gf1-chrome button:hover { opacity: .82; }
+.gf1-chrome .gf1-btn {
+  top: 2.0370cqh;
+  width: 3.9583cqw; height: 7.0370cqh;
+}
+.gf1-chrome .gf1-btn img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.gf1-chrome .gf1-log { left: 2.5cqw; }
+.gf1-chrome .gf1-auto { left: 7.6042cqw; }
+.gf1-chrome .gf1-visual { left: 12.5cqw; }
+.gf1-chrome .gf1-skip {
+  top: 1.8519cqh; right: 7.2917cqw;
+  width: 5.4167cqw; height: 4.2593cqh;
+}
+.gf1-chrome .gf1-skip img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.gf1-chrome .gf1-skipall {
+  top: 2.0370cqh; right: 13.75cqw;
+  width: 6.8229cqw; height: 3.1481cqh;
+  display: flex; align-items: center; justify-content: center; gap: .3cqw;
+}
+.gf1-chrome .gf1-skipall .bg {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: fill; opacity: .9;
+}
+.gf1-chrome .gf1-skipall span {
+  position: relative;
+  color: #efefef; font-size: 1.7cqh; font-weight: 700;
+  letter-spacing: .04em; white-space: nowrap;
+  text-shadow: 0 1px 2px #000c;
+}
+
+.avg-window .text .caret {
+  display: inline-block; width: .42em; height: .95em;
+  background: #fff; vertical-align: -2px; margin-left: 3px;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+.avg-window .next-arrow {
+  position: absolute; right: 3.18cqw; bottom: 4.6cqh;
+  width: auto; height: 1.85cqh;
+  background: url("../assets/gf2ui/ic_next.png") no-repeat center/contain;
+  animation: arrowFloat 1.15s linear infinite;
+  pointer-events: none;
+}
+.avg-window .next-arrow.hidden { display: none; }
+/* 「继续」箭头浮动（官方真值，2026-10-02 实机实测 169 次观测）：
+ * · 对象 GraphicManager/.../AVGNarrator/.../GrpArrow/IconArrow，局部 Y 在
+ *   10.0025..17.9897 之间走 = 幅度 7.99 Unity 单位；
+ *   screenCorners 实测 2.40 px / 单位（2160 高画布）→ 动画幅度 19.18 px
+ *   = 画布高的 **0.89%**。
+ * · 周期实测 **1.15s**（三段连续观测各界独立量得 1.143 / 1.190 / 1.123s）。
+ * · `color` 与 `canvasRenderer.alpha` **169/169 全为 1 → 官方没有透明度脉冲**；
+ *   旧实现是 `opacity .35→1` 呼吸 + 2px 位移，两处都改：
+ *   幅度 2px→0.89cqh（≈9.6px @1080 舞台），去掉 opacity。
+ * · 注意 `IconArrow.lossyScale` 恒为 0.01，**不能**拿它换算屏幕位移（会差 240 倍），
+ *   上面用的是 screenCorners 实测值。 */
+@keyframes arrowFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(.89cqh); }
+}
+.avg-window .brand-tag { display: none; }
+
+.avg-video-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  background: #000;
+}
+/* C-07：视频多语言音轨用的独立 <audio>（不参与布局，仅走 WebAudio 总线） */
+.avg-video-audio { display: none; }
+.avg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+  z-index: 0;
+}
+/* 官方视频无原生控件（UICamera 全屏画面 + cancel 缺省 true）：自绘跳过/播放按钮。 */
+.avg-video-skip {
+  position: absolute;
+  right: 2.2cqw;
+  top: 2.2cqh;
+  z-index: 2;
+  padding: .5cqh 1.2cqw;
+  border: 1px solid #ffffff3d;
+  border-radius: 4px;
+  background: #0b0d12b8;
+  color: #e8ecf3;
+  font: 600 12px/1.2 system-ui, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.avg-video-skip:hover { background: #1a2030d8; }
+.avg-video-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  padding: 1.6cqh 3.2cqw;
+  font: 600 16px/1.2 system-ui, "Segoe UI", sans-serif;
+  color: #fff;
+  background: #2b3b5cf0;
+  border: 1px solid #7fa4ff66;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* AVGWindowFull：全屏独白（GrpBlankScreenText/Text_Content 140,326 1000x69，TMP 28） */
+.avg-window.full {
+  top: 30.19cqh; bottom: auto; left: 7.29cqw; right: 7.29cqw;
+  padding: 0;
+  background: none; min-height: 0;
+  width: auto; box-shadow: none; text-align: center;
+}
+.avg-window.full .text { font-size: 3.15cqh; font-weight: 600; text-shadow: 0 1px 3px #000d, 0 0 12px #000a; }
+.avg-window.full .speaker,
+.avg-window.full .brand-tag,
+.avg-window.full .next-arrow,
+.avg-window.full .voice-ic { display: none; }
+/* AVGNarrator：运行时 WorldToScreenPoint 真值，见 official-03/snapshot.json。
+   3840x2160：面板 (172.8,1713.6,3494.4,403.2)，正文起点 (268.8,1809.6)。
+   TMP 字号24、字距0、行距12；两行 rect 高57.03，行推进29.95。
+   点阵使用已导出的 Img_Mail_Dot；颜色、透明度来自实际组件。 */
+.avg-window.mono-box {
+  left: 4.5cqw; right: 4.5cqw; bottom: 2cqh; top: auto;
+  min-height: 18.6667cqh;
+  background: rgba(15, 26, 30, .941176);
+  border: none;
+  border-radius: .4444cqh;
+  box-shadow: 0 0 .8889cqh rgba(0, 0, 0, .3);
+  padding: 4.4444cqh 2.5cqw;
+  display: block;
+}
+.avg-window.mono-box::before {
+  content: ""; position: absolute; inset: 1.2222cqh .6875cqw;
+  border: .1111cqh solid rgba(201, 200, 206, .019608);
+  border-radius: .2222cqh; pointer-events: none;
+}
+.avg-window.mono-box::after {
+  content: ""; position: absolute; right: 1.25cqw; top: 2cqh;
+  width: 2.125cqw; height: .6667cqh;
+  background: url("../assets/gf2ui/avg_accent.png") center/100% 100% no-repeat;
+  pointer-events: none;
+}
+.narrator-details { display: none; }
+.mono-box .narrator-details {
+  display: block; position: absolute; inset: 1.1111cqh .625cqw;
+  overflow: hidden; pointer-events: none;
+}
+.narrator-details i {
+  position: absolute; width: 12.875cqw; height: 34.2222cqh;
+  background: url("../assets/gf2ui/avg_dot.png") center/100% 100% no-repeat;
+  opacity: .031373;
+}
+.narrator-details i:first-child { left: 0; top: 0; }
+.narrator-details i:last-child { right: 0; bottom: 0; transform: rotate(180deg); }
+.avg-window.mono-box .speaker,
+.avg-window.mono-box .brand-tag,
+.avg-window.mono-box .voice-ic { display: none; }
+.avg-window.mono-box .next-arrow {
+  right: 1.625cqw; bottom: 2.2222cqh; width: 2.2222cqh; height: 2.2222cqh;
+}
+.avg-window.mono-box .text {
+  position: relative;
+  color: #efefef; font-size: 2.6667cqh; font-weight: 400; white-space: pre-wrap;
+  letter-spacing: 0; line-height: 1.2483; text-align: left; text-shadow: none;
+}
+/* AVGCg 电影黑边：上下各 64px（5.93cqh）不透明黑，压在立绘之上、文字之下 */
+.cg-bars {
+  position: absolute; inset: 0; z-index: 10000;
+  pointer-events: none; opacity: 0;
+  transition: opacity .35s ease;
+}
+.cg-bars i { position: absolute; left: 0; right: 0; height: 5.93cqh; background: #000; }
+.cg-bars i:first-child { top: 0; }
+.cg-bars i:last-child { bottom: 0; }
+.stage.cg-mode .cg-bars { opacity: 1; }
+.stage.cg-style2 .cg-bars { display: none; }
+
+/* AVGCg：CG 字幕（GrpContent 80,824 1760x182，TMP 24×1.17≈28 居中） */
+.avg-window.cg {
+  left: 4.17cqw; right: 4.17cqw; top: 75.5cqh; bottom: 6.85185cqh;
+  background: none; min-height: 0; padding: 0;
+  text-align: center; box-shadow: none;
+}
+/* GrpContent's bottom inset changes from 74 to 44 px on the 1080 px reference canvas. */
+.stage.cg-style2 .avg-window.cg { bottom: 4.07407cqh; }
+.stage.cg-style2 .avg-window.cg .text { position: relative; top: 2.77778cqh; }
+.avg-window.cg .speaker,
+.avg-window.cg .brand-tag,
+.avg-window.cg .next-arrow,
+.avg-window.cg .voice-ic { display: none; }
+.avg-window.cg .text {
+  color: #fff; font-size: 2.69cqh; font-weight: 500; white-space: pre-wrap;
+  text-shadow: 0 1px 3px #000d;
+}
+.avg-window.cg .text .sp-prefix { color: #9fd4e8; font-weight: 600; }
+
+/* ---- AVGRecordPaperDialog / AVGRecordAudioDialog：回忆·整屏面板 ----
+   真值：docs/prefabs/avg_ui/AVGRecord*.tree.json（矩形/字号/颜色，2026-09-29 导出），
+   贴图靠 gf2_tools 的 bundle 索引库按 pathID 反查补齐（11 张，含两张整屏背板），
+   见 tools/export_avg_record_ui.py → assets/avg_ui/record/ + data/np/avg_record_ui.json。
+   用量：PaperDialog 30 次 / AudioDialog 7 次（全量 2224 本，2026-09-29 重测）。
+   此前未实现 —— applyWindow 的 `WINDOW_MAP[name] || 'avg'` 把它们**静默**退成对白窗。
+   结构（Content 396,204 1128x672 / 457,204 1005x672）：
+     图标 32x32 @内容左上(0,10) · 标题 TMP28 @+44px · 分隔线 @+60px(纸)/+52px(语音)
+     正文 TMP20 行距12 @+86px 高586px 可滚动 · 底线 @内容底+2px
+   主色取自预制体 Image.color：纸 rgb(171,149,103)、语音 rgb(166,177,202)。
+   贴图本身是白色字形，用 mask 上色 —— 与 Unity 的 Image.color 染色同一语义。
+   未还原（几乎不可见，量过再补）：GrpLine2 的 Img_1 角标、Text1/Text2 页码（α≈0.10）；
+   背板按 cover 裁切（预制体 preserveAspect=1 会留边，1024x512 图盖不满 16:9）。 */
+.avg-window.paper,
+.avg-window.audio {
+  inset: 0; padding: 19.81cqh 0 0 20.63cqw;   /* 内容顶+10px = 标题行 */
+  box-shadow: none; overflow: hidden;
+}
+.avg-window.audio { padding-left: 23.8cqw; }
+.avg-window.paper {
+  background: url("../assets/avg_ui/record/Img_ArchivesCenter_RecordBg2.png") center/cover no-repeat;
+  --rec-accent: rgb(171, 149, 103);
+  --rec-icon: url("../assets/avg_ui/record/Icon_ArchivesCenter_Record_Paper.png");
+  --rec-line-top: url("../assets/avg_ui/record/Img_AVG_RecordLine2.png");
+  --rec-line-top-h: .28cqh;                     /* 3px 细线 */
+  --rec-line-top-y: 24.44cqh;                   /* 264/10.8 */
+}
+.avg-window.audio {
+  background: url("../assets/avg_ui/record/Img_ArchivesCenter_RecordBg4.png") center/cover no-repeat;
+  --rec-accent: rgb(166, 177, 202);
+  --rec-icon: url("../assets/avg_ui/record/Icon_ArchivesCenter_Record_Audio.png");
+  --rec-line-top: url("../assets/avg_ui/record/Img_AVG_RecordLine1.png");
+  --rec-line-top-h: 1.48cqh;                    /* 16px 装饰线（图 868x24） */
+  --rec-line-top-y: 23.7cqh;                    /* 256/10.8 */
+}
+/* 标题上/内容底两条分隔线：绝对定位，mask 上色 */
+.avg-window.paper::before,
+.avg-window.audio::before,
+.avg-window.paper::after,
+.avg-window.audio::after {
+  content: ""; position: absolute; left: 20.63cqw; pointer-events: none;
+  background: var(--rec-accent);
+}
+.avg-window.audio::before, .avg-window.audio::after { left: 23.8cqw; }
+.avg-window.paper::before, .avg-window.audio::before {
+  top: var(--rec-line-top-y);
+  width: 58.75cqw; height: var(--rec-line-top-h);
+  -webkit-mask: var(--rec-line-top) left center/100% 100% no-repeat;
+  mask: var(--rec-line-top) left center/100% 100% no-repeat;
+}
+.avg-window.audio::before { width: 52.34cqw; }
+.avg-window.paper::after, .avg-window.audio::after {
+  top: 81.3cqh;                                 /* 878/10.8 */
+  width: 58.75cqw; height: .19cqh;              /* 2px */
+  -webkit-mask: url("../assets/avg_ui/record/Img_Line2.png") left center/100% 100% no-repeat;
+  mask: url("../assets/avg_ui/record/Img_Line2.png") left center/100% 100% no-repeat;
+}
+.avg-window.audio::after {
+  width: 52.34cqw; opacity: .071;               /* 预制体 Image.color 的 a=0.071 */
+  -webkit-mask-image: url("../assets/avg_ui/record/Img_Squarex4.png");
+  mask-image: url("../assets/avg_ui/record/Img_Squarex4.png");
+}
+/* 标题：图标 + TMP28，主色与预制体一致 */
+.avg-window.paper .speaker,
+.avg-window.audio .speaker {
+  position: relative; margin: 0 0 0 2.29cqw;    /* 标题在内容左 +44px，图标在 +0 */
+  height: 2.96cqh; line-height: 2.96cqh;        /* 32px */
+  color: var(--rec-accent); font-size: 2.59cqh; font-weight: 600;
+  letter-spacing: .04em; text-shadow: none;
+}
+.avg-window.paper .speaker::before,
+.avg-window.audio .speaker::before {
+  content: ""; position: absolute; left: -2.29cqw; top: 0;
+  width: 1.67cqw; height: 2.96cqh;              /* 32x32 */
+  background: var(--rec-accent);
+  -webkit-mask: var(--rec-icon) center/contain no-repeat;
+  mask: var(--rec-icon) center/contain no-repeat;
+}
+/* 正文：TMP20、行距 12px(1.5)、可滚动（预制体 GrpDescribe 586px 高） */
+.avg-window.paper .text,
+.avg-window.audio .text {
+  margin-top: 4.07cqh;                          /* 86-42=44px */
+  height: 54.26cqh;                             /* 586px */
+  color: var(--tx-white); font-size: 1.85cqh; font-weight: 400;
+  line-height: 1.5; text-align: left; white-space: pre-wrap;
+  text-shadow: none; overflow-y: auto; overscroll-behavior: contain;
+}
+.avg-window.paper .text .caret,
+.avg-window.audio .text .caret { display: none; }
+.avg-window.paper .speaker:empty::before,
+.avg-window.audio .speaker:empty::before { display: none; }
+/* 预制体里这两个窗没有 GrpArrow / GrpSound 节点：不显示翻页箭头与声波图标 */
+.avg-window.paper .next-arrow, .avg-window.audio .next-arrow,
+.avg-window.paper .voice-ic, .avg-window.audio .voice-ic { display: none; }
+
+/* ---- 顶栏（真值：AVGWindow/Root/GrpTop 1920x80，图标 36x36）----
+     BtnShowLog 40,20 36x36 · BtnVisual 120,20 36x36 → 左 2.08cqw、顶 1.85cqh、间距 44px
+     Right 容器右边到 1880（离右缘 40px）、顶 24、LayoutGroup spacing=32
+     按钮内 icon+文字 spacing=8，文字 TMP 字号 24
+   无底板，图标直接浮在场景上；自动开启时整组转琥珀 #f7ae04。 */
+.avg-topbar {
+  position: absolute; left: 0; right: 0; top: 0; z-index: 30;
+  display: flex; justify-content: space-between; align-items: flex-start;
+  /* 顶栏按真机抓屏校准：图标墨迹实起于 x52 y33（预制体 rect 是 40,20 36x36，
+     差的是 Image 在 36x36 里居中后 glyph 自身的留白），所以容器再往右下挪 10px */
+  padding: 2.78cqh 2.6cqw 0 2.6cqw;
+  pointer-events: none;
+}
+.avg-topbar .tb-left, .avg-topbar .tb-right { display: flex; align-items: center; pointer-events: auto; }
+.avg-topbar .tb-left { gap: 2.29cqw; }
+.avg-topbar .tb-right { gap: 1.67cqw; }
+.avg-topbar button {
+  background: none; border: none; padding: 0; margin: 0;
+  display: flex; align-items: center; gap: .42cqw;
+  color: #fff; cursor: pointer; line-height: 1;
+  filter: drop-shadow(0 1px 3px #000c);
+}
+.avg-topbar button:hover { opacity: .85; }
+.avg-topbar .tb-ic img { height: 3.0cqh; width: auto; display: block; }
+.avg-topbar .tb-txt img { height: 2.5cqh; width: auto; display: block; }
+.avg-topbar .tb-txt span { font-size: 2.5cqh; font-weight: 700; letter-spacing: .06em; white-space: nowrap; }
+.stage :is(#ctrl-auto, #ctrl-hide, #gf1-btn-auto, #gf1-btn-visual)[hidden] { display: none; }
+#ctrl-auto.on { color: #f7ae04; }
+#ctrl-auto.on img { filter: sepia(1) saturate(4) hue-rotate(-8deg) brightness(1.05); }
+/* 倒计时环跟随图标中心，保持独立于标签宽度的圆形尺寸。 */
+#ctrl-auto .auto-icon { position: relative; flex: none; }
+#ctrl-auto .auto-icon::after {
+  content: ""; position: absolute; top: 50%; left: 50%;
+  width: 3.1cqh; height: 3.1cqh;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border-radius: 50%;
+  opacity: 0; transition: opacity .18s linear;
+  background: conic-gradient(currentColor calc(var(--auto-left, 0) * 360deg),
+                             transparent 0);
+  -webkit-mask: radial-gradient(closest-side, transparent 83%, #000 87%);
+  mask: radial-gradient(closest-side, transparent 83%, #000 87%);
+}
+#ctrl-auto.on .auto-icon::after { opacity: .85; }
+#ctrl-log.on { opacity: .6; }
+.choices {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* 12.rdc，3840×2160 取半：底板 668×72，行中心 417、521、624。 */
+  --choice-px: .092592593cqh;
+  gap: calc(31 * var(--choice-px));
+  /* 12.rdc EID 464 (A29008 r260): 无 GaussianGlass，UI/Default 全屏压暗 MAE 最优近似 */
+  background: rgba(12, 26, 28, 0.8);
+  padding-bottom: calc(38 * var(--choice-px));
+}
+.choices.on { display: flex; }
+.choices:focus { outline: 0; }
+.stage:has(> .choices.on) > :is(.avg-topbar, .avg-window, .gf1-chrome) {
+  visibility: hidden;
+  pointer-events: none;
+}
+.choice {
+  position: relative;
+  isolation: isolate;
+  width: min(calc(668 * var(--choice-px)), 90%);
+  min-height: calc(72 * var(--choice-px));
+  padding: calc(7 * var(--choice-px)) calc(40 * var(--choice-px));
+  text-align: center;
+  color: #c9c8ce;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: calc(22 * var(--choice-px));
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  letter-spacing: 0;
+  --choice-bg: #384b53;
+  --choice-chat: #c0c3c8;
+  --choice-dot: #43464e;
+  --choice-bg-sprite: url("../assets/avg_ui/selection/Img_Fillet_x6Shadow_Normal.png");
+  --choice-frame-sprite: url("../assets/avg_ui/selection/Img_Frame_x3b_Normal.png");
+}
+.choice:is(:hover, :focus-visible, :active) {
+  outline: 0;
+  color: #38444b;
+  transform: scale(1.025);
+  --choice-bg: #c9c8ce;
+  --choice-chat: #46443f;
+  --choice-dot: #aeaca8;
+  --choice-bg-sprite: url("../assets/avg_ui/selection/Img_Fillet_x6Shadow_Highlighted.png");
+  --choice-frame-sprite: url("../assets/avg_ui/selection/Img_Frame_x3b_Highlighted.png");
+}
+.choice-plate, .choice-highlight, .choice-icon { position: absolute; pointer-events: none; }
+.choice-plate {
+  inset: 0;
+  z-index: -1;
+  border-radius: calc(6 * var(--choice-px));
+  background: var(--choice-bg);
+  box-shadow: 0 0 calc(8 * var(--choice-px)) #141b1e80;
+}
+.choice-plate::before, .choice-plate::after, .choice-highlight::before, .choice-highlight::after,
+.choice-icon::before, .choice-icon::after { content: ""; position: absolute; }
+.choice-plate::before {
+  inset: calc(-8 * var(--choice-px));
+  border: solid calc(15 * var(--choice-px)) transparent;
+  border-image: var(--choice-bg-sprite) 15 fill stretch;
+}
+.choice-plate::after {
+  inset: calc(4 * var(--choice-px));
+  border: solid calc(7 * var(--choice-px)) transparent;
+  border-image: var(--choice-frame-sprite) 7 stretch;
+  opacity: .5;
+}
+.choice-highlight {
+  display: none;
+  inset: calc(-4 * var(--choice-px));
+  border: solid calc(9 * var(--choice-px)) #fff;
+  border-image: url("../assets/avg_ui/selection/Img_Frame_x6b.png") 9 stretch;
+}
+.choice:is(:hover, :focus-visible, :active) .choice-highlight { display: block; }
+.choice-highlight::before, .choice-highlight::after {
+  top: calc(-5 * var(--choice-px));
+  bottom: calc(-5 * var(--choice-px));
+  width: calc(4 * var(--choice-px));
+  border: solid transparent;
+  border-width: calc(5 * var(--choice-px)) 0;
+  border-image: url("../assets/avg_ui/selection/Img_DotLine_V.png") 4 0 fill stretch;
+}
+.choice-highlight::before { left: calc(-21 * var(--choice-px)); }
+.choice-highlight::after { right: calc(-21 * var(--choice-px)); }
+.choice-icon {
+  z-index: 1;
+  top: calc(-12 * var(--choice-px));
+  left: calc(9 * var(--choice-px));
+  width: calc(31 * var(--choice-px));
+  height: calc(31 * var(--choice-px));
+}
+.choice-icon::before {
+  inset: 1% 7% 6% 0;
+  border-radius: 50%;
+  background: var(--choice-dot);
+  mask: url("../assets/avg_ui/selection/Img_Round_32.png") center / 100% 100% no-repeat;
+}
+.choice-icon::after {
+  inset: 0;
+  background: var(--choice-chat);
+  mask: url("../assets/avg_ui/selection/Img_Btn_AVGTalkItem_Chat.png") center / 100% 100% no-repeat;
+}
+
+/* 默认背景材质没有全局暗角；压暗由剧情的 SetShader* 显式控制。 */
+.stage::before {
+  display: none;
+}
+
+/* ---- 立绘 ---- */
+.stage-charas {
+  position: absolute;
+  inset: 0;
+  z-index: auto;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.chara {
+  position: absolute;
+  bottom: 0;
+  /* 立绘可见范围。Live2D 的 artBox 顶端会被对齐到槽位顶端（见 story-portrait.js 的 _place），
+   * 所以 height 直接决定「头顶落在画面哪一行」。
+   * 真值（_analyze/ref/frames/p6_t*.jpg，1920x1080 实测）：头顶在 y≈0.20~0.25，
+   * 即立绘只占画面高度约 75~80%。原来写 96%（头顶 0.04）明显偏高。
+   * overflow 必须 visible：槽位本身只有 78% 高，Live2D 画在共享画布上，
+   * 若在 .chara 上 hidden 会把下半截裁出一条硬边（E99018 双人同框实测）。 */
+  height: 78%;
+  /* opacity 兜底与官方缺省淡出同口径（0.2s Linear）；实际退场由 chara_off /
+   * layeroff 内联覆写，tween 接管时会置 none —— 这里只是别的路径漏设时的保险。
+   * ⚠️ **不要**给 transform 挂过渡：`Tween MoveTo/ScaleTo` 是逐帧 rAF 写
+   * `el.style.transform`，CSS transition 会对每一帧再插值一次（0.35s ease），
+   * 位移起步发黏、到点过冲，收尾还会把「已到位」拖成一段回滑。
+   * 换层移动（Character 换 pos）走的是 left/bottom 的 rAF，也不吃这条。 */
+  transition: opacity .2s linear, filter .35s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  pointer-events: none;
+  overflow: visible;
+  filter: var(--portrait-shader, none);
+}
+.chara.dark {
+  /* 官方：非说话者压暗 + 更沉的阴影，把视线让给说话人。
+   * 0.42 会把深色衣服压到和对话框糊在一起，看起来像立绘被截断；提到 0.55。 */
+  filter: var(--portrait-shader, brightness(1)) brightness(.55) saturate(.85) drop-shadow(0 14px 28px rgba(0,0,0,.55));
+  z-index: 0;
+}
+/* 官方：说话立绘居中偏左，非说话者两侧；对话框全幅，不避让 */
+.chara.pos-1 { left: 3%;  width: 32%; }
+.chara.pos-2 { left: 30%; width: 40%; z-index: 2; }
+.chara.pos-3 { left: 60%; width: 34%; }
+
+/* 立绘登场淡入（官方真值，IL 四次取证 _analyze/il_fade_truth.txt）：
+ * · 曲线 **Linear**：AdvCommandCharacter ctor Arg8(easeType) 缺省 ldc.i4.0，
+ *   Utage.EaseType 枚举 0=Linear（注意 ≠ GF2 iTween 那套枚举的 0=easeInQuad，
+ *   两套枚举不同源，此前混用了）；FadeIn 的 onUpdate lambda =
+ *   EffectColor.FadeAlpha = Easing.GetCurve(0,1,t,ease) → case 0 → Mathf.Lerp。
+ * · 时长 = fadeTime（Arg6）缺省 **0.2s**；0.5/1/2/0 变体由槽位 inline
+ *   `--in-dur` 覆写（Character 98% 空值走缺省）。
+ * · 起播延迟：AdvCommandCharacter.OnStart 里 `delay≈0 → 强制 0.04s`
+ *   （ldc.r4 0.0399999991）；显式 delay（Arg7，1.4% 条目 0.5~6s）原样生效，
+ *   由槽位 inline `--in-delay` 覆写。
+ * · fill=**backwards**：延迟期间钉在 from 帧（官方对象 SetActive(false) 整体
+ *   隐藏）；结束后**不**前向填充 —— 之后的退场 transition 才接得住 opacity。 */
+.chara.enter { animation: charaIn var(--in-dur, .2s) linear var(--in-delay, .04s) backwards; }
+@keyframes charaIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* 角色材质暗角（官方 Unlit/Utage-RenderTextureExt 的 _DarkRampMask/_MaskHeight）。
+ * 官方公式在对象渲染框内从上往下压暗：rgb *= 1 - DRM*(1-t^5)，t=clamp(yTop-MH,0,1)。
+ * 网页端用黑色覆盖层等价：alpha = DRM*(1-t^5)（见 story-portrait._rampGradient）。
+ * 覆盖层由 story-portrait._syncRampOverlay 动态创建，几何/渐变全部走 inline 样式；
+ * Live2D 模型画在共享 canvas 上，CSS filter/mask 够不着，所以必须叠层而不是滤镜。 */
+.chara-ramp {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 191;
+}
+
+.chara .chara-visual {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  /* 静态 PNG 的取景放大：--chara-scale 由 story-portrait._layoutSlot 写入，与 Live2D
+   * 的 PORTRAIT_SCALE 同一倍率。以槽顶为基准 —— 头顶不动、身体往下长，脚底交给
+   * .stage-charas 裁口（.chara 本身 overflow:visible，不会被槽高切掉）。 */
+  transform: scale(var(--chara-scale, 1));
+  transform-origin: 50% 0;
+}
+.chara .chara-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 18px 36px rgba(0,0,0,.55));
+  user-select: none;
+  -webkit-user-drag: none;
+}
+/* Live2D 共享画布：全页只有一个 WebGL 上下文；跨 Order 时另建分层展示画布。
+ * 层与 .stage-charas 同尺寸同裁剪（inset:0 + 父级 overflow:hidden），
+ * 所以半身取景仍然由舞台底边收口。 */
+.l2d-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 190;
+  pointer-events: none;
+  filter: var(--portrait-shader, none);
+}
+.l2d-layer > canvas { display: block; }
+.l2d-presentation {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  filter: var(--portrait-shader, none);
+}
+
+.chara .chara-visual.fallback::before {
+  content: "";
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: 0;
+  height: 86%;
+  background:
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--ph-tint, #7fd4f7) 15%, transparent) 0%,
+      color-mix(in srgb, var(--ph-tint, #7fd4f7) 6%, transparent) 55%,
+      transparent 100%);
+  border: 1px solid color-mix(in srgb, var(--ph-tint, #7fd4f7) 18%, transparent);
+  border-bottom: 0;
+  border-radius: 48% 48% 0 0 / 28% 28% 0 0;
+  opacity: .6;
+}
+.chara .chara-visual.fallback::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 14%;
+  width: 22%;
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ph-tint, #7fd4f7) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ph-tint, #7fd4f7) 24%, transparent);
+}
+.chara .tag {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1.5%;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: .14em;
+  color: #ffffff44;
+  font-family: var(--c-mono, monospace);
+  text-shadow: 0 1px 2px #000;
+  pointer-events: none;
+}
+/* 真立绘上台后不挂名字标签：实机 AVG 画面上没有这个元素，
+   标签只留给无图源的占位剪影。 */
+.chara.has-img .tag {
+  display: none;
+}
+
+.sound-only-panel {
+  position: absolute;
+  inset: 0;
+  container-type: inline-size;
+  color: #e6fefe;
+}
+.chara.sound-only-slot.dark {
+  filter: var(--portrait-shader, none);
+}
+.sound-only-panel [data-sound-layer] {
+  position: absolute;
+}
+.sound-only-panel [data-sound-layer] > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.sound-only-panel[data-prefab="SoundOnly_02"] [data-sound-layer="Canvas/Text"] {
+  display: grid;
+  place-items: center;
+  font-size: 8cqw;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sound-only-panel[data-prefab="SoundOnly_03"] :is([data-sound-layer="Canvas/BG"], [data-sound-layer="Canvas/Text"]) {
+  background: #fff;
+}
+.sound-only-glow {
+  opacity: 0;
+  background: #b1fff5;
+  mask: url("../assets/avg_ui/Sprites/Glow_04.png") center / contain no-repeat;
+}
+.sound-only-wave {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sound-only-wave[hidden] {
+  display: none;
+}
+.sound-only-wave > span {
+  background: #4de6d0;
+  mask: url("../assets/avg_ui/Sprites/Img_AVG_Voice2.png") center / 100% 100% no-repeat;
+}
+
+.chara[data-expr="Smile"] .chara-img,
+.chara[data-expr="Excited"] .chara-img {
+  filter: drop-shadow(0 18px 36px rgba(0,0,0,.5)) brightness(1.05);
+}
+.chara[data-expr="Angry"] .chara-img,
+.chara[data-expr="Fight"] .chara-img {
+  filter: drop-shadow(0 18px 36px rgba(0,0,0,.5)) saturate(1.12) contrast(1.04);
+}
+.chara[data-expr="Sad"] .chara-img,
+.chara[data-expr="Cry"] .chara-img,
+.chara[data-expr="Weak"] .chara-img {
+  filter: drop-shadow(0 18px 36px rgba(0,0,0,.5)) brightness(.92) saturate(.9);
+}
+
+.stage-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #0b0c0e center / cover no-repeat;
+  transition: opacity .45s ease, background .3s;
+}
+.stage-bg.bg-layer {
+  /* DoubleBg foreground layers use alpha cutouts; never paint an opaque slab behind them. */
+  background-color: transparent;
+}
+.bg-source-overflow {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+}
+:is(.stage-bg, .bg-crossfade)[data-bokeh-taps] > .bg-source-overflow,
+.fx-bg-holo-ready > .bg-source-overflow {
+  visibility: hidden;
+}
+
+/* 缺图的背景必须一眼看得出来。旧路径是把同一个坏 URL 再铺一遍（sceneCss），
+   底色 #0b0c0e —— 和「剧情本来就该全黑」在画面上完全无法区分，
+   于是 E99018 第三场景缺图时没人发现。这里只给背景层自己用，立绘/对白不受影响。 */
+.stage-bg.bg-missing {
+  background:
+    repeating-linear-gradient(135deg, rgba(255, 214, 140, .07) 0 3cqw, transparent 3cqw 6cqw),
+    linear-gradient(165deg, #23303c 0%, #16202a 55%, #1d2833 100%);
+}
+.stage-bg.bg-missing::after {
+  content: "缺背景图：" attr(data-bg-missing);
+  position: absolute;
+  left: 3cqw; top: 2.4cqh;
+  font: 500 1.55cqw/1.5 "GF2 UI", system-ui, sans-serif;
+  color: rgba(255, 214, 140, .82);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .8);
+}
+
+/* ---- Utage FX：Tween / Particle / Shader ---- */
+/* SpriteCamera has its own sorting space beneath the message UI. Within it,
+   every visual uses the official integer Order, including dynamically raised CGs. */
+.stage-world {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  transform-origin: 50% 50%;
+}
+
+.playing-avg3d .stage-world { background: #000; }
+.playing-avg3d .stage-bg { display: none; }
+.avg3d-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.stage {
+  --tint: ;
+  --dark-ramp: 0;
+  /* D10（2026-11-21）：暗角（_DarkRampMask/_MaskHeight）已并进背景元素的 SVG
+   * filter 链（js/postfx.js 的 feImage+feComposite，位置=DXBC 行 100 颜色链之后）。
+   * 这里的 `.stage::after` 黑幕子层降级为「postfx 自检不可用时的回退」；
+   * --dark-ramp-fallback 由 utage-stage.js 控制：postfx 就绪且已把暗角画进
+   * filter 时置 0，避免同一暗角叠两层（正常路径恒 0）。 */
+  --dark-ramp-fallback: 1;
+  /* _MaskHeight（Range -1..1）= 暗带的**高度/位置**，与强度是两条独立通道
+   * （官方的 _DarkRampMask 与 _MaskHeight 是两个 uniform；旧实现把两者都写进
+   * --dark-ramp，互相顶掉，而且负值被 clamp 成 0 → 314 行完全无效果）。
+   * 0 = 居中，+1 = 下移整幅，-1 = 上移整幅。 */
+  --mask-height: 0;
+  --punch-x: 10px;
+  --punch-y: 10px;
+  --shake-x: 6px;
+  --shake-y: 2px;
+}
+.stage-bg {
+  filter: var(--tint, none);
+}
+.stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  /* D10 回退层：正常路径 --dark-ramp-fallback=0（暗角在背景 filter 链里）；
+   * postfx 不可用时 =1，退化为旧的径向黑幕近似（曲线与官方 t⁵ 不等价，
+   * 仅作「不丢压暗」兜底，口径记录在 docs 报告）。 */
+  opacity: calc(var(--dark-ramp, 0) * var(--dark-ramp-fallback, 1));
+  /* 暗角中心随 --mask-height 上下移：用 background-position 表达「暗带位置」，
+   * 这样 _MaskHeight 既能取负也能取正（旧实现只会「更暗」）。 */
+  background:
+    radial-gradient(ellipse 130% 100% at 50% calc(42% + var(--mask-height, 0) * 40%),
+      transparent 46%, #000 100%);
+}
+
+@keyframes punchXY {
+  0%   { transform: translate(0, 0); }
+  35%  { transform: translate(var(--punch-x), var(--punch-y)); }
+  65%  { transform: translate(calc(var(--punch-x) * -0.4), calc(var(--punch-y) * -0.4)); }
+  100% { transform: translate(0, 0); }
+}
+@keyframes shakeXY {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(var(--shake-x), 0); }
+  40% { transform: translate(calc(var(--shake-x) * -1), var(--shake-y)); }
+  60% { transform: translate(var(--shake-x), 0); }
+  80% { transform: translate(calc(var(--shake-x) * -0.6), 0); }
+}
+
+.fx-layer,
+.fx-particle {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+/* TextGroup 浮动文字（滚动字幕）：z 序同前景特效层（在立绘上、对话框下）。
+ * 真值 = ITEM_Text.prefab（docs/prefabs/avg_ui/ITEM_Text.tree.json，2026-10-25 导出）：
+ * 200×50 盒、中心锚点 pivot(0.5,0.5)、TMP H=Center V=Middle、字号 24、行距 12、
+ * 不换行、m_fontColor #EFEFEF、字距 0、无阴影/描边组件、富文本开。
+ * **居中别挂在 transform 上**：Tween（MoveTo/ScaleTo）会整体覆写 transform ——
+ * 走独立 translate 属性（与 .fx-item 同一套规避）。 */
+.fx-layer.fx-textgroup { overflow: hidden; }
+.fx-layer.fx-textgroup .tg-label {
+  position: absolute;
+  translate: -50% -50%;
+  color: #efefef;
+  white-space: nowrap;
+}
+.fx-layer.fx-textgroup .tg-label .tg-item {
+  position: absolute;
+  translate: -50% -50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.5;
+}
+.fx-particle.fx-at {
+  inset: auto;
+  left: var(--fx-x, 50%);
+  top: var(--fx-y, 50%);
+  width: 48%;
+  height: 48%;
+  transform: translate(-50%, -50%);
+}
+.fx-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fx-black {
+  background: #000;
+  opacity: 0;
+  transition: opacity .35s ease;
+}
+
+/* 物品 Sprite（Sprite 指令 layer=物品*，Utage Order=200）：道具/地图显示进
+ * 消息窗物品区。left/top/width 全由 JS 按 layers/textures 真值写 inline；
+ * **居中用独立 translate 属性（不是 transform）**：tween 覆写 transform 时
+ * 居中不丢 —— 与 textgroup 那条坑同源，这边用属性级 translate 规避。 */
+.fx-item {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  translate: -50% -50%;
+}
+.fx-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ========== 速度线（漫画放射线，官方 SenBgpEff_SpeedLine） ========== */
+.fx-speed {
+  background:
+    repeating-conic-gradient(
+      from 0deg at 50% 50%,
+      transparent 0deg 2.2deg,
+      rgba(255,255,255,.55) 2.2deg 2.8deg,
+      transparent 2.8deg 5.5deg,
+      rgba(255,255,255,.2) 5.5deg 5.9deg,
+      transparent 5.9deg 9deg
+    );
+  mask-image: radial-gradient(circle at 50% 50%, transparent 18%, #000 55%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 18%, #000 55%);
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: speedIn .18s ease-out forwards, speedDrift 1.2s linear infinite;
+}
+@keyframes speedIn {
+  from { opacity: 0; }
+  to   { opacity: .7; }
+}
+@keyframes speedDrift {
+  from { transform: rotate(0deg) scale(1); }
+  50%  { transform: rotate(3deg) scale(1.04); }
+  to   { transform: rotate(0deg) scale(1); }
+}
+
+/* ========== 爆炸 ========== */
+.fx-explode {
+  background:
+    radial-gradient(circle at var(--fx-x,50%) var(--fx-y,52%),
+      rgba(255,240,180,.95) 0%,
+      rgba(255,160,50,.75) 18%,
+      rgba(255,80,20,.4) 38%,
+      transparent 62%);
+  animation: explodeFlash .55s ease-out both;
+}
+.fx-explode::before {
+  content: "";
+  position: absolute;
+  left: var(--fx-x,50%); top: var(--fx-y,52%);
+  width: 20vmin; height: 20vmin;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 3px solid rgba(255,220,150,.85);
+  box-shadow: 0 0 40px rgba(255,140,40,.6), inset 0 0 30px rgba(255,200,80,.4);
+  animation: shockRing .7s cubic-bezier(.2,.8,.3,1) both;
+}
+.fx-explode::after {
+  content: "";
+  position: absolute;
+  left: var(--fx-x,50%); top: var(--fx-y,52%);
+  width: 8vmin; height: 8vmin;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #fff;
+  animation: corePop .25s ease-out both;
+}
+@keyframes explodeFlash {
+  0%   { opacity: 1; }
+  40%  { opacity: .85; }
+  100% { opacity: 0; }
+}
+@keyframes shockRing {
+  0%   { width: 8vmin; height: 8vmin; opacity: 1; border-width: 4px; }
+  100% { width: 70vmin; height: 70vmin; opacity: 0; border-width: 1px; }
+}
+@keyframes corePop {
+  0%   { opacity: 1; transform: translate(-50%,-50%) scale(.4); }
+  100% { opacity: 0; transform: translate(-50%,-50%) scale(2.2); }
+}
+
+/* ========== 受击 / 子弹受击 ========== */
+.fx-hit {
+  background:
+    radial-gradient(circle at var(--fx-x,50%) var(--fx-y,55%),
+      rgba(255,255,255,.85) 0%,
+      rgba(255,200,80,.5) 22%,
+      rgba(255,60,40,.25) 45%,
+      transparent 70%);
+  animation: hitFlash .45s ease-out both;
+}
+.fx-hit::before {
+  content: "";
+  position: absolute;
+  left: var(--fx-x,50%); top: var(--fx-y,55%);
+  width: 12vmin; height: 12vmin;
+  transform: translate(-50%,-50%);
+  background: conic-gradient(
+    from 0deg,
+    transparent 0 8deg,
+    rgba(255,255,255,.9) 8deg 12deg,
+    transparent 12deg 40deg,
+    rgba(255,220,140,.8) 40deg 44deg,
+    transparent 44deg 90deg,
+    rgba(255,255,255,.7) 90deg 94deg,
+    transparent 94deg 180deg,
+    rgba(255,180,80,.7) 180deg 184deg,
+    transparent 184deg 270deg,
+    rgba(255,255,255,.6) 270deg 274deg,
+    transparent 274deg
+  );
+  clip-path: polygon(50% 50%, 100% 0, 100% 100%, 0 100%, 0 0);
+  border-radius: 50%;
+  animation: hitStar .35s ease-out both;
+}
+@keyframes hitFlash {
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes hitStar {
+  0%   { opacity: 1; transform: translate(-50%,-50%) scale(.3) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-50%,-50%) scale(1.4) rotate(18deg); }
+}
+
+/* ========== 枪击火光 ========== */
+.fx-muzzle {
+  background:
+    radial-gradient(circle at 62% 48%, rgba(255,250,200,.9), rgba(255,160,40,.4) 22%, transparent 42%);
+  animation: hitFlash .28s ease-out both;
+}
+.fx-muzzle::before {
+  content: "";
+  position: absolute;
+  left: 58%; top: 48%;
+  width: 18vmin; height: 4vmin;
+  transform: translate(0,-50%) rotate(-8deg);
+  background: linear-gradient(90deg, rgba(255,240,180,.95), rgba(255,140,40,.5), transparent);
+  clip-path: polygon(0 40%, 100% 0, 85% 50%, 100% 100%, 0 60%);
+  animation: hitFlash .22s ease-out both;
+}
+
+/* ========== 火花 ========== */
+.fx-spark {
+  background: radial-gradient(circle at var(--fx-x,50%) var(--fx-y,50%),
+    rgba(255,230,140,.35), transparent 40%);
+  animation: hitFlash .6s ease-out both;
+}
+
+/* ========== 刀光 ========== */
+.fx-slashL,
+.fx-slashR {
+  background:
+    linear-gradient(115deg,
+      transparent 42%,
+      rgba(255,255,255,.0) 46%,
+      rgba(255,255,255,.85) 50%,
+      rgba(200,230,255,.3) 53%,
+      transparent 58%);
+  mix-blend-mode: screen;
+  animation: slashGo .42s cubic-bezier(.2,.9,.2,1) both;
+}
+.fx-slashR {
+  transform: scaleX(-1);
+}
+@keyframes slashGo {
+  0%   { opacity: 0; clip-path: inset(0 100% 0 0); }
+  35%  { opacity: 1; clip-path: inset(0 0 0 0); }
+  100% { opacity: 0; clip-path: inset(0 0 0 30%); }
+}
+
+/* ========== 警报 ========== */
+.fx-alarm {
+  background: radial-gradient(ellipse at 50% 50%, transparent 35%, rgba(255,30,30,.28) 100%);
+  animation: alarmPulse 1s ease-in-out infinite;
+}
+@keyframes alarmPulse {
+  0%, 100% { opacity: .35; }
+  50% { opacity: .95; }
+}
+
+/* ========== 全屏闪光 / 照相 ========== */
+.fx-flash {
+  background: #fff;
+  animation: fullFlash .4s ease-out both;
+}
+@keyframes fullFlash {
+  0%   { opacity: .95; }
+  30%  { opacity: .7; }
+  100% { opacity: 0; }
+}
+
+/* ========== 烟雾 / 雾气 ========== */
+.fx-smoke {
+  background:
+    radial-gradient(ellipse 40% 30% at 20% 70%, rgba(180,180,180,.35), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 55% 65%, rgba(160,160,160,.4), transparent 70%),
+    radial-gradient(ellipse 35% 28% at 80% 72%, rgba(190,190,190,.3), transparent 70%),
+    linear-gradient(180deg, transparent 40%, rgba(150,150,150,.18) 100%);
+  filter: blur(2px);
+  animation: smokeDrift 6s ease-in-out infinite alternate;
+}
+.fx-fogdark {
+  background:
+    radial-gradient(ellipse 50% 40% at 50% 60%, rgba(30,25,35,.55), transparent 75%),
+    linear-gradient(180deg, rgba(10,8,12,.25), transparent 50%);
+  filter: blur(4px);
+  animation: smokeDrift 8s ease-in-out infinite alternate-reverse;
+}
+@keyframes smokeDrift {
+  from { transform: translateX(-2%) scale(1); opacity: .85; }
+  to   { transform: translateX(3%) scale(1.06); opacity: 1; }
+}
+
+/* ========== 出血 / 血液泼洒 ========== */
+.fx-blood {
+  background:
+    radial-gradient(circle at var(--fx-x,50%) var(--fx-y,50%),
+      rgba(160,20,30,.5), rgba(80,8,12,.2) 40%, transparent 70%);
+  animation: hitFlash .8s ease-out both;
+}
+
+/* ========== 战火 / 火星飘落 ========== */
+.fx-ember {
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 85%, rgba(255,100,30,.2), transparent 70%),
+    radial-gradient(circle at 20% 30%, rgba(255,160,60,.35) 0 2px, transparent 3px),
+    radial-gradient(circle at 70% 50%, rgba(255,200,80,.4) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 40% 70%, rgba(255,120,40,.35) 0 2px, transparent 3px),
+    radial-gradient(circle at 85% 25%, rgba(255,180,60,.3) 0 1px, transparent 2px),
+    radial-gradient(circle at 10% 80%, rgba(255,90,30,.3) 0 1.5px, transparent 2.5px);
+  animation: emberUp 3s linear infinite;
+}
+@keyframes emberUp {
+  from { background-position: 0 0, 0 0, 0 40px, 0 80px, 0 20px, 0 60px; }
+  to   { background-position: 0 0, 0 -80px, 0 -40px, 0 0, 0 -60px, 0 -20px; }
+}
+
+/* ========== 电子流 ========== */
+.fx-bolt {
+  background:
+    repeating-linear-gradient(100deg,
+      transparent 0 30px,
+      rgba(80,200,255,.15) 30px 32px,
+      transparent 32px 55px,
+      rgba(80,180,255,.25) 55px 56px,
+      transparent 56px 90px),
+    linear-gradient(180deg, rgba(40,80,120,.2), transparent 40%);
+  mix-blend-mode: screen;
+  animation: boltFlicker .15s steps(2) infinite;
+}
+@keyframes boltFlicker {
+  0%, 100% { opacity: .7; }
+  50% { opacity: 1; }
+}
+
+/* ========== 玻璃碎裂 ========== */
+.fx-glass {
+  background:
+    linear-gradient(135deg, transparent 48%, rgba(220,240,255,.5) 49%, transparent 51%),
+    linear-gradient(45deg, transparent 48%, rgba(200,230,255,.4) 49%, transparent 52%),
+    linear-gradient(80deg, transparent 46%, rgba(220,240,255,.35) 48%, transparent 50%),
+    radial-gradient(circle at var(--fx-x,50%) var(--fx-y,50%),
+      rgba(255,255,255,.3), transparent 40%);
+  animation: hitFlash .8s ease-out both;
+}
+
+/* ========== 崩塌落石 ========== */
+.fx-rubble {
+  background: linear-gradient(180deg, rgba(80,70,60,.15), transparent 30%);
+  animation: hitFlash 1.1s ease-out both;
+}
+
+/* ========== 雨 ========== */
+.fx-rain {
+  background:
+    repeating-linear-gradient(105deg,
+      transparent 0 10px,
+      rgba(180,200,230,.25) 10px 11px,
+      transparent 11px 22px);
+  background-size: 22px 80px;
+  animation: rainFall .5s linear infinite;
+  opacity: .55;
+}
+@keyframes rainFall {
+  from { background-position: 0 -80px; }
+  to   { background-position: -20px 80px; }
+}
+
+/* ========== 花瓣 / 蝴蝶 / 泡泡 ========== */
+.fx-petal {
+  background:
+    radial-gradient(ellipse 8px 5px at 20% 10%, rgba(255,180,200,.7), transparent 70%),
+    radial-gradient(ellipse 7px 4px at 60% 30%, rgba(255,160,190,.6), transparent 70%),
+    radial-gradient(ellipse 9px 5px at 80% 55%, rgba(255,190,210,.65), transparent 70%),
+    radial-gradient(ellipse 6px 4px at 35% 70%, rgba(255,170,195,.55), transparent 70%);
+  animation: petalFall 5s linear infinite;
+}
+@keyframes petalFall {
+  from { background-position: 0 -20%, 0 -40%, 0 -10%, 0 -50%; }
+  to   { background-position: 10% 110%, -8% 120%, 6% 115%, -4% 125%; }
+}
+.fx-butterfly {
+  background:
+    radial-gradient(ellipse 14px 10px at 25% 40%, rgba(120,180,255,.5), transparent 70%),
+    radial-gradient(ellipse 12px 8px at 70% 55%, rgba(100,160,240,.45), transparent 70%);
+  animation: butterflyDrift 4s ease-in-out infinite alternate;
+}
+@keyframes butterflyDrift {
+  from { transform: translate(-2%, 0) scale(1); }
+  to   { transform: translate(4%, -3%) scale(1.05); }
+}
+.fx-bubble {
+  background:
+    radial-gradient(circle 12px at 20% 80%, rgba(180,220,255,.35) 0 8px, rgba(255,255,255,.2) 9px, transparent 12px),
+    radial-gradient(circle 8px at 55% 60%, rgba(180,220,255,.3) 0 5px, transparent 9px),
+    radial-gradient(circle 14px at 80% 75%, rgba(180,220,255,.28) 0 10px, rgba(255,255,255,.15) 11px, transparent 14px);
+  animation: bubbleUp 3s linear infinite;
+}
+@keyframes bubbleUp {
+  from { background-position: 0 20%, 0 30%, 0 10%; }
+  to   { background-position: 8px -40%, -6px -30%, 4px -50%; }
+}
+
+/* ========== 夜视仪 / 马赛克 / 风暴 / 光束 / 赛博平层 ========== */
+.fx-nightvis {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 2px, rgba(0,255,80,.05) 2px 3px),
+    radial-gradient(ellipse at 50% 50%, rgba(0,255,80,.12), rgba(0,40,10,.35) 90%);
+  animation: nightvisScan 2s linear infinite;
+}
+@keyframes nightvisScan {
+  from { background-position: 0 0, 0 0; }
+  to   { background-position: 0 24px, 0 0; }
+}
+.fx-mosaic {
+  backdrop-filter: contrast(1.2);
+  background:
+    repeating-conic-gradient(rgba(0,0,0,.25) 0% 25%, rgba(80,80,80,.2) 0% 50%) 0 0 / 16px 16px;
+  animation: hitFlash .65s ease-out both;
+}
+.fx-storm {
+  background:
+    repeating-linear-gradient(115deg,
+      transparent 0 20px,
+      rgba(200,220,255,.12) 20px 22px,
+      transparent 22px 50px),
+    radial-gradient(ellipse at 50% 50%, rgba(40,40,60,.4), transparent 75%);
+  animation: stormSpin 2s linear infinite;
+  filter: blur(1px);
+}
+@keyframes stormSpin {
+  from { transform: scale(1) rotate(0deg); }
+  to   { transform: scale(1.08) rotate(4deg); }
+}
+.fx-beam {
+  background:
+    linear-gradient(90deg, transparent 42%, rgba(255,255,240,.85) 50%, transparent 58%);
+  mix-blend-mode: screen;
+  animation: beamPulse .8s ease-in-out infinite alternate;
+}
+@keyframes beamPulse {
+  from { opacity: .5; transform: scaleX(1); }
+  to   { opacity: 1; transform: scaleX(1.06); }
+}
+.fx-cyber {
+  background:
+    linear-gradient(180deg, rgba(40,80,140,.18), rgba(20,40,80,.25)),
+    repeating-linear-gradient(90deg, transparent 0 40px, rgba(80,160,255,.08) 40px 41px),
+    repeating-linear-gradient(0deg, transparent 0 40px, rgba(80,160,255,.06) 40px 41px);
+  animation: cyberGrid 4s linear infinite;
+}
+@keyframes cyberGrid {
+  from { background-position: 0 0, 0 0, 0 0; }
+  to   { background-position: 0 0, 40px 0, 0 40px; }
+}
+.fx-screen {
+  background: linear-gradient(180deg, rgba(120,180,255,.1), rgba(30,50,80,.2));
+  box-shadow: inset 0 0 40px rgba(80,140,220,.25);
+  border: 1px solid rgba(120,180,255,.2);
+}
+.fx-cage {
+  background:
+    repeating-linear-gradient(90deg, rgba(80,80,80,.35) 0 4px, transparent 4px 40px),
+    repeating-linear-gradient(0deg, rgba(60,60,60,.2) 0 3px, transparent 3px 40px);
+  animation: hitFlash 1.2s ease-out both;
+  opacity: .8;
+}
+.fx-eye {
+  background: #000;
+  animation: eyeBlink .55s ease-in-out both;
+}
+@keyframes eyeBlink {
+  0%   { opacity: 0; clip-path: inset(50% 0 50% 0); }
+  35%  { opacity: .95; clip-path: inset(0 0 0 0); }
+  65%  { opacity: .95; clip-path: inset(0 0 0 0); }
+  100% { opacity: 0; clip-path: inset(50% 0 50% 0); }
+}
+
+/* 兜底：未识别粒子给一层柔光，至少看得见「有东西发生了」 */
+.fx-generic {
+  background: radial-gradient(circle at 50% 50%, rgba(120,200,255,.15), transparent 65%);
+  animation: hitFlash .8s ease-out both;
+}
+
+/* 通讯染色（AddEffect SenCharEff_*_CommunStart_holo_*）· 2026-09-30 二次取证重写
+ *
+ * 完整 IL/材质证据链（Assembly-CSharp + bundle 实测，docs/特效演出真值.md 第一节）：
+ *   `AdvCommandAddEffect.OnStartFade` → `AdvGraphicObject.AddPrefabEffect(engine,
+ *   ParsePatternOnly()=Arg2, TransitionArgs, …)`：
+ *     ① 效果对象（角色子节点）换上与规则贴图**同名**的 Material 资产
+ *        （`GetCharacterMeterial`，_MainColor=(0.09,0.46,0.74)·2^2.2）——
+ *        材质里的 _MaskTex 是 32×128 / 256×256 条纹贴图，按 tiling (1,5) / (0,40)
+ *        平铺 + _MaskTexPannerY 滚动 → **常驻水平细扫描线**（官方截图证实，
+ *        说话/不说话都有，压暗时更醒目）；
+ *     ② `set_ScriptColor(commColor #6CC9FF)` 只是入场瞬态；
+ *     ③ `AdvCharacterGrayOutController.ChangeColor` 每次翻页/换说话人归一：
+ *        说话人 → white（只剩扫描线的青色），非说话人 → disableCommColor
+ *        = rgba(.1804,.2980,.4039,.8235) = #2E4C67 α.824（序列化实测；
+ *        此前文档误判「无读取点」，实为 ChangeColor IL_0077 的通讯分支）。
+ * 染色矩阵在 index.html（#fx-comm-tint / #fx-comm-dim），Live2D 走 PIXI 同值。
+ *
+ * 旧实现三处无证据的东西已删：① drop-shadow 蓝投影 + hue-rotate；③ 凭空的
+ * tint(0x8ad4ff)+brightness(1.22)。② ::after 无限扫描线**不是**无证据 ——
+ * 2026-09-30 官方截图 + 材质证据推翻了当时的删除结论，现已按材质真值重做
+ * （下方 .fx-scan）。
+ *
+ * 入场仍是一次**条纹状规则溶解**：规则贴图 32×128 横向条纹（实测每 4 行一条亮带；
+ * holo_01 的 RGB/alpha 相关 0.993、holo_02 的 alpha 全 255 → 一律读 RGB 亮度），
+ * 渐变由 js/utage-stage.js 的 `_ruleSteps()` 按真贴图行亮度生成。
+ * `fx-holo` 只当"正在揭示"的标记（揭示完摘掉），`fx-comm` 是染色（官方没有复位指令，
+ * 见 docs/特效演出真值.md —— 随角色离场/换本清除）。 */
+/* 扫描线覆盖层：克隆一份立绘 <img>（同源同裁剪 → 轮廓天然对齐），把画面滤成
+ * 亮青剪影，再用规则/遮罩贴图当 mask 切出细横条，screen 叠回本体 —— 等价于
+ * 官方"材质在亮纹处加亮"的视觉。风味与数值全来自材质实测：
+ *   · flavor-a = 材质 SenCharEff_CommunStart_holo_01（511 本）：
+ *     _MaskTex=SenCharEff_CommunStart_holo_02.png(32×128 噪声条带)，tiling (1,5)，
+ *     _MaskTexPannerY .03/s（sprite-UV）→ 0.15 tile/s；
+ *   · flavor-b = 材质 SenCharEff_Plot_CommunStart_holo_02（98 本）：
+ *     _MaskTex=mask_011x.png(256×256，每 ~37 行一对 255 亮线)，tiling (0,40)，
+ *     _MaskTexPannerY .008/s → 0.32 tile/s（屏上 ~3px 一条的细亮线，与官方截图吻合）。 */
+.chara .chara-img.fx-scan {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  /* 亮青剪影：黑→白→sepia→转青（等价材质 _MainColor 青向增益） */
+  filter: brightness(0) invert(1) sepia(1) hue-rotate(174deg) saturate(2.6);
+  mix-blend-mode: screen;
+  opacity: .85;
+  pointer-events: none;
+  -webkit-mask-repeat: repeat-y;
+  mask-repeat: repeat-y;
+}
+.chara .chara-img.fx-scan.flavor-a {
+  -webkit-mask-image: url("../assets/fx/rules/SenCharEff_CommunStart_holo_02.png");
+  mask-image: url("../assets/fx/rules/SenCharEff_CommunStart_holo_02.png");
+  -webkit-mask-size: 100% 20%;
+  mask-size: 100% 20%;
+  animation: fx-scan-pan-a 6.67s linear infinite;
+}
+.chara .chara-img.fx-scan.flavor-b {
+  -webkit-mask-image: url("../assets/fx/png/mask_011x.png");
+  mask-image: url("../assets/fx/png/mask_011x.png");
+  -webkit-mask-size: 100% 2.5%;
+  mask-size: 100% 2.5%;
+  animation: fx-scan-pan-b 3.125s linear infinite;
+}
+/* 平铺滚动：mask-position 的百分比分母是 (容器-图高)，位移一个图高 = tilePct/(100-tilePct)。
+ * 官方 _MaskTexPannerY 为正 → 采样 V 上移 → 图案向下走，与 mask-position-y 递增一致。 */
+@keyframes fx-scan-pan-a { to { -webkit-mask-position-y: 25%; mask-position-y: 25%; } }
+@keyframes fx-scan-pan-b { to { -webkit-mask-position-y: 2.5641%; mask-position-y: 2.5641%; } }
+
+/* 染色本体（不含 .fx-scan —— 扫描线自带青色，且非说话压暗不压扫描线：
+ * 官方 disableCommColor 乘在角色 Graphic 上，效果对象保持 commColor 染色）。 */
+.chara.fx-comm .chara-img:not(.fx-scan),
+.chara.fx-comm .chara-visual {
+  filter: url('#fx-comm-tint');
+}
+.chara.fx-comm.dark .chara-img:not(.fx-scan) {
+  filter: url('#fx-comm-dim') drop-shadow(0 18px 36px rgba(0,0,0,.55));
+}
+/* 通讯中的非说话人不用普通压暗（那会去饱和变灰），走上面的 disableCommColor 矩阵；
+ * z-index 语义保留。 */
+.chara.fx-comm.dark { filter: none; z-index: 0; }
+
+/* 背景、道具与静态立绘的 AddEffect 材质画布随原 Graphic 一起参与图层变换。 */
+.fx-bg-holo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.stage-bg.fx-bg-holo-ready { background: #000 !important; }
+.fx-item.fx-bg-holo-ready { background-image: none !important; }
+.fx-bg-holo-ready.fx-item > img { visibility: hidden; }
+.chara.fx-comm .chara-visual.fx-chara-holo-ready { filter: none !important; }
+.chara-visual.fx-chara-holo-ready > .chara-img,
+.chara-visual.fx-chara-holo-ready > .chara-ramp-canvas { visibility: hidden; }
+
+@media (max-width: 900px) {
+  .avg-window { padding: 2% 6% 4%; }
+  .avg-window.full { padding: 0 8%; }
+  .avg-ctrl-panel { width: min(36%, 220px); }
+  .stage-tag { font-size: 10px; }
+  .chara.pos-1 { left: 0; width: 36%; }
+  .chara.pos-2 { left: 28%; width: 42%; }
+  .chara.pos-3 { left: 58%; width: 38%; }
+}
+
+/* 记录预制体坐标取自 1920×1080 参考画布。 */
+.log-panel {
+  position: absolute; inset: 0; z-index: 40;
+  display: none;
+  color: rgba(246, 246, 246, .706);
+}
+.log-panel.on { display: block; }
+.stage:has(> .log-panel.on) > :is(.avg-topbar, .avg-window, .gf1-chrome) { visibility: hidden; }
+/* #4.rdc EID 802/823。Web 用浏览器模糊和合成器 sRGB 叠色拟合线性参考帧。 */
+.log-panel[data-log-style="avg"] {
+  background: rgba(9, 21, 21, .72);
+  backdrop-filter: blur(.2315cqh);
+}
+.log-panel .log-close {
+  position: absolute; top: 2.037cqh; right: 1.5625cqw;
+  width: 4.8148cqh; height: 4.8148cqh;
+  appearance: none; border: 0; padding: 0; cursor: pointer;
+  background: #c9c8ce;
+  mask: url("../assets/avg_ui/log/Icon_Btn_Close.png") center / contain no-repeat;
+}
+.log-panel:not([data-log-style="gf1"]) .log-close:hover { background-color: #fff; }
+.log-panel:not([data-log-style="gf1"]) .log-close:focus-visible { filter: drop-shadow(0 0 .1852cqh #fff); }
+.log-panel .log-skin { display: none; }
+.log-panel .body {
+  position: absolute; top: 7.4037cqh; left: 5cqw; right: 5cqw; bottom: 9.2593cqh;
+  overflow: auto; overscroll-behavior: contain;
+  box-sizing: border-box; padding: 2.5926cqh 1.5625cqw;
+  font-size: 2.2222cqh; line-height: 1.3;
+}
+.log-panel .body::-webkit-scrollbar { width: .3704cqh; }
+.log-panel .body::-webkit-scrollbar-track { background: #1111114d; }
+.log-panel .body::-webkit-scrollbar-thumb { background: #efefef20; border-radius: .1852cqh; }
+.log-panel .log-item {
+  display: flex; align-items: flex-start;
+  margin-bottom: 2.2222cqh;
+}
+.log-panel .log-item:last-child { margin-bottom: 0; }
+.log-panel .log-line {
+  flex: 1; min-width: 0; padding: .1852cqh .5208cqw;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.log-panel .sp {
+  color: #f0af14; font-size: 2.5926cqh; line-height: 1.24;
+  margin-bottom: 1.1111cqh;
+}
+.log-panel .log-play {
+  appearance: none; cursor: pointer; border: 0; padding: 0;
+  width: 3.7037cqh; height: 3.7037cqh; flex: 0 0 auto;
+  background:
+    url("../assets/avg_ui/log/Icon_AVG_Btn_PlayVoice1.png") left center / 43% auto no-repeat,
+    url("../assets/avg_ui/log/Icon_AVG_Btn_PlayVoice2.png") 69% center / 21.5% auto no-repeat,
+    url("../assets/avg_ui/log/Icon_AVG_Btn_PlayVoice3.png") right center / 27% auto no-repeat;
+  opacity: .6;
+}
+.log-panel .log-play:is(:hover, :focus-visible) { opacity: 1; }
+.log-panel :is(.log-play, .body):focus-visible { outline: 1px solid #f1d7b7; outline-offset: -1px; }
+/* RenderDoc #4 at 1080 reference scale places the first name at x≈213 / y≈136
+   and the dialogue at y≈187 with the running game's enlarged TMP glyphs. */
+.log-panel[data-log-style="avg"] .body {
+  padding-top: 4.4444cqh;
+  padding-left: 4.1667cqw;
+  font-size: 2.6852cqh;
+}
+.log-panel[data-log-style="avg"] .sp { font-size: 3.1481cqh; }
+.log-panel[data-log-style="avg"] .log-item { margin-bottom: 2.4074cqh; }
+.log-panel[data-log-style="avg"] .log-line { margin-left: -.625cqw; }
+.log-panel[data-log-style="avg"] .log-play {
+  position: relative;
+  margin-left: -1.0417cqw;
+  margin-right: 1.0417cqw;
+  background-size: 43% 74%, 21.5% 54%, 27% 69%;
+}
+.log-panel[data-log-style="avg"] .log-close {
+  top: 3.0556cqh;
+  right: 1.8229cqw;
+}
+/* GF1AVGLogDialogV2 has a transparent full-screen Btn_Close and its own
+   panel at 169,96 with a 1536×851 scroll viewport inside the frame. */
+.log-panel[data-log-style="gf1"] .log-close {
+  inset: 0; width: auto; height: auto; mask: none; background: transparent;
+}
+.log-panel[data-log-style="gf1"] .log-skin {
+  display: block; position: absolute; pointer-events: none;
+  inset: 8.8889cqh 8.8021cqw 3.0556cqh;
+  border-image: url("../assets/avg_ui/Sprites/Img_AVGVersion1Panel_Bg.png") 57 110 55 377 fill stretch;
+  border-image-width: 5.2778cqh 5.7292cqw 5.0926cqh 19.6354cqw;
+}
+.log-panel[data-log-style="gf1"] .log-skin i {
+  position: absolute; bottom: .8333cqh;
+  background-image: url("../assets/avg_ui/Sprites/Img_AVGVersion1Panel_Dot.png");
+  background-size: 1.0417cqw 1.8519cqh;
+  opacity: .031;
+}
+.log-skin i:nth-child(1) { top: .8333cqh; left: .4688cqw; width: 16.4583cqw; }
+.log-skin i:nth-child(2) { top: 2.1296cqh; left: 17.0313cqw; width: .5208cqw; }
+.log-skin i:nth-child(3) { top: 2.8704cqh; left: 17.5521cqw; width: .5208cqw; }
+.log-skin i:nth-child(4) { top: 3.0556cqh; left: 18.0729cqw; right: .4688cqw; }
+.log-panel[data-log-style="gf1"] .body {
+  top: 14.7222cqh; left: 9.2708cqw; right: 10.7292cqw; bottom: 6.4815cqh;
+  padding: 1.8519cqh 1.0417cqw 1.8519cqh 1.5625cqw;
+}
+.log-panel[data-log-style="gf1"] .log-line {
+  max-width: 67.726cqw; padding: 0;
+}
+.log-panel[data-log-style="gf1"] .sp { color: #fff; margin-bottom: 1.4815cqh; }
+.stage #gf1-btn-skip[hidden],
+.stage #gf1-btn-skipall[hidden],
+.stage #ctrl-skip[hidden],
+.stage #ctrl-skipall[hidden] {
+  display: none;
+}
+
+#allskip-confirm {
+  width: min(34rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 1rem 1.25rem;
+  color: #e8ecf3;
+  background: #151922;
+  border: 1px solid #ffffff36;
+  border-radius: 0.5rem;
+  box-shadow: 0 1rem 3rem #0009;
+}
+
+#allskip-confirm::backdrop { background: rgb(4 6 10 / 66%); }
+#allskip-confirm h2 { margin: 0 0 0.75rem; font-size: 1.125rem; }
+#allskip-confirm p { white-space: pre-wrap; line-height: 1.65; margin: 0 0 1rem; }
+#allskip-confirm .allskip-actions { display: flex; justify-content: flex-end; gap: 0.6rem; }
+#allskip-confirm button {
+  padding: 0.55rem 0.9rem;
+  color: #e8ecf3;
+  background: #232833;
+  border: 1px solid #ffffff36;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+#allskip-confirm #allskip-ok { background: #3d6fd8; }

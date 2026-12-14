@@ -1,0 +1,152 @@
+/* =========================================================
+ * recorder.css — 录制剧情视频的界面与出画宿主
+ * 依赖 index.html 内联 :root 里的 --c-* 变量（本文件在它之后加载）
+ * ========================================================= */
+
+/* 出画宿主：采集的是整个视口，录制期间只让舞台在画面里 */
+.rec-stage-host {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* 16:9 内接铺满，两边留黑。舞台内部全是 cq 单位，容器多大它就多大 —— 不用 transform */
+.rec-stage-host .stage-box {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  max-width: none;
+  aspect-ratio: auto;
+  border: 0;
+  clip-path: none;
+  flex: none;
+}
+
+/* 采集探针：2px 隐形 video 吃采集流，用来逐帧量真实帧率。
+   **不能 display:none** —— 那样渲染管线会停，requestVideoFrameCallback 不再逐帧来。 */
+.recorder-probe {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 2px;
+  height: 2px;
+  opacity: .01;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ---- 模态 ---- */
+.rec-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  background: #000000b3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.rec-box {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--c-surface, #0f1014);
+  border: 1px solid var(--c-border-hi, #353840);
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);
+  overflow: hidden;
+}
+.rec-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--c-border, #22242c);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--c-text-hi, #ece8dc);
+}
+.rec-bar .spacer { flex: 1; }
+.rec-body { padding: 14px; overflow: auto; }
+
+.rec-tip {
+  font-size: 11px;
+  color: var(--c-text-faint, #585750);
+  line-height: 1.6;
+  margin-bottom: 10px;
+  border-left: 2px solid var(--c-border, #22242c);
+  padding-left: 8px;
+}
+.rec-tip.bad { color: #e07070; border-left-color: #7a2a2a; }
+.rec-cap { font-size: 11px; color: var(--c-text-dim, #8c8a7e); line-height: 1.6; margin: 8px 0; }
+
+.rec-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  font-size: 11px;
+  color: var(--c-text-dim, #8c8a7e);
+}
+.rec-row > label { flex: 0 0 76px; }
+.rec-row > select { flex: 1 1 auto; min-width: 0; }
+.rec-row > input[type="range"] { flex: 1 1 auto; min-width: 0; }
+.rec-row .rec-inline { flex: 0 0 76px; text-align: right; font-family: var(--c-mono); }
+.rec-row > span[text] { flex: 1 1 auto; }
+
+.rec-progress {
+  height: 6px;
+  background: var(--c-panel, #13141a);
+  border: 1px solid var(--c-border, #22242c);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.rec-progress-fill {
+  height: 100%;
+  background: var(--c-amber, #c8922a);
+  transition: width .2s ease;
+}
+
+.rec-report {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 5px 10px;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+.rec-report b {
+  color: var(--c-text-dim, #8c8a7e);
+  font-weight: 500;
+}
+.rec-report span { color: var(--c-text, #ccc8bc); word-break: break-all; }
+
+/* ---- 倒计时卡片（挂在出画宿主上，不进视频） ---- */
+.rec-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(360px, 80vw);
+  padding: 18px 20px;
+  background: #0f1014ee;
+  border: 1px solid var(--c-border-hi, #353840);
+  text-align: center;
+  color: var(--c-text, #ccc8bc);
+}
+.rec-count {
+  font-size: 56px;
+  line-height: 1.1;
+  color: var(--c-amber-glow, #e8b84b);
+  font-family: var(--c-mono);
+  margin-bottom: 6px;
+}
+.rec-card-info {
+  font-size: 11px;
+  color: var(--c-text-dim, #8c8a7e);
+  font-family: var(--c-mono);
+  margin-bottom: 10px;
+}

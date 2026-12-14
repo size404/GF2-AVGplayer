@@ -1,0 +1,311 @@
+{
+ "bundle": "eb159176c1d42f59ba14d6b8a30eec76.bundle",
+ "pathId": 8084157894338234439,
+ "summary": {
+  "name": "NTP",
+  "sampleRate": 30.0,
+  "wrapMode": 0,
+  "startTime": 0.0,
+  "stopTime": 0.032999999821186066,
+  "hasMotionFloatCurves": false,
+  "hasGenericRootTransform": false,
+  "legacy": false,
+  "compressed": false,
+  "bindings": [
+   {
+    "pathHash": 265749590,
+    "path": "Parameters/ParamShine",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 1978396178,
+    "path": "Parameters/ParamEyeLOpen",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 542740187,
+    "path": "Parameters/ParamEyeLSmile",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 2856044529,
+    "path": "Parameters/ParamEyeROpen",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 428207408,
+    "path": "Parameters/ParamEyeRSmile",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3540912539,
+    "path": "Parameters/ParamEyeX",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 2752067853,
+    "path": "Parameters/ParamEyeY",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3857945771,
+    "path": "Parameters/ParamEyeszoom",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3825253360,
+    "path": null,
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3534889933,
+    "path": "Parameters/ParamBrowLY",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 116595730,
+    "path": "Parameters/ParamBrowRY",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 2780107611,
+    "path": "Parameters/ParamBrowLX",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 1911827588,
+    "path": "Parameters/ParamBrowRX",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 321347094,
+    "path": "Parameters/ParamBrowLAngle",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 721108477,
+    "path": "Parameters/ParamBrowRAngle",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 2550903895,
+    "path": "Parameters/ParamBrowLForm",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 1205575092,
+    "path": "Parameters/ParamBrowRForm",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 2713814174,
+    "path": null,
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 1067782461,
+    "path": null,
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 1218585003,
+    "path": null,
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3517673489,
+    "path": null,
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3514263446,
+    "path": "Parameters/ParamMouthForm",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 2796306567,
+    "path": null,
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3995501637,
+    "path": "Parameters/ParamMouthOpenY",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 1650564732,
+    "path": "Parameters/ParamCheek",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 528322740,
+    "path": "Parameters/Param",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 3603346440,
+    "path": "Parameters/Param2",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   }
+  ],
+  "curveStorage": {
+   "streamedCurveCount": 0,
+   "streamedWordCount": 2,
+   "denseCurveCount": 0,
+   "denseFrameCount": 2,
+   "constant": [
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "events": [
+   {
+    "time": 0.0,
+    "functionName": "InstanceId",
+    "data": "",
+    "objectReferenceParameter": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "floatParameter": 0.0,
+    "intParameter": -7654072,
+    "messageOptions": 1
+   }
+  ],
+  "floatCurves": [],
+  "pptrCurves": []
+ }
+}

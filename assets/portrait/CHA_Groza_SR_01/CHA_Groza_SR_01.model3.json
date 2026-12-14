@@ -1,0 +1,133 @@
+{
+ "Version": 3,
+ "FileReferences": {
+  "Moc": "CHA_Groza_SR_01.moc3",
+  "Textures": [
+   "CHA_Groza_SR_01.2048/texture_00.png"
+  ],
+  "DisplayInfo": "CHA_Groza_SR_01.cdi3.json",
+  "Expressions": [
+   {
+    "Name": "Angry",
+    "File": "expressions/EMO_Groza_R_Angry_01.exp3.json"
+   },
+   {
+    "Name": "Angry02",
+    "File": "expressions/EMO_Groza_R_Angry_02.exp3.json"
+   },
+   {
+    "Name": "Controlled",
+    "File": "expressions/EMO_Groza_R_Controlled_01 .exp3.json"
+   },
+   {
+    "Name": "Cry",
+    "File": "expressions/EMO_Groza_R_Cry_01.exp3.json"
+   },
+   {
+    "Name": "Cry02",
+    "File": "expressions/EMO_Groza_R_Cry_02.exp3.json"
+   },
+   {
+    "Name": "Cry03",
+    "File": "expressions/EMO_Groza_R_Cry_03.exp3.json"
+   },
+   {
+    "Name": "Helpless",
+    "File": "expressions/EMO_Groza_R_Helpless_01.exp3.json"
+   },
+   {
+    "Name": "Idle",
+    "File": "expressions/EMO_Groza_R_Idle_01.exp3.json"
+   },
+   {
+    "Name": "Jealous",
+    "File": "expressions/EMO_Groza_R_Jealous_01.exp3.json"
+   },
+   {
+    "Name": "Pain",
+    "File": "expressions/EMO_Groza_R_Pain_01.exp3.json"
+   },
+   {
+    "Name": "Serious",
+    "File": "expressions/EMO_Groza_R_Serious_01.exp3.json"
+   },
+   {
+    "Name": "Serious02",
+    "File": "expressions/EMO_Groza_R_Serious_02.exp3.json"
+   },
+   {
+    "Name": "Smile",
+    "File": "expressions/EMO_Groza_R_Smile_01.exp3.json"
+   },
+   {
+    "Name": "Surprised",
+    "File": "expressions/EMO_Groza_R_Surprised_01.exp3.json"
+   },
+   {
+    "Name": "Tender",
+    "File": "expressions/EMO_Groza_R_Tender_01.exp3.json"
+   },
+   {
+    "Name": "Think",
+    "File": "expressions/EMO_Groza_R_Think_01.exp3.json"
+   },
+   {
+    "Name": "Uneasy",
+    "File": "expressions/EMO_Groza_R_Uneasy_01.exp3.json"
+   },
+   {
+    "Name": "Uneasy02",
+    "File": "expressions/EMO_Groza_R_Uneasy_02.exp3.json"
+   },
+   {
+    "Name": "Vigilant",
+    "File": "expressions/EMO_Groza_R_Vigilant_01.exp3.json"
+   },
+   {
+    "Name": "Worry",
+    "File": "expressions/EMO_Groza_R_Worry_01.exp3.json"
+   }
+  ],
+  "Motions": {
+   "": [
+    {
+     "File": "motions/Mouthopen_02s.motion3.json"
+    },
+    {
+     "File": "motions/Mouthopen_10s.motion3.json"
+    },
+    {
+     "File": "motions/Mouthopen_5s.motion3.json"
+    },
+    {
+     "File": "motions/NTP.motion3.json",
+     "FadeInTime": 0,
+     "FadeOutTime": 0
+    },
+    {
+     "File": "motions/TP.motion3.json",
+     "FadeInTime": 0,
+     "FadeOutTime": 0
+    }
+   ]
+  }
+ },
+ "Groups": [
+  {
+   "Target": "Parameter",
+   "Name": "EyeBlink",
+   "Ids": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen"
+   ]
+  },
+  {
+   "Target": "Parameter",
+   "Name": "LipSync",
+   "Ids": [
+    "ParamMouthOpenY"
+   ]
+  }
+ ],
+ "HitAreas": []
+}

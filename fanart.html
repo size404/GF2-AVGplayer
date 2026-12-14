@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-deploy="cn-2d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0e">
+<title>GF2 FANSTAGE · 二创舞台</title>
+<!-- 页面外壳：本页自己的样式；舞台视觉唯一源仍是 css/avg-stage.css（禁止复制），
+     页面壳沿用 css/index.css 的变量与 stage-box 布局，录制 UI 用 css/recorder.css。 -->
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/avg-stage.css">
+<link rel="stylesheet" href="css/recorder.css">
+<link rel="stylesheet" href="css/fanstage.css">
+</head>
+<body>
+<div class="fs-app">
+
+  <!-- ================= 顶栏 ================= -->
+  <header class="fs-bar">
+    <div class="fs-brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <polygon points="10,1 19,5.5 19,14.5 10,19 1,14.5 1,5.5" stroke="currentColor" stroke-width="1.1"/>
+          <polygon points="10,5 15.2,7.9 15.2,13.7 10,16.6 4.8,13.7 4.8,7.9" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+          <circle cx="10" cy="10" r="1.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="txt"><b>FANSTAGE</b><small>二创舞台 · 官方定式</small></span>
+    </div>
+    <input class="fs-title" id="titleInput" value="未命名" title="作品名" aria-label="作品名">
+    <div class="fs-meta">
+      <span><b id="metaScenes">0</b> 场</span>
+      <span><b id="metaRows">0</b> 指令行</span>
+      <span>预估 <b id="metaDur">00:00</b></span>
+      <span class="fs-chip teal" id="metaAuto" title="由官方定式自动补全的行数">定式 0</span>
+    </div>
+    <span class="fs-spacer"></span>
+    <button class="fs-btn primary" id="btnImport" title="粘贴/导入我的文本，按官方定式生成可播剧情">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 8V1M3 4l3-3 3 3M1 8v2.5h10V8" stroke="currentColor" stroke-width="1.1"/></svg>
+      导入文本
+    </button>
+    <button class="fs-btn" id="btnAutofill" title="按官方惯用定式补齐当前剧本缺失的演出指令">按定式补全</button>
+    <button class="fs-btn" id="btnCheck" title="官方口径 / 可录制性 检查">检查 <span class="fs-chip red" id="checkBadge" style="height:16px;padding:0 4px">0</span></button>
+    <span class="fs-sep"></span>
+    <button class="fs-btn ghost" id="btnRules" title="官方定式库：统计来源与置信度">定式库</button>
+    <button class="fs-btn ghost" id="btnExport" title="导出官方 stage.json / 项目 / 文本">导出</button>
+    <button class="fs-btn ghost" id="btnOpen" title="打开浏览器本地保存的项目">打开</button>
+    <button class="fs-btn ghost" id="btnLoadStage" title="回读一个官方 stage.json（检查导出物）">回读 stage</button>
+    <button class="fs-btn ghost" id="btnSave" title="保存到浏览器本地（Ctrl+S）">保存</button>
+    <button class="fs-btn ghost" id="btnHelp" title="快捷键与工作流">?</button>
+    <span class="fs-sep"></span>
+    <button class="fs-btn rec" id="btnRecord" title="把剧情录成视频（AutoDriver + 按文本长度留白；非默认产物）">
+      <span class="fs-rec-dot"></span>录制
+    </button>
+  </header>
+
+  <!-- ================= 主区 ================= -->
+  <main class="fs-main" id="main">
+
+    <!-- ---------- 左：源码 / 分镜 ---------- -->
+    <section class="fs-col left">
+      <div class="fs-head">
+        <span>源码 <span style="color:#3d3f48">SOURCE</span></span>
+        <span class="spacer"></span>
+        <div class="fs-src-tabs">
+          <button class="fs-tab on" data-src="text" id="srcTabText">文本</button>
+          <button class="fs-tab" data-src="board" id="srcTabBoard">分镜</button>
+        </div>
+      </div>
+      <div class="fs-body" id="srcBody">
+        <pre class="fs-text" id="srcText" aria-label="我的文本"></pre>
+        <div class="fs-board" id="srcBoard" style="display:none"></div>
+      </div>
+      <div class="fs-src-foot" id="srcFoot"></div>
+    </section>
+
+    <!-- ---------- 中：官方舞台 ---------- -->
+    <section class="fs-col center">
+      <div class="fs-head">
+        <span>预览 <span style="color:#3d3f48">PREVIEW</span></span>
+        <span class="spacer"></span>
+        <span class="fs-chip" id="winChip">AVGWindow</span>
+        <button class="fs-tab on" id="btnFollow" title="点指令行时舞台跳到那一行">跟随</button>
+        <button class="fs-tab" id="btnWide" title="舞台铺满窗口（Esc 退出）">沉浸</button>
+      </div>
+      <div class="stage-wrap" id="stageWrap">
+        <!-- ===== 官方舞台 DOM（与 index.html 同构；UtageStage/Player/Story* 依赖这些 id） ===== -->
+        <div class="stage-box" id="stage-box">
+          <div class="stage" id="stage" role="button" tabindex="0" aria-label="剧情舞台，点击推进">
+            <div class="stage-world" id="stage-world">
+              <div class="stage-bg" id="stage-bg"></div>
+              <div class="stage-charas" id="stage-charas"></div>
+              <div class="cg-bars" id="cg-bars" aria-hidden="true"><i></i><i></i></div>
+            </div>
+            <div class="avg-topbar" id="avg-topbar">
+              <div class="tb-left">
+                <button class="tb-ic" id="ctrl-log" title="记录"><img src="assets/gf2ui/ic_log.png" alt=""></button>
+                <button class="tb-ic" id="ctrl-hide" title="隐藏 UI"><img src="assets/gf2ui/ic_hide.png" alt=""></button>
+              </div>
+              <div class="tb-right">
+                <button class="tb-txt" id="ctrl-auto" title="Auto"><span class="auto-icon"><img src="assets/gf2ui/ic_auto.png" alt=""></span><span>自动</span></button>
+                <button class="tb-txt" id="ctrl-skip" title="Skip"><img src="assets/gf2ui/ic_skip.png" alt=""><span>跳过</span></button>
+                <button class="tb-txt" id="ctrl-skipall" title="Skip all"><img src="assets/gf2ui/ic_skip2.png" alt=""><span>全部跳过</span></button>
+              </div>
+            </div>
+            <div class="avg-layer avg-window" id="avg-window">
+              <div class="narrator-details" aria-hidden="true"><i></i><i></i></div>
+              <div class="voice-ic hidden" id="avg-voice"><img src="assets/avg_ui/Sprites/Img_AVG_SoundOnly_Wave4.png" alt=""><canvas class="voice-wave" id="avg-voice-wave" aria-hidden="true"></canvas></div>
+              <div class="speaker" id="avg-speaker"></div>
+              <div class="text" id="avg-text"></div>
+              <div class="next-arrow hidden" id="next-arrow"></div>
+            </div>
+            <div class="choices" id="choices"></div>
+            <div class="log-panel" id="log-panel">
+              <div class="head">
+                <span class="corner-deco"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M0 14 L0 0 L14 0" stroke="currentColor" stroke-width="1.3"/></svg></span>
+                <strong style="letter-spacing:.14em;font-size:11px;color:var(--c-text-hi)">LOG</strong>
+                <span class="spacer"></span>
+                <button class="tiny" id="log-close">关闭</button>
+              </div>
+              <div class="body" id="log-body"></div>
+            </div>
+          </div>
+        </div>
+        <div class="fs-stage-tip" id="stageTip">点指令行预览那一刻 · 点舞台推进 · 录制只搬舞台</div>
+      </div>
+
+      <!-- 音轨/特效 HUD -->
+      <div class="fs-hud" id="hud"></div>
+
+      <!-- 播放控制 -->
+      <div class="fs-transport">
+        <button class="fs-icon-btn" id="tpStart" title="回到第一句">⏮</button>
+        <button class="fs-icon-btn" id="tpPrev" title="上一句（←）">⏪</button>
+        <button class="fs-icon-btn play" id="tp-play" title="播放/暂停（空格）">▶</button>
+        <button class="fs-icon-btn" id="tpNext" title="下一句（→）">⏩</button>
+        <button class="fs-icon-btn" id="tpEnd" title="跳到结尾">⏭</button>
+        <span class="fs-pos" id="tpPos"><b>0</b> / 0</span>
+        <span class="fs-sep"></span>
+        <label class="fs-pos" style="display:flex;align-items:center;gap:4px">倍速
+          <select class="fs-select" id="rateSel">
+            <option value="0.5">0.5×</option><option value="1" selected>1×</option>
+            <option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option>
+          </select>
+        </label>
+        <button class="fs-btn small" id="btnAuto">自动</button>
+        <button class="fs-btn small" id="btnMute">🔊 音频</button>
+        <span class="fs-spacer"></span>
+        <span class="fs-pos" id="tpEst">预估 00:00</span>
+      </div>
+
+      <!-- 时间轴：场景色块 + Text/特效刻度 -->
+      <div class="fs-scrub">
+        <div class="fs-track" id="track" title="点击跳到任意指令行"><div class="cur" id="trackCur" style="left:0"></div><div class="hover-tip" id="trackTip"></div></div>
+        <span class="fs-dur" id="dur">00:00 / 00:00</span>
+      </div>
+      <div class="fs-stage-foot"><div class="fs-curcmd" id="curCmd">选择一条指令行开始</div></div>
+    </section>
+
+    <!-- ---------- 右：定式 / 检查 / 素材 ---------- -->
+    <section class="fs-col right">
+      <div class="fs-head">
+        <div class="fs-tabs">
+          <button class="fs-tab on" data-rtab="assist" id="rtabAssist">定式助手</button>
+          <button class="fs-tab" data-rtab="check" id="rtabCheck">检查 <span id="checkTabN">0</span></button>
+          <button class="fs-tab" data-rtab="asset" id="rtabAsset">素材</button>
+        </div>
+        <span class="spacer"></span>
+        <button class="fs-tab" id="btnRules2" title="定式库">规则库</button>
+      </div>
+      <div class="fs-body fs-right-body">
+        <div class="fs-right-pane on" id="paneAssist">
+          <div class="card">
+            <div class="ch">当前指令 <span class="spacer"></span><span id="assistCmdName" class="fs-chip">—</span></div>
+            <div class="cb" id="assistForm"><div class="empty">点选一条指令行，<br>这里会显示可编辑的参数与官方口径提示。</div></div>
+          </div>
+          <div class="card">
+            <div class="ch">官方定式建议 <span class="spacer"></span><button class="fs-btn small" id="btnSuggestAll">一键补全本场</button></div>
+            <div class="cb" id="assistSugg"><div class="empty">当前行没有可用的定式建议。</div></div>
+          </div>
+          <div class="card">
+            <div class="ch">本场结构 <span class="spacer"></span><span class="fs-chip" id="sceneChip">—</span></div>
+            <div class="cb" id="assistScene"></div>
+          </div>
+        </div>
+        <div class="fs-right-pane" id="paneCheck">
+          <div class="chk-summary" id="checkSummary"></div>
+          <div id="checkList"></div>
+        </div>
+        <div class="fs-right-pane" id="paneAsset">
+          <div class="asset-search">
+            <input id="assetSearch" placeholder="搜索素材（中/英文任意片段）" autocomplete="off">
+            <button class="fs-btn small" id="btnAssetClear">清空</button>
+          </div>
+          <div class="asset-cats" id="assetCats"></div>
+          <div class="asset-list" id="assetList"></div>
+          <div class="asset-more"><button class="fs-btn small" id="btnAssetMore">再显示 40 条</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- 底：指令表 ---------- -->
+    <section class="fs-col grid" id="gridCol">
+      <div class="fs-head fs-grid-head">
+        <span>指令表 <span style="color:#3d3f48">UTAGE GRID</span></span>
+        <span class="fs-chip" id="gridSchema" title="导出目标：官方 stage.json schema 3">schema 3</span>
+        <span class="spacer"></span>
+        <div class="grid-tools">
+          <input class="grid-filter" id="gridFilter" placeholder="过滤：命令/角色/台词…" autocomplete="off">
+          <button class="fs-btn small" id="btnViewArgs" title="在「语义列」与「宴式 Arg1..Arg6」之间切换">Arg 视图</button>
+          <button class="fs-btn small" id="btnOnlyIssues" title="只看有问题的行">只看问题</button>
+          <button class="fs-btn small" id="btnInsertRow" title="在选中行后插入一条空指令">+ 指令</button>
+          <button class="fs-btn small" id="btnCollapseGrid" title="收起指令表">收起</button>
+        </div>
+      </div>
+      <div class="fs-grid-wrap" id="gridWrap">
+        <table class="cg-table" id="cgTable">
+          <colgroup>
+            <col style="width:42px"><col style="width:118px"><col style="width:150px">
+            <col style="width:190px"><col style="width:auto"><col style="width:86px">
+            <col style="width:70px"><col style="width:96px">
+          </colgroup>
+          <thead id="cgHead"></thead>
+          <tbody id="cgBody"></tbody>
+        </table>
+        <div class="cg-empty" id="cgEmpty" style="display:none">没有匹配的指令行</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 状态栏 ================= -->
+  <footer class="fs-status">
+    <span id="stLeft">就绪</span>
+    <span class="sep">|</span>
+    <span id="stMid">官方定式引擎 · 规则 <b id="stRules">—</b></span>
+    <span class="spacer"></span>
+    <span class="ok" id="stEngine">● 官方舞台</span>
+    <span class="sep">|</span>
+    <span id="stRight">二创舞台 · 素材索引 data/fanstage/index.json</span>
+  </footer>
+</div>
+
+<div class="fs-toast" id="toast"></div>
+<input type="file" id="fileLoadStage" accept=".json,application/json" hidden>
+
+<!-- ============ 导入文本 ============ -->
+<div class="fs-overlay" id="ovImport">
+  <div class="fs-modal">
+    <div class="fs-mbar"><b>导入我的文本</b><span>TEXT → OFFICIAL UTAGE</span><span class="spacer"></span>
+      <button class="fs-btn small fs-close" data-close="ovImport">✕</button></div>
+    <div class="fs-mbody">
+      <div class="steps">
+        <div class="step on" id="step1"><span class="n">1</span>粘贴文本</div>
+        <div class="step" id="step2"><span class="n">2</span>解析与说话人</div>
+        <div class="step" id="step3"><span class="n">3</span>生成指令</div>
+      </div>
+      <div id="impPane1">
+        <div class="src-editor">
+          <textarea class="ta" id="impText" spellcheck="false" placeholder="把要演的文本贴在这里……&#10;&#10;两种都可以：&#10;① 带 @指令 的剧本（@背景/@音乐/@角色…）&#10;② 纯文本（角色：台词 与（旁白）），演出由官方定式自动补全"></textarea>
+          <div class="src-side">
+            <label class="mode-opt on" id="modeDsl">
+              <input type="radio" name="impmode" value="dsl" checked>
+              <div><div class="t">带指令的剧本（DSL）</div><div class="d">@背景 / @音乐 / @角色 等显式演出原样保留，缺的按定式补。</div></div>
+            </label>
+            <label class="mode-opt" id="modePlain">
+              <input type="radio" name="impmode" value="plain">
+              <div><div class="t">纯文本（散文台词）</div><div class="d">只认 角色：台词 与（旁白）/【场景】；背景/音乐/表情/站位全部按官方定式生成。</div></div>
+            </label>
+            <button class="fs-btn small" id="btnSampleDsl">载入示例：雨夜的重逢（DSL）</button>
+            <button class="fs-btn small" id="btnSamplePlain">载入示例：归航（纯文本）</button>
+            <div class="note" style="font:10px var(--c-mono);color:var(--c-text-faint);line-height:1.7">
+              说话人会对照官方 472 个 label / 显示名解析；<br>
+              未匹配的名字按占位角色处理，并在「检查」里提示。
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="impPane2" style="display:none">
+        <div class="gen-summary" id="impStats"></div>
+        <div style="display:flex;gap:12px;min-height:280px">
+          <div style="flex:1;min-width:0">
+            <div class="card"><div class="ch">解析明细 <span class="spacer"></span><span class="fs-chip" id="impParseCount">0</span></div>
+              <div class="parse-list" id="impParseList"></div></div>
+          </div>
+          <div style="width:260px;flex:none">
+            <div class="card"><div class="ch">生成选项</div><div class="cb">
+              <label class="mode-opt on" style="margin-bottom:6px"><input type="checkbox" id="optAutofill" checked><div><div class="t">按官方定式补全演出</div><div class="d">缺的背景/音乐/表情/站位/结束标记自动补，并标注来源。</div></div></label>
+              <label class="mode-opt" style="margin-bottom:6px"><input type="checkbox" id="optBridge" checked><div><div class="t">补场景过渡</div><div class="d">场景切换补 Bg / Bgm / 环境音，按官方「换场块」模板。</div></div></label>
+            </div></div>
+            <div class="card"><div class="ch">未匹配说话人</div><div class="cb" id="impUnknown"><div class="empty">—</div></div></div>
+          </div>
+        </div>
+      </div>
+      <div id="impPane3" style="display:none">
+        <div class="gen-summary" id="impGenSummary"></div>
+        <div class="card"><div class="ch">生成清单 <span class="spacer"></span><span class="fs-chip teal">定式补全可撤销</span></div>
+          <div class="cb gen-list" id="impGenList"></div></div>
+        <div class="card"><div class="ch">一致性预检</div><div class="cb" id="impPrecheck"></div></div>
+      </div>
+    </div>
+    <div class="fs-mfoot">
+      <span class="note" id="impNote">第 1 步 / 3 · 文本会与「指令表」双向锚定</span>
+      <span class="spacer"></span>
+      <button class="fs-btn" id="btnImpBack" style="display:none">上一步</button>
+      <button class="fs-btn primary" id="btnImpParse">解析文本</button>
+      <button class="fs-btn primary" id="btnImpNext" style="display:none">下一步：生成指令</button>
+      <button class="fs-btn primary" id="btnImpGen" style="display:none">生成到指令表</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 导出 ============ -->
+<div class="fs-overlay" id="ovExport">
+  <div class="fs-modal narrow">
+    <div class="fs-mbar"><b>导出</b><span>EXPORT</span><span class="spacer"></span><button class="fs-btn small fs-close" data-close="ovExport">✕</button></div>
+    <div class="fs-mbody" id="exportList"></div>
+    <div class="fs-mfoot"><span class="note" id="exportNote">主产物：官方 stage.json（schema 3，可被 UtageStage 装载）</span><span class="spacer"></span><button class="fs-btn" data-close="ovExport">关闭</button></div>
+  </div>
+</div>
+
+<!-- ============ 录制 ============ -->
+<div class="fs-overlay" id="ovRecord">
+  <div class="fs-modal">
+    <div class="fs-mbar"><b>录制二创剧情</b><span>FANSTAGE RECORDER</span><span class="spacer"></span>
+      <button class="fs-btn small fs-close" data-close="ovRecord">✕</button></div>
+    <div class="fs-mbody">
+      <div id="recSetup">
+        <div class="rec-grid">
+          <div>
+            <div class="rec-sec"><h4>录制范围</h4><div class="rec-opts" id="recScope">
+              <div class="rec-opt on" data-v="all">全片<small>从第一行到结束</small></div>
+              <div class="rec-opt" data-v="scene">当前场<small>只录当前场景</small></div>
+              <div class="rec-opt" data-v="cursor">当前行→结尾<small>从光标处开始</small></div>
+            </div></div>
+            <div class="rec-sec"><h4>阅读留白（按文本长度）</h4><div class="rec-opts" id="recPace">
+              <div class="rec-opt" data-v="120">快 120ms/字<small>紧凑</small></div>
+              <div class="rec-opt on" data-v="170">标准 170ms/字<small>舒适阅读</small></div>
+              <div class="rec-opt" data-v="230">慢 230ms/字<small>留足回味</small></div>
+            </div></div>
+            <div class="rec-sec"><h4>选项策略（录制时无人值守）</h4><div class="rec-opts" id="recChoice">
+              <div class="rec-opt on" data-v="first">总选第一项（并线性化）</div>
+            </div></div>
+          </div>
+          <div>
+            <div class="rec-sec"><h4>画面 / 帧率 / 码率</h4>
+              <div style="font:10px var(--c-mono);color:var(--c-text-faint);line-height:1.8">
+                在下一步「录制剧情视频」面板里设置（沿用官方 recorder.js 的选择，
+                默认 1080p / 60fps / 码率自适应）。本页只决定<b>演什么、录多长、留白多少</b>。
+              </div>
+            </div>
+            <div class="rec-sec"><h4>录制前检查</h4><div class="rec-check" id="recCheckList"></div></div>
+            <div class="rec-est" id="recEst"></div>
+          </div>
+        </div>
+      </div>
+      <div class="rec-progress" id="recProgress">
+        <div class="rec-live"><span class="red">● REC</span><span id="recClock">00:00.0</span><span id="recFrames">0 帧</span><span class="spacer" style="flex:1"></span><span id="recState">准备中</span></div>
+        <div class="rec-bar"><i id="recBarFill"></i></div>
+        <div style="display:flex;justify-content:space-between;font:10px var(--c-mono);color:var(--c-text-faint)">
+          <span id="recProgText">0 / 0 行</span><span id="recProgSize">≈ 0 MB</span>
+        </div>
+      </div>
+      <div class="rec-result" id="recResult"></div>
+    </div>
+    <div class="fs-mfoot">
+      <span class="note" id="recNote">录制 = 自动推进 + 按文本长度留白 + 舞台全屏宿主</span>
+      <span class="spacer"></span>
+      <button class="fs-btn" data-close="ovRecord" id="btnRecCancel">取消</button>
+      <button class="fs-btn primary" id="btnRecStart">开始录制</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 定式库 ============ -->
+<div class="fs-overlay" id="ovRules">
+  <div class="fs-modal wide">
+    <div class="fs-mbar"><b>官方定式库</b><span>IDIOM RULES</span><span class="spacer"></span>
+      <span class="fs-chip teal">规则来自官方 2,321 本二维剧本统计</span>
+      <button class="fs-btn small fs-close" data-close="ovRules">✕</button></div>
+    <div class="fs-mbody"><div style="overflow:auto"><table class="rules-table" id="rulesTable"></table></div></div>
+    <div class="fs-mfoot"><span class="note">每条规则都写明触发条件、动作与官方依据；页面生成的行会在「来源」列标注命中的规则 ID。</span><span class="spacer"></span><button class="fs-btn" data-close="ovRules">关闭</button></div>
+  </div>
+</div>
+
+<!-- ============ 帮助 ============ -->
+<div class="fs-overlay" id="ovHelp">
+  <div class="fs-modal">
+    <div class="fs-mbar"><b>怎么用 / 快捷键</b><span class="spacer"></span><button class="fs-btn small fs-close" data-close="ovHelp">✕</button></div>
+    <div class="fs-mbody">
+      <div class="flow">
+        <span class="fi"><b>①</b> 粘贴我的文本</span><span class="ar">→</span>
+        <span class="fi"><b>②</b> 官方定式补全</span><span class="ar">→</span>
+        <span class="fi"><b>③</b> 指令表微调 / 检查</span><span class="ar">→</span>
+        <span class="fi"><b>④</b> 舞台试演</span><span class="ar">→</span>
+        <span class="fi"><b>⑤</b> 导出 stage.json / 需要时录制</span>
+      </div>
+      <div class="help-grid">
+        <div class="help-sec"><h4>快捷键</h4>
+          <p><kbd>空格</kbd> 播放/暂停 · <kbd>←</kbd><kbd>→</kbd> 上一句/下一句</p>
+          <p><kbd>Home</kbd> 第一句 · <kbd>End</kbd> 结尾 · <kbd>Esc</kbd> 退出沉浸/关闭弹层</p>
+          <p><kbd>Ctrl</kbd>+<kbd>S</kbd> 保存 · <kbd>Ctrl</kbd>+<kbd>E</kbd> 导出 · <kbd>R</kbd> 录制</p>
+        </div>
+        <div class="help-sec"><h4>三个视图的分工</h4>
+          <ul>
+            <li><b>左·我的文本</b>：原文是唯一源；行号与指令行双向锚定。</li>
+            <li><b>中·舞台</b>：与官方播放器同一套渲染栈，点行预览、点播放连续演。</li>
+            <li><b>右·定式/检查/素材</b>：可采纳的官方惯例、问题清单、素材插入；「语音」页签按当前行角色
+              给官方默认语气词/拟声词（可试听、插入成台词行并自动带 voice id）。</li>
+            <li><b>下·指令表</b>：Utage 的骨架；语义列与 Arg1..Arg6 双视图。</li>
+          </ul>
+        </div>
+        <div class="help-sec"><h4>来源标记</h4>
+          <p><span class="fs-chip amber">原文</span> 你的文本/指令直接生成</p>
+          <p><span class="fs-chip teal">定式</span> 按官方统计补全，可整批撤销</p>
+          <p><span class="fs-chip violet">手工</span> 在页面上编辑过的行</p>
+        </div>
+        <div class="help-sec"><h4>产物</h4>
+          <p>主产物是<b>官方 stage.json</b>（schema 3，可被 UtageStage 装载）。视频是可选：当文本与演出都满意后，再点「录制」——AutoDriver 会按句长留白，保证看得清。</p>
+        </div>
+      </div>
+    </div>
+    <div class="fs-mfoot"><span class="note">GF2 FANSTAGE · cn-2d</span><span class="spacer"></span><button class="fs-btn" data-close="ovHelp">知道了</button></div>
+  </div>
+</div>
+
+<!-- ===================== 脚本（顺序同 index.html，缺一不可） ===================== -->
+<script src="js/vendor/live2dcubismcore.min.js"></script>
+<script src="js/vendor/pixi.min.js"></script>
+<script src="js/vendor/cubism4.min.js"></script>
+<script src="js/utage-setting.js"></script>
+<script src="js/postfx.js"></script>
+<script src="js/story-audio.js"></script>
+<script src="js/story-sound-only.js"></script>
+<script src="js/story-portrait.js"></script>
+<script src="js/fx-material.js"></script>
+<script src="js/fx-dxbc.js"></script>
+<script src="js/story-fx.js"></script>
+<script src="js/graphic-holo.js"></script>
+<script src="js/recorder.js"></script>
+<script src="js/index-model.js"></script>
+<script src="js/index-player.js"></script>
+<script src="js/itween.js"></script>
+<script src="js/utage-stage.js"></script>
+<!-- 二创页 -->
+<script src="js/fanstage/parse.js"></script>
+<script src="js/fanstage/data.js"></script>
+<script src="js/fanstage/idioms.js"></script>
+<script src="js/fanstage/export.js"></script>
+<script src="js/fanstage/engine.js"></script>
+<script src="js/fanstage/samples.js"></script>
+<script src="js/fanstage/app.js"></script>
+</body>
+</html>

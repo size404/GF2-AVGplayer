@@ -1,0 +1,125 @@
+{
+ "spriteCamera": {
+  "near": 0.30000001192092896,
+  "far": 1000.0,
+  "orthographic": true,
+  "orthoSize": 3.5999999046325684,
+  "fieldOfView": 60.0,
+  "position": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "hdr": false,
+  "postProcessing": false,
+  "requiresDepth": false,
+  "pixelsToUnits": 100,
+  "source": {
+   "bundle": "D:\\Program Files\\GF2Exilium\\GF2 Game\\GF2_Exilium_Data\\LocalCache\\Data\\AssetBundles_Windows\\885eea9fcca73bdadde4ecd6a3af1312.bundle",
+   "pathId": 20
+  },
+  "rawCamera": {
+   "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 20
+   },
+   "m_Enabled": 1,
+   "m_ClearFlags": 4,
+   "m_BackGroundColor": {
+    "r": 0.1921568661928177,
+    "g": 0.3019607961177826,
+    "b": 0.4745098054409027,
+    "a": 0.019607843831181526
+   },
+   "m_projectionMatrixMode": 1,
+   "m_GateFitMode": 2,
+   "m_SensorSize": {
+    "x": 36.0,
+    "y": 24.0
+   },
+   "m_LensShift": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "m_FocalLength": 50.0,
+   "m_NormalizedViewPortRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1.0,
+    "height": 1.0
+   },
+   "near clip plane": 0.30000001192092896,
+   "far clip plane": 1000.0,
+   "field of view": 60.0,
+   "orthographic": true,
+   "orthographic size": 3.5999999046325684,
+   "m_Depth": 60.0,
+   "m_CullingMask": {
+    "m_Bits": 32
+   },
+   "m_RenderingPath": -1,
+   "m_TargetTexture": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_TargetDisplay": 0,
+   "m_TargetEye": 3,
+   "m_HDR": false,
+   "m_AllowMSAA": true,
+   "m_AllowDynamicResolution": false,
+   "m_ForceIntoRT": false,
+   "m_OcclusionCulling": true,
+   "m_StereoConvergence": 10.0,
+   "m_StereoSeparation": 0.02199999988079071
+  },
+  "urp": {
+   "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 20
+   },
+   "m_Enabled": 1,
+   "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 4767531199617334001
+   },
+   "m_Name": "",
+   "m_RenderShadows": 0,
+   "m_RequiresDepthTextureOption": 2,
+   "m_RequiresOpaqueTextureOption": 2,
+   "m_CameraType": 2,
+   "m_Cameras": [],
+   "m_RendererIndex": 1,
+   "m_VolumeLayerMask": {
+    "m_Bits": 1
+   },
+   "m_VolumeTrigger": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_RenderPostProcessing": 0,
+   "m_Antialiasing": 0,
+   "m_SmaaQuality": 0,
+   "m_SmaaEdgeDetection": 0,
+   "m_FxaaQuality": 0,
+   "m_StopNaN": 0,
+   "m_Dithering": 0,
+   "m_ClearDepth": 1,
+   "m_ResolutionQuality": 0,
+   "m_HasHSR": 1,
+   "m_NeedAlpha": 0,
+   "m_EnableSGSR": 0,
+   "m_DepthPassPipelineSetting": 0,
+   "m_ExecuteOrderPass": [],
+   "m_RequiresDepthTexture": 0,
+   "m_RequiresColorTexture": 0,
+   "m_Version": 2.0
+  }
+ },
+ "physics": {
+  "gravity": [
+   0.0,
+   -9.8100004196167,
+   0.0
+  ]
+ }
+}

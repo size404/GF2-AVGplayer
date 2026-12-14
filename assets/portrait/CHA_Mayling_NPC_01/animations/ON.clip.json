@@ -1,0 +1,49 @@
+{
+ "bundle": "3306905eb7800f0efcb35a0867101423.bundle",
+ "pathId": 658286183703774817,
+ "summary": {
+  "name": "ON.anim",
+  "sampleRate": 30.0,
+  "wrapMode": 0,
+  "startTime": 0.0,
+  "stopTime": 1.0,
+  "hasMotionFloatCurves": false,
+  "hasGenericRootTransform": false,
+  "legacy": false,
+  "compressed": false,
+  "bindings": [
+   {
+    "pathHash": 265749590,
+    "path": "Parameters/ParamShine",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   }
+  ],
+  "curveStorage": {
+   "streamedCurveCount": 1,
+   "streamedWordCount": 30,
+   "denseCurveCount": 0,
+   "denseFrameCount": 32,
+   "constant": []
+  },
+  "events": [
+   {
+    "time": 0.0,
+    "functionName": "InstanceId",
+    "data": "",
+    "objectReferenceParameter": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "floatParameter": 0.0,
+    "intParameter": -2500416,
+    "messageOptions": 1
+   }
+  ],
+  "floatCurves": [],
+  "pptrCurves": []
+ }
+}

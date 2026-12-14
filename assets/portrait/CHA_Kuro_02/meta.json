@@ -1,0 +1,114 @@
+{
+ "stem": "CHA_Kuro_02",
+ "modelKey": "cha_kuro_02",
+ "model3": [
+  "8232fd33d7df1d45e2d5bd623f4b728d.bundle",
+  7833753280900357626
+ ],
+ "moc3": [
+  "8232fd33d7df1d45e2d5bd623f4b728d.bundle",
+  -5192987885355848080
+ ],
+ "expressions": [
+  {
+   "EMO_Kuro_Angry_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Embarrassed_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Happy_01.exp3.json": "5101a0e949261a2f04173f113fe983a9.bundle"
+  },
+  {
+   "EMO_Kuro_Idle_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Laughing_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Pain_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Panic_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Rage_01.exp3.json": "5101a0e949261a2f04173f113fe983a9.bundle"
+  },
+  {
+   "EMO_Kuro_Sad_01.exp3.json": "5101a0e949261a2f04173f113fe983a9.bundle"
+  },
+  {
+   "EMO_Kuro_Serious_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Shy_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Smile_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Smirk_01.exp3.json": "5101a0e949261a2f04173f113fe983a9.bundle"
+  },
+  {
+   "EMO_Kuro_Smirk_02.exp3.json": "5101a0e949261a2f04173f113fe983a9.bundle"
+  },
+  {
+   "EMO_Kuro_Surprised_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Think_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  },
+  {
+   "EMO_Kuro_Worry_01.exp3.json": "3644e9dcaf4b457ba61afbf10ae440af.bundle"
+  }
+ ],
+ "motions": [],
+ "cdi3": "8232fd33d7df1d45e2d5bd623f4b728d.bundle",
+ "texture": "23a513946f85e6dc469e8d836e7f25cf.bundle",
+ "textureFiles": [
+  {
+   "file": "CHA_Kuro_02.2048/texture_00.png",
+   "bundle": "23a513946f85e6dc469e8d836e7f25cf.bundle",
+   "pathId": 4688049565025065733,
+   "assetName": "texture_00",
+   "cab": "CAB-cfeeb7dd5fba4b0e03f22319d034f892",
+   "refCount": 142,
+   "resolve": "db-pathid+cab-node",
+   "size": [
+    2048,
+    2048
+   ],
+   "pngBytes": 2526722,
+   "alphaRatio": 0.4531,
+   "colorBuckets": 15784,
+   "dominantShare": 0.4892,
+   "evidence": "prefab GameObject<CHA_Kuro_02>（2 个同名节点）子树内 Cubism ArtMesh 的 _mainTexture PPtr ×142：m_FileID=7 → external=CAB-cfeeb7dd5fba4b0e03f22319d034f892 → db-pathid+cab-node → 23a513946f85e6dc469e8d836e7f25cf.bundle → Texture2D#4688049565025065733 'texture_00' 2048x2048"
+  }
+ ],
+ "texSource": "prefab-PPtr（bundle f2d4fa3dd3b53b0918cdfa71180c4aea.bundle，externals→CAB→DB/容器双重核验）",
+ "texConfidence": "high",
+ "tool": "tools/export_live2d_auto.py",
+ "toolVersion": "2026-11-24",
+ "exportedAt": "2026-11-24 13:30:19",
+ "expressionNames": [
+  "Angry",
+  "Embarrassed",
+  "Happy",
+  "Idle",
+  "Laugh",
+  "Pain",
+  "Panic",
+  "Rage",
+  "Sad",
+  "Serious",
+  "Shy",
+  "Smile",
+  "Smirk",
+  "Smirk02",
+  "Surprised",
+  "Think",
+  "Worry"
+ ],
+ "expressionNameVia": "pattern",
+ "expressionsFromList": 17
+}

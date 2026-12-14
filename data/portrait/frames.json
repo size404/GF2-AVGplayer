@@ -1,0 +1,7550 @@
+{
+ "_comment": "立绘主体包围盒（最大连通 alpha 块）+ 半身裁切，tools/measure_portrait_frames.py 生成；story-portrait.js 用它做 object-view-box 与定宽。",
+ "bustFrac": 0.68,
+ "count": 397,
+ "items": {
+  "6P62BOSS_S": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 14.84,
+    "y": 1.37,
+    "w": 72.71,
+    "h": 98.63
+   },
+   "aspectBody": 0.737,
+   "components": 1,
+   "bust": {
+    "top": 1.37,
+    "right": 12.45,
+    "bottom": 31.51,
+    "left": 14.84
+   },
+   "bustAspect": 1.084
+  },
+  "Avatar_Head_Faelynn": {
+   "w": 128,
+   "h": 128,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 100.0,
+    "h": 100.0
+   },
+   "aspectBody": 1.0,
+   "components": 1,
+   "bust": {
+    "top": 0.0,
+    "right": 0.0,
+    "bottom": 31.22,
+    "left": 0.0
+   },
+   "bustAspect": 1.471
+  },
+  "Avatar_Whole_BalthildeSSR": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 26.56,
+    "y": 7.62,
+    "w": 40.67,
+    "h": 90.48
+   },
+   "aspectBody": 0.45,
+   "components": 12,
+   "bust": {
+    "top": 7.62,
+    "right": 32.76,
+    "bottom": 30.81,
+    "left": 26.56
+   },
+   "bustAspect": 0.661
+  },
+  "Avatar_Whole_LevaSSR": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 27.34,
+    "y": 9.57,
+    "w": 42.43,
+    "h": 89.31
+   },
+   "aspectBody": 0.475,
+   "components": 31,
+   "bust": {
+    "top": 9.57,
+    "right": 30.22,
+    "bottom": 29.65,
+    "left": 27.34
+   },
+   "bustAspect": 0.699
+  },
+  "Avatar_Whole_LiushihSSR": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.52,
+    "y": 0.0,
+    "w": 85.21,
+    "h": 98.49
+   },
+   "aspectBody": 0.865,
+   "components": 11,
+   "bust": {
+    "top": 0.0,
+    "right": 11.28,
+    "bottom": 32.98,
+    "left": 3.52
+   },
+   "bustAspect": 1.272
+  },
+  "Avatar_Whole_LoreleySSR01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.2,
+    "y": 19.34,
+    "w": 88.53,
+    "h": 76.81
+   },
+   "aspectBody": 1.153,
+   "components": 45,
+   "bust": {
+    "top": 19.34,
+    "right": 3.27,
+    "bottom": 28.39,
+    "left": 8.2
+   },
+   "bustAspect": 1.695
+  },
+  "Avatar_Whole_MishtySSR": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 13.09,
+    "y": 0.39,
+    "w": 82.86,
+    "h": 90.87
+   },
+   "aspectBody": 0.912,
+   "components": 174,
+   "bust": {
+    "top": 0.39,
+    "right": 4.05,
+    "bottom": 37.77,
+    "left": 13.09
+   },
+   "bustAspect": 1.341
+  },
+  "Avatar_Whole_NikketaSSR02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 35.16,
+    "y": 25.2,
+    "w": 29.54,
+    "h": 74.66
+   },
+   "aspectBody": 0.396,
+   "components": 9,
+   "bust": {
+    "top": 25.2,
+    "right": 35.3,
+    "bottom": 23.99,
+    "left": 35.16
+   },
+   "bustAspect": 0.582
+  },
+  "CHA_6P62_BOSS_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 0.98,
+    "y": 6.05,
+    "w": 88.96,
+    "h": 93.95
+   },
+   "aspectBody": 0.947,
+   "components": 3,
+   "bust": {
+    "top": 6.05,
+    "right": 10.06,
+    "bottom": 29.96,
+    "left": 0.98
+   },
+   "bustAspect": 1.393
+  },
+  "CHA_6P62_xinyuanguaidao_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.98,
+    "w": 80.96,
+    "h": 99.02
+   },
+   "aspectBody": 0.818,
+   "components": 4,
+   "bust": {
+    "top": 0.98,
+    "right": 18.07,
+    "bottom": 31.59,
+    "left": 0.98
+   },
+   "bustAspect": 1.202
+  },
+  "CHA_Acicular_Meta_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 13.87,
+    "y": 0.2,
+    "w": 84.03,
+    "h": 85.6
+   },
+   "aspectBody": 0.982,
+   "components": 108,
+   "bust": {
+    "top": 0.2,
+    "right": 2.1,
+    "bottom": 41.55,
+    "left": 13.87
+   },
+   "bustAspect": 1.444
+  },
+  "CHA_Acicular_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 6.25,
+    "w": 76.42,
+    "h": 92.24
+   },
+   "aspectBody": 0.828,
+   "components": 110,
+   "bust": {
+    "top": 6.25,
+    "right": 21.44,
+    "bottom": 30.98,
+    "left": 2.15
+   },
+   "bustAspect": 1.218
+  },
+  "CHA_Ada_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.59,
+    "w": 75.24,
+    "h": 99.41
+   },
+   "aspectBody": 0.757,
+   "components": 44,
+   "bust": {
+    "top": 0.59,
+    "right": 24.37,
+    "bottom": 31.76,
+    "left": 0.39
+   },
+   "bustAspect": 1.113
+  },
+  "CHA_AdultWorker_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 54.35,
+    "h": 99.07
+   },
+   "aspectBody": 0.549,
+   "components": 53,
+   "bust": {
+    "top": 0.2,
+    "right": 45.46,
+    "bottom": 32.39,
+    "left": 0.2
+   },
+   "bustAspect": 0.807
+  },
+  "CHA_Agatha_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 0.39,
+    "w": 51.03,
+    "h": 99.61
+   },
+   "aspectBody": 0.512,
+   "components": 70,
+   "bust": {
+    "top": 0.39,
+    "right": 47.8,
+    "bottom": 31.83,
+    "left": 1.17
+   },
+   "bustAspect": 0.753
+  },
+  "CHA_Agent_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.59,
+    "w": 60.99,
+    "h": 99.41
+   },
+   "aspectBody": 0.613,
+   "components": 79,
+   "bust": {
+    "top": 0.59,
+    "right": 38.43,
+    "bottom": 31.76,
+    "left": 0.59
+   },
+   "bustAspect": 0.902
+  },
+  "CHA_Agent_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 19.53,
+    "w": 77.39,
+    "h": 80.47
+   },
+   "aspectBody": 0.962,
+   "components": 79,
+   "bust": {
+    "top": 19.53,
+    "right": 21.04,
+    "bottom": 25.7,
+    "left": 1.56
+   },
+   "bustAspect": 1.414
+  },
+  "CHA_AK12_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 69.78,
+    "h": 99.8
+   },
+   "aspectBody": 0.699,
+   "components": 9,
+   "bust": {
+    "top": 0.2,
+    "right": 30.03,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 1.028
+  },
+  "CHA_AK12_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 5.47,
+    "w": 90.48,
+    "h": 94.53
+   },
+   "aspectBody": 0.957,
+   "components": 150,
+   "bust": {
+    "top": 5.47,
+    "right": 8.74,
+    "bottom": 30.2,
+    "left": 0.78
+   },
+   "bustAspect": 1.408
+  },
+  "CHA_Alf_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 7.42,
+    "w": 63.92,
+    "h": 92.24
+   },
+   "aspectBody": 0.693,
+   "components": 179,
+   "bust": {
+    "top": 7.42,
+    "right": 34.91,
+    "bottom": 29.81,
+    "left": 1.17
+   },
+   "bustAspect": 1.019
+  },
+  "cha_alva_suit_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 30.08,
+    "y": 25.98,
+    "w": 35.79,
+    "h": 72.9
+   },
+   "aspectBody": 0.491,
+   "components": 27,
+   "bust": {
+    "top": 25.98,
+    "right": 34.13,
+    "bottom": 24.4,
+    "left": 30.08
+   },
+   "bustAspect": 0.722
+  },
+  "CHA_Aminda_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 1.76,
+    "w": 63.53,
+    "h": 97.71
+   },
+   "aspectBody": 0.65,
+   "components": 87,
+   "bust": {
+    "top": 1.76,
+    "right": 34.91,
+    "bottom": 31.75,
+    "left": 1.56
+   },
+   "bustAspect": 0.956
+  },
+  "cha_andoris_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 20.12,
+    "y": 8.01,
+    "w": 52.78,
+    "h": 88.13
+   },
+   "aspectBody": 0.599,
+   "components": 4,
+   "bust": {
+    "top": 8.01,
+    "right": 27.1,
+    "bottom": 32.01,
+    "left": 20.12
+   },
+   "bustAspect": 0.881
+  },
+  "CHA_Ange_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 1.37,
+    "w": 47.51,
+    "h": 97.12
+   },
+   "aspectBody": 0.489,
+   "components": 64,
+   "bust": {
+    "top": 1.37,
+    "right": 51.32,
+    "bottom": 32.54,
+    "left": 1.17
+   },
+   "bustAspect": 0.719
+  },
+  "CHA_Ange_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 1.76,
+    "w": 68.41,
+    "h": 98.24
+   },
+   "aspectBody": 0.696,
+   "components": 27,
+   "bust": {
+    "top": 1.76,
+    "right": 30.22,
+    "bottom": 31.39,
+    "left": 1.37
+   },
+   "bustAspect": 1.024
+  },
+  "CHA_Ange_Suit_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 3.32,
+    "w": 53.17,
+    "h": 93.41
+   },
+   "aspectBody": 0.569,
+   "components": 80,
+   "bust": {
+    "top": 3.32,
+    "right": 44.48,
+    "bottom": 33.11,
+    "left": 2.34
+   },
+   "bustAspect": 0.837
+  },
+  "cha_ankyrie_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 32.23,
+    "y": 2.93,
+    "w": 65.09,
+    "h": 93.21
+   },
+   "aspectBody": 0.698,
+   "components": 14,
+   "bust": {
+    "top": 2.93,
+    "right": 2.69,
+    "bottom": 33.64,
+    "left": 32.23
+   },
+   "bustAspect": 1.027
+  },
+  "CHA_Ankyrie_01_Tactical": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.37,
+    "w": 94.19,
+    "h": 95.17
+   },
+   "aspectBody": 0.99,
+   "components": 110,
+   "bust": {
+    "top": 1.37,
+    "right": 3.66,
+    "bottom": 33.87,
+    "left": 2.15
+   },
+   "bustAspect": 1.455
+  },
+  "CHA_Anonymous_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 0.39,
+    "w": 55.13,
+    "h": 99.61
+   },
+   "aspectBody": 0.553,
+   "components": 70,
+   "bust": {
+    "top": 0.39,
+    "right": 42.53,
+    "bottom": 31.83,
+    "left": 2.34
+   },
+   "bustAspect": 0.814
+  },
+  "CHA_AnshangQ_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 3.12,
+    "w": 59.23,
+    "h": 94.78
+   },
+   "aspectBody": 0.625,
+   "components": 58,
+   "bust": {
+    "top": 3.12,
+    "right": 38.62,
+    "bottom": 32.38,
+    "left": 2.15
+   },
+   "bustAspect": 0.919
+  },
+  "CHA_Anya_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 70.95,
+    "h": 99.8
+   },
+   "aspectBody": 0.711,
+   "components": 121,
+   "bust": {
+    "top": 0.2,
+    "right": 28.86,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 1.045
+  },
+  "CHA_ArmedFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.37,
+    "w": 59.42,
+    "h": 98.63
+   },
+   "aspectBody": 0.602,
+   "components": 17,
+   "bust": {
+    "top": 1.37,
+    "right": 38.43,
+    "bottom": 31.51,
+    "left": 2.15
+   },
+   "bustAspect": 0.886
+  },
+  "CHA_ArmedMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.39,
+    "w": 55.13,
+    "h": 99.46
+   },
+   "aspectBody": 0.554,
+   "components": 8,
+   "bust": {
+    "top": 0.39,
+    "right": 44.68,
+    "bottom": 31.93,
+    "left": 0.2
+   },
+   "bustAspect": 0.815
+  },
+  "cha_asteria_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 33.2,
+    "y": 8.98,
+    "w": 37.35,
+    "h": 87.35
+   },
+   "aspectBody": 0.428,
+   "components": 3,
+   "bust": {
+    "top": 8.98,
+    "right": 29.44,
+    "bottom": 31.57,
+    "left": 33.2
+   },
+   "bustAspect": 0.629
+  },
+  "cha_basti_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 20.9,
+    "y": 10.35,
+    "w": 44.78,
+    "h": 86.57
+   },
+   "aspectBody": 0.517,
+   "components": 16,
+   "bust": {
+    "top": 10.35,
+    "right": 34.33,
+    "bottom": 30.73,
+    "left": 20.9
+   },
+   "bustAspect": 0.761
+  },
+  "CHA_Bathilda_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 66.06,
+    "h": 99.07
+   },
+   "aspectBody": 0.667,
+   "components": 52,
+   "bust": {
+    "top": 0.2,
+    "right": 33.74,
+    "bottom": 32.39,
+    "left": 0.2
+   },
+   "bustAspect": 0.981
+  },
+  "CHA_Bathilda_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.56,
+    "w": 58.84,
+    "h": 89.89
+   },
+   "aspectBody": 0.655,
+   "components": 41,
+   "bust": {
+    "top": 1.56,
+    "right": 40.58,
+    "bottom": 37.26,
+    "left": 0.59
+   },
+   "bustAspect": 0.963
+  },
+  "CHA_Beelneith_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 2.54,
+    "w": 82.08,
+    "h": 97.12
+   },
+   "aspectBody": 0.845,
+   "components": 124,
+   "bust": {
+    "top": 2.54,
+    "right": 16.75,
+    "bottom": 31.37,
+    "left": 1.17
+   },
+   "bustAspect": 1.243
+  },
+  "cha_bellis_01": {
+   "w": 128,
+   "h": 128,
+   "bbox": {
+    "x": 7.03,
+    "y": 2.34,
+    "w": 92.97,
+    "h": 97.66
+   },
+   "aspectBody": 0.952,
+   "components": 1,
+   "bust": {
+    "top": 2.34,
+    "right": 0.0,
+    "bottom": 30.47,
+    "left": 7.03
+   },
+   "bustAspect": 1.4
+  },
+  "CHA_Bereifel_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 2.93,
+    "w": 55.32,
+    "h": 96.92
+   },
+   "aspectBody": 0.571,
+   "components": 87,
+   "bust": {
+    "top": 2.93,
+    "right": 43.51,
+    "bottom": 31.11,
+    "left": 1.17
+   },
+   "bustAspect": 0.839
+  },
+  "CHA_Berser_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 0.78,
+    "w": 78.37,
+    "h": 98.68
+   },
+   "aspectBody": 0.794,
+   "components": 2,
+   "bust": {
+    "top": 0.78,
+    "right": 20.85,
+    "bottom": 32.07,
+    "left": 0.78
+   },
+   "bustAspect": 1.168
+  },
+  "CHA_Bibi_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 51.61,
+    "h": 59.23
+   },
+   "aspectBody": 0.871,
+   "components": 9,
+   "bust": {
+    "top": 0.2,
+    "right": 48.19,
+    "bottom": 59.48,
+    "left": 0.2
+   },
+   "bustAspect": 1.281
+  },
+  "CHA_Bibi_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 51.61,
+    "h": 59.23
+   },
+   "aspectBody": 0.871,
+   "components": 9,
+   "bust": {
+    "top": 0.2,
+    "right": 48.19,
+    "bottom": 59.48,
+    "left": 0.2
+   },
+   "bustAspect": 1.281
+  },
+  "CHA_Bibi_NPC_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 16.99,
+    "y": 15.23,
+    "w": 53.56,
+    "h": 62.55
+   },
+   "aspectBody": 0.856,
+   "components": 1,
+   "bust": {
+    "top": 15.23,
+    "right": 29.44,
+    "bottom": 42.18,
+    "left": 16.99
+   },
+   "bustAspect": 1.259
+  },
+  "cha_biyoca_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 10.16,
+    "y": 2.73,
+    "w": 86.57,
+    "h": 96.92
+   },
+   "aspectBody": 0.893,
+   "components": 40,
+   "bust": {
+    "top": 2.73,
+    "right": 3.27,
+    "bottom": 31.31,
+    "left": 10.16
+   },
+   "bustAspect": 1.314
+  },
+  "cha_blackgroza_npc_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 14.26,
+    "y": 7.42,
+    "w": 68.99,
+    "h": 89.31
+   },
+   "aspectBody": 0.773,
+   "components": 26,
+   "bust": {
+    "top": 7.42,
+    "right": 16.75,
+    "bottom": 31.8,
+    "left": 14.26
+   },
+   "bustAspect": 1.136
+  },
+  "CHA_Blackmountain_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.39,
+    "w": 53.96,
+    "h": 99.61
+   },
+   "aspectBody": 0.542,
+   "components": 80,
+   "bust": {
+    "top": 0.39,
+    "right": 45.85,
+    "bottom": 31.83,
+    "left": 0.2
+   },
+   "bustAspect": 0.797
+  },
+  "CHA_Blusphere_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.88,
+    "y": 0.2,
+    "w": 54.74,
+    "h": 99.8
+   },
+   "aspectBody": 0.548,
+   "components": 51,
+   "bust": {
+    "top": 0.2,
+    "right": 40.38,
+    "bottom": 31.89,
+    "left": 4.88
+   },
+   "bustAspect": 0.807
+  },
+  "CHA_Blusphere_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 1.37,
+    "w": 97.9,
+    "h": 85.01
+   },
+   "aspectBody": 1.152,
+   "components": 21,
+   "bust": {
+    "top": 1.37,
+    "right": 0.73,
+    "bottom": 40.78,
+    "left": 1.37
+   },
+   "bustAspect": 1.694
+  },
+  "CHA_Bowen_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 22.27,
+    "w": 47.71,
+    "h": 76.42
+   },
+   "aspectBody": 0.624,
+   "components": 57,
+   "bust": {
+    "top": 22.27,
+    "right": 50.73,
+    "bottom": 25.72,
+    "left": 1.56
+   },
+   "bustAspect": 0.918
+  },
+  "CHA_Caldwell_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 1.17,
+    "w": 60.99,
+    "h": 98.83
+   },
+   "aspectBody": 0.617,
+   "components": 113,
+   "bust": {
+    "top": 1.17,
+    "right": 37.26,
+    "bottom": 31.58,
+    "left": 1.76
+   },
+   "bustAspect": 0.907
+  },
+  "CHA_Caldwell_Suit_Protection_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 29.1,
+    "w": 66.46,
+    "h": 70.9
+   },
+   "aspectBody": 0.937,
+   "components": 86,
+   "bust": {
+    "top": 29.1,
+    "right": 29.83,
+    "bottom": 22.64,
+    "left": 3.71
+   },
+   "bustAspect": 1.378
+  },
+  "CHA_Caldwell_Teacher_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 3.12,
+    "w": 60.4,
+    "h": 96.88
+   },
+   "aspectBody": 0.623,
+   "components": 109,
+   "bust": {
+    "top": 3.12,
+    "right": 37.45,
+    "bottom": 30.95,
+    "left": 2.15
+   },
+   "bustAspect": 0.917
+  },
+  "CHA_CaptainKellen_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.76,
+    "w": 66.11,
+    "h": 98.24
+   },
+   "aspectBody": 0.673,
+   "components": 1,
+   "bust": {
+    "top": 1.76,
+    "right": 31.74,
+    "bottom": 31.34,
+    "left": 2.15
+   },
+   "bustAspect": 0.99
+  },
+  "CHA_CaptainKellen_NPC_02": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 2.34,
+    "y": 2.15,
+    "w": 65.72,
+    "h": 97.85
+   },
+   "aspectBody": 0.672,
+   "components": 1,
+   "bust": {
+    "top": 2.15,
+    "right": 31.93,
+    "bottom": 31.21,
+    "left": 2.34
+   },
+   "bustAspect": 0.988
+  },
+  "CHA_CaptainKellen_NPC_03": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 2.34,
+    "y": 2.54,
+    "w": 65.53,
+    "h": 97.46
+   },
+   "aspectBody": 0.672,
+   "components": 1,
+   "bust": {
+    "top": 2.54,
+    "right": 32.13,
+    "bottom": 31.09,
+    "left": 2.34
+   },
+   "bustAspect": 0.989
+  },
+  "CHA_CaptainKellen_NPC_04": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 2.34,
+    "y": 2.73,
+    "w": 65.72,
+    "h": 97.27
+   },
+   "aspectBody": 0.676,
+   "components": 3,
+   "bust": {
+    "top": 2.73,
+    "right": 31.93,
+    "bottom": 31.03,
+    "left": 2.34
+   },
+   "bustAspect": 0.994
+  },
+  "CHA_Carmen_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.98,
+    "w": 72.31,
+    "h": 99.02
+   },
+   "aspectBody": 0.73,
+   "components": 65,
+   "bust": {
+    "top": 0.98,
+    "right": 27.69,
+    "bottom": 31.64,
+    "left": 0.0
+   },
+   "bustAspect": 1.074
+  },
+  "CHA_Celia_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 86.18,
+    "h": 99.61
+   },
+   "aspectBody": 0.865,
+   "components": 91,
+   "bust": {
+    "top": 0.39,
+    "right": 13.43,
+    "bottom": 31.83,
+    "left": 0.39
+   },
+   "bustAspect": 1.272
+  },
+  "CHA_CensorLeo_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 0.78,
+    "y": 1.37,
+    "w": 62.99,
+    "h": 98.63
+   },
+   "aspectBody": 0.639,
+   "components": 2,
+   "bust": {
+    "top": 1.37,
+    "right": 36.23,
+    "bottom": 31.46,
+    "left": 0.78
+   },
+   "bustAspect": 0.939
+  },
+  "cha_centaureissi_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 9.77,
+    "y": 16.8,
+    "w": 79.74,
+    "h": 78.56
+   },
+   "aspectBody": 1.015,
+   "components": 21,
+   "bust": {
+    "top": 16.8,
+    "right": 10.5,
+    "bottom": 29.73,
+    "left": 9.77
+   },
+   "bustAspect": 1.493
+  },
+  "CHA_Charolic_Mask_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.54,
+    "y": 4.3,
+    "w": 53.17,
+    "h": 95.36
+   },
+   "aspectBody": 0.558,
+   "components": 53,
+   "bust": {
+    "top": 4.3,
+    "right": 44.29,
+    "bottom": 30.81,
+    "left": 2.54
+   },
+   "bustAspect": 0.82
+  },
+  "CHA_Charolic_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 11.33,
+    "y": 1.95,
+    "w": 35.6,
+    "h": 79.74
+   },
+   "aspectBody": 0.446,
+   "components": 50,
+   "bust": {
+    "top": 1.95,
+    "right": 53.08,
+    "bottom": 43.78,
+    "left": 11.33
+   },
+   "bustAspect": 0.656
+  },
+  "cha_charolic_rest_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 19.92,
+    "y": 0.0,
+    "w": 65.48,
+    "h": 96.53
+   },
+   "aspectBody": 0.678,
+   "components": 40,
+   "bust": {
+    "top": 0.0,
+    "right": 14.6,
+    "bottom": 34.31,
+    "left": 19.92
+   },
+   "bustAspect": 0.998
+  },
+  "cha_charolic_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 19.92,
+    "y": 0.0,
+    "w": 65.48,
+    "h": 96.53
+   },
+   "aspectBody": 0.678,
+   "components": 40,
+   "bust": {
+    "top": 0.0,
+    "right": 14.6,
+    "bottom": 34.31,
+    "left": 19.92
+   },
+   "bustAspect": 0.998
+  },
+  "cha_charolic_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 19.92,
+    "y": 0.0,
+    "w": 65.48,
+    "h": 96.53
+   },
+   "aspectBody": 0.678,
+   "components": 40,
+   "bust": {
+    "top": 0.0,
+    "right": 14.6,
+    "bottom": 34.31,
+    "left": 19.92
+   },
+   "bustAspect": 0.998
+  },
+  "cha_cheeta_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 25.78,
+    "y": 25.2,
+    "w": 54.15,
+    "h": 67.04
+   },
+   "aspectBody": 0.808,
+   "components": 4,
+   "bust": {
+    "top": 25.2,
+    "right": 20.07,
+    "bottom": 29.17,
+    "left": 25.78
+   },
+   "bustAspect": 1.188
+  },
+  "cha_cheyanne_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 9.18,
+    "y": 8.4,
+    "w": 90.48,
+    "h": 91.6
+   },
+   "aspectBody": 0.988,
+   "components": 21,
+   "bust": {
+    "top": 8.4,
+    "right": 0.34,
+    "bottom": 29.26,
+    "left": 9.18
+   },
+   "bustAspect": 1.453
+  },
+  "CHA_Cheyanne_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.59,
+    "w": 51.81,
+    "h": 99.41
+   },
+   "aspectBody": 0.521,
+   "components": 93,
+   "bust": {
+    "top": 0.59,
+    "right": 47.22,
+    "bottom": 31.76,
+    "left": 0.98
+   },
+   "bustAspect": 0.766
+  },
+  "CHA_Cheyanne_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 3.91,
+    "w": 45.17,
+    "h": 96.09
+   },
+   "aspectBody": 0.47,
+   "components": 84,
+   "bust": {
+    "top": 3.91,
+    "right": 54.25,
+    "bottom": 30.7,
+    "left": 0.59
+   },
+   "bustAspect": 0.691
+  },
+  "CHA_Chiloveig_Fight_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 18.75,
+    "y": 14.06,
+    "w": 81.25,
+    "h": 85.94
+   },
+   "aspectBody": 0.945,
+   "components": 99,
+   "bust": {
+    "top": 14.06,
+    "right": 0.0,
+    "bottom": 27.45,
+    "left": 18.75
+   },
+   "bustAspect": 1.39
+  },
+  "CHA_Chiloveig_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 40.62,
+    "y": 0.78,
+    "w": 57.67,
+    "h": 92.04
+   },
+   "aspectBody": 0.627,
+   "components": 61,
+   "bust": {
+    "top": 0.78,
+    "right": 1.71,
+    "bottom": 36.58,
+    "left": 40.62
+   },
+   "bustAspect": 0.921
+  },
+  "CHA_Chiloveig_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 40.62,
+    "y": 0.78,
+    "w": 57.67,
+    "h": 92.04
+   },
+   "aspectBody": 0.627,
+   "components": 60,
+   "bust": {
+    "top": 0.78,
+    "right": 1.71,
+    "bottom": 36.58,
+    "left": 40.62
+   },
+   "bustAspect": 0.921
+  },
+  "CHA_Chloe_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 1.37,
+    "w": 55.52,
+    "h": 98.63
+   },
+   "aspectBody": 0.563,
+   "components": 79,
+   "bust": {
+    "top": 1.37,
+    "right": 42.92,
+    "bottom": 31.51,
+    "left": 1.56
+   },
+   "bustAspect": 0.828
+  },
+  "CHA_Cloak_Losses_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 11.13,
+    "y": 3.32,
+    "w": 56.93,
+    "h": 96.19
+   },
+   "aspectBody": 0.592,
+   "components": 1,
+   "bust": {
+    "top": 3.32,
+    "right": 31.93,
+    "bottom": 31.17,
+    "left": 11.13
+   },
+   "bustAspect": 0.87
+  },
+  "cha_clukay_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 32.42,
+    "y": 7.23,
+    "w": 44.78,
+    "h": 90.28
+   },
+   "aspectBody": 0.496,
+   "components": 14,
+   "bust": {
+    "top": 7.23,
+    "right": 22.8,
+    "bottom": 31.33,
+    "left": 32.42
+   },
+   "bustAspect": 0.729
+  },
+  "CHA_Cocoon_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.0,
+    "w": 56.69,
+    "h": 99.85
+   },
+   "aspectBody": 0.568,
+   "components": 64,
+   "bust": {
+    "top": 0.0,
+    "right": 43.12,
+    "bottom": 32.05,
+    "left": 0.2
+   },
+   "bustAspect": 0.835
+  },
+  "CHA_Cocoon_Suit_levelup_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 8.2,
+    "w": 98.88,
+    "h": 91.65
+   },
+   "aspectBody": 1.079,
+   "components": 74,
+   "bust": {
+    "top": 8.2,
+    "right": 0.54,
+    "bottom": 29.43,
+    "left": 0.59
+   },
+   "bustAspect": 1.587
+  },
+  "CHA_Colphne_N_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 12.5,
+    "y": 11.72,
+    "w": 43.21,
+    "h": 60.01
+   },
+   "aspectBody": 0.72,
+   "components": 163,
+   "bust": {
+    "top": 11.72,
+    "right": 44.29,
+    "bottom": 47.43,
+    "left": 12.5
+   },
+   "bustAspect": 1.059
+  },
+  "CHA_Colphne_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 20.31,
+    "y": 3.32,
+    "w": 47.71,
+    "h": 95.95
+   },
+   "aspectBody": 0.497,
+   "components": 74,
+   "bust": {
+    "top": 3.32,
+    "right": 31.98,
+    "bottom": 31.39,
+    "left": 20.31
+   },
+   "bustAspect": 0.731
+  },
+  "CHA_Colphne_Rest_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 12.3,
+    "y": 8.79,
+    "w": 35.4,
+    "h": 91.21
+   },
+   "aspectBody": 0.388,
+   "components": 133,
+   "bust": {
+    "top": 8.79,
+    "right": 52.29,
+    "bottom": 29.14,
+    "left": 12.3
+   },
+   "bustAspect": 0.571
+  },
+  "cha_colphne_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 38.09,
+    "y": 7.81,
+    "w": 32.28,
+    "h": 84.81
+   },
+   "aspectBody": 0.381,
+   "components": 18,
+   "bust": {
+    "top": 7.81,
+    "right": 29.64,
+    "bottom": 34.46,
+    "left": 38.09
+   },
+   "bustAspect": 0.56
+  },
+  "CHA_Commander1_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 0.2,
+    "w": 57.08,
+    "h": 99.8
+   },
+   "aspectBody": 0.572,
+   "components": 60,
+   "bust": {
+    "top": 0.2,
+    "right": 40.58,
+    "bottom": 31.89,
+    "left": 2.34
+   },
+   "bustAspect": 0.841
+  },
+  "CHA_Commander2_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 7.23,
+    "y": 4.88,
+    "w": 49.85,
+    "h": 95.12
+   },
+   "aspectBody": 0.524,
+   "components": 36,
+   "bust": {
+    "top": 4.88,
+    "right": 42.92,
+    "bottom": 30.39,
+    "left": 7.23
+   },
+   "bustAspect": 0.771
+  },
+  "CHA_Consignor_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.93,
+    "y": 1.17,
+    "w": 35.01,
+    "h": 79.35
+   },
+   "aspectBody": 0.441,
+   "components": 60,
+   "bust": {
+    "top": 1.17,
+    "right": 62.06,
+    "bottom": 44.82,
+    "left": 2.93
+   },
+   "bustAspect": 0.649
+  },
+  "CHA_Cordyceps_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 0.78,
+    "w": 56.88,
+    "h": 99.22
+   },
+   "aspectBody": 0.573,
+   "components": 138,
+   "bust": {
+    "top": 0.78,
+    "right": 41.36,
+    "bottom": 31.7,
+    "left": 1.76
+   },
+   "bustAspect": 0.843
+  },
+  "CHA_Crifium_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 27.93,
+    "y": 7.03,
+    "w": 56.88,
+    "h": 88.92
+   },
+   "aspectBody": 0.64,
+   "components": 2,
+   "bust": {
+    "top": 7.03,
+    "right": 15.19,
+    "bottom": 32.46,
+    "left": 27.93
+   },
+   "bustAspect": 0.941
+  },
+  "cha_daiyan_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 12.89,
+    "y": 0.0,
+    "w": 66.46,
+    "h": 95.36
+   },
+   "aspectBody": 0.697,
+   "components": 54,
+   "bust": {
+    "top": 0.0,
+    "right": 20.65,
+    "bottom": 35.11,
+    "left": 12.89
+   },
+   "bustAspect": 1.025
+  },
+  "CHA_Dandelion_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 20.51,
+    "w": 96.53,
+    "h": 79.49
+   },
+   "aspectBody": 1.214,
+   "components": 157,
+   "bust": {
+    "top": 20.51,
+    "right": 2.49,
+    "bottom": 25.39,
+    "left": 0.98
+   },
+   "bustAspect": 1.786
+  },
+  "cha_dandelion_m4_01": {
+   "w": 128,
+   "h": 128,
+   "bbox": {
+    "x": 2.34,
+    "y": 1.56,
+    "w": 96.09,
+    "h": 98.44
+   },
+   "aspectBody": 0.976,
+   "components": 1,
+   "bust": {
+    "top": 1.56,
+    "right": 1.56,
+    "bottom": 30.72,
+    "left": 2.34
+   },
+   "bustAspect": 1.436
+  },
+  "CHA_Dandelion_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 6.84,
+    "y": 8.2,
+    "w": 52.0,
+    "h": 88.72
+   },
+   "aspectBody": 0.586,
+   "components": 51,
+   "bust": {
+    "top": 8.2,
+    "right": 41.16,
+    "bottom": 31.42,
+    "left": 6.84
+   },
+   "bustAspect": 0.862
+  },
+  "CHA_Dandely_Lose_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 9.38,
+    "w": 52.0,
+    "h": 88.72
+   },
+   "aspectBody": 0.586,
+   "components": 132,
+   "bust": {
+    "top": 9.38,
+    "right": 46.24,
+    "bottom": 30.25,
+    "left": 1.76
+   },
+   "bustAspect": 0.862
+  },
+  "CHA_Darcular_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 45.9,
+    "y": 4.3,
+    "w": 51.61,
+    "h": 66.46
+   },
+   "aspectBody": 0.777,
+   "components": 116,
+   "bust": {
+    "top": 4.3,
+    "right": 2.49,
+    "bottom": 50.46,
+    "left": 45.9
+   },
+   "bustAspect": 1.142
+  },
+  "CHA_Daria_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.52,
+    "y": 1.17,
+    "w": 62.74,
+    "h": 98.83
+   },
+   "aspectBody": 0.635,
+   "components": 85,
+   "bust": {
+    "top": 1.17,
+    "right": 33.74,
+    "bottom": 31.58,
+    "left": 3.52
+   },
+   "bustAspect": 0.934
+  },
+  "CHA_Darture_Losses_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 22.66,
+    "w": 89.5,
+    "h": 77.34
+   },
+   "aspectBody": 1.157,
+   "components": 221,
+   "bust": {
+    "top": 22.66,
+    "right": 9.13,
+    "bottom": 24.7,
+    "left": 1.37
+   },
+   "bustAspect": 1.702
+  },
+  "CHA_Davey_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 41.6,
+    "y": 0.39,
+    "w": 56.88,
+    "h": 98.88
+   },
+   "aspectBody": 0.575,
+   "components": 197,
+   "bust": {
+    "top": 0.39,
+    "right": 1.51,
+    "bottom": 32.32,
+    "left": 41.6
+   },
+   "bustAspect": 0.846
+  },
+  "CHA_Deele_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 8.2,
+    "w": 47.9,
+    "h": 89.31
+   },
+   "aspectBody": 0.536,
+   "components": 50,
+   "bust": {
+    "top": 8.2,
+    "right": 50.54,
+    "bottom": 31.02,
+    "left": 1.56
+   },
+   "bustAspect": 0.789
+  },
+  "CHA_Delilah_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.59,
+    "w": 96.92,
+    "h": 99.41
+   },
+   "aspectBody": 0.975,
+   "components": 101,
+   "bust": {
+    "top": 0.59,
+    "right": 2.88,
+    "bottom": 31.76,
+    "left": 0.2
+   },
+   "bustAspect": 1.434
+  },
+  "CHA_Destroyer_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 22.66,
+    "w": 96.73,
+    "h": 77.0
+   },
+   "aspectBody": 1.256,
+   "components": 78,
+   "bust": {
+    "top": 22.66,
+    "right": 2.1,
+    "bottom": 24.93,
+    "left": 1.17
+   },
+   "bustAspect": 1.847
+  },
+  "CHA_Dmitriy_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 1.17,
+    "w": 70.75,
+    "h": 98.83
+   },
+   "aspectBody": 0.716,
+   "components": 35,
+   "bust": {
+    "top": 1.17,
+    "right": 27.88,
+    "bottom": 31.58,
+    "left": 1.37
+   },
+   "bustAspect": 1.053
+  },
+  "CHA_Dmitriy_Young_NPC": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 17.97,
+    "w": 51.81,
+    "h": 78.37
+   },
+   "aspectBody": 0.661,
+   "components": 71,
+   "bust": {
+    "top": 17.97,
+    "right": 46.63,
+    "bottom": 28.69,
+    "left": 1.56
+   },
+   "bustAspect": 0.972
+  },
+  "CHA_Drachen_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 1.95,
+    "w": 43.41,
+    "h": 97.9
+   },
+   "aspectBody": 0.443,
+   "components": 41,
+   "bust": {
+    "top": 1.95,
+    "right": 56.59,
+    "bottom": 31.43,
+    "left": 0.0
+   },
+   "bustAspect": 0.652
+  },
+  "CHA_Dragon_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 1.76,
+    "w": 56.1,
+    "h": 63.33
+   },
+   "aspectBody": 0.886,
+   "components": 20,
+   "bust": {
+    "top": 1.76,
+    "right": 43.51,
+    "bottom": 55.13,
+    "left": 0.39
+   },
+   "bustAspect": 1.303
+  },
+  "CHA_Dragon_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 17.19,
+    "w": 80.13,
+    "h": 81.88
+   },
+   "aspectBody": 0.979,
+   "components": 10,
+   "bust": {
+    "top": 17.19,
+    "right": 17.53,
+    "bottom": 27.08,
+    "left": 2.34
+   },
+   "bustAspect": 1.439
+  },
+  "CHA_Dragon_Big_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 9.18,
+    "y": 1.56,
+    "w": 65.67,
+    "h": 70.56
+   },
+   "aspectBody": 0.931,
+   "components": 24,
+   "bust": {
+    "top": 1.56,
+    "right": 25.15,
+    "bottom": 50.41,
+    "left": 9.18
+   },
+   "bustAspect": 1.369
+  },
+  "CHA_Dreamer_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 12.7,
+    "w": 93.21,
+    "h": 86.96
+   },
+   "aspectBody": 1.072,
+   "components": 91,
+   "bust": {
+    "top": 12.7,
+    "right": 6.2,
+    "bottom": 28.12,
+    "left": 0.59
+   },
+   "bustAspect": 1.576
+  },
+  "cha_dusevnyj_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 94.58,
+    "h": 99.61
+   },
+   "aspectBody": 0.95,
+   "components": 73,
+   "bust": {
+    "top": 0.39,
+    "right": 5.03,
+    "bottom": 31.83,
+    "left": 0.39
+   },
+   "bustAspect": 1.396
+  },
+  "CHA_Dusevnyj_Suit_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 1.17,
+    "w": 53.17,
+    "h": 98.83
+   },
+   "aspectBody": 0.538,
+   "components": 130,
+   "bust": {
+    "top": 1.17,
+    "right": 46.63,
+    "bottom": 31.58,
+    "left": 0.2
+   },
+   "bustAspect": 0.791
+  },
+  "cha_eagletta_01": {
+   "w": 1092,
+   "h": 2004,
+   "bbox": {
+    "x": 5.13,
+    "y": 0.6,
+    "w": 94.6,
+    "h": 99.4
+   },
+   "aspectBody": 0.519,
+   "components": 18,
+   "bust": {
+    "top": 0.6,
+    "right": 0.27,
+    "bottom": 31.76,
+    "left": 5.13
+   },
+   "bustAspect": 0.763
+  },
+  "CHA_Easley_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.98,
+    "w": 69.58,
+    "h": 99.02
+   },
+   "aspectBody": 0.703,
+   "components": 140,
+   "bust": {
+    "top": 0.98,
+    "right": 30.03,
+    "bottom": 31.64,
+    "left": 0.39
+   },
+   "bustAspect": 1.033
+  },
+  "CHA_ELID_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 1.56,
+    "y": 4.69,
+    "w": 98.14,
+    "h": 90.53
+   },
+   "aspectBody": 1.084,
+   "components": 1,
+   "bust": {
+    "top": 4.69,
+    "right": 0.29,
+    "bottom": 33.66,
+    "left": 1.56
+   },
+   "bustAspect": 1.594
+  },
+  "CHA_Elnida_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 11.33,
+    "w": 92.43,
+    "h": 88.33
+   },
+   "aspectBody": 1.046,
+   "components": 71,
+   "bust": {
+    "top": 11.33,
+    "right": 6.01,
+    "bottom": 28.56,
+    "left": 1.56
+   },
+   "bustAspect": 1.539
+  },
+  "CHA_Enfield_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.39,
+    "w": 55.52,
+    "h": 99.46
+   },
+   "aspectBody": 0.558,
+   "components": 61,
+   "bust": {
+    "top": 0.39,
+    "right": 43.9,
+    "bottom": 31.93,
+    "left": 0.59
+   },
+   "bustAspect": 0.821
+  },
+  "CHA_EngineerA_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 0.98,
+    "w": 69.38,
+    "h": 98.29
+   },
+   "aspectBody": 0.706,
+   "components": 66,
+   "bust": {
+    "top": 0.98,
+    "right": 29.44,
+    "bottom": 32.14,
+    "left": 1.17
+   },
+   "bustAspect": 1.038
+  },
+  "CHA_Esther_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.0,
+    "w": 50.63,
+    "h": 100.0
+   },
+   "aspectBody": 0.506,
+   "components": 63,
+   "bust": {
+    "top": 0.0,
+    "right": 49.17,
+    "bottom": 31.95,
+    "left": 0.2
+   },
+   "bustAspect": 0.745
+  },
+  "CHA_FacilitatorC_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.17,
+    "w": 76.61,
+    "h": 98.83
+   },
+   "aspectBody": 0.775,
+   "components": 51,
+   "bust": {
+    "top": 1.17,
+    "right": 22.8,
+    "bottom": 31.58,
+    "left": 0.59
+   },
+   "bustAspect": 1.14
+  },
+  "CHA_FacilitatorC_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 2.73,
+    "w": 77.0,
+    "h": 97.27
+   },
+   "aspectBody": 0.792,
+   "components": 70,
+   "bust": {
+    "top": 2.73,
+    "right": 20.65,
+    "bottom": 31.08,
+    "left": 2.34
+   },
+   "bustAspect": 1.164
+  },
+  "CHA_FacilitatorC_NPC_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 43.75,
+    "y": 0.39,
+    "w": 56.1,
+    "h": 99.46
+   },
+   "aspectBody": 0.564,
+   "components": 47,
+   "bust": {
+    "top": 0.39,
+    "right": 0.15,
+    "bottom": 31.93,
+    "left": 43.75
+   },
+   "bustAspect": 0.83
+  },
+  "CHA_Fadei_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 45.9,
+    "y": 16.6,
+    "w": 53.17,
+    "h": 78.76
+   },
+   "aspectBody": 0.675,
+   "components": 120,
+   "bust": {
+    "top": 16.6,
+    "right": 0.93,
+    "bottom": 29.79,
+    "left": 45.9
+   },
+   "bustAspect": 0.993
+  },
+  "CHA_Farkas_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.1,
+    "y": 4.69,
+    "w": 63.53,
+    "h": 95.31
+   },
+   "aspectBody": 0.666,
+   "components": 51,
+   "bust": {
+    "top": 4.69,
+    "right": 32.37,
+    "bottom": 30.45,
+    "left": 4.1
+   },
+   "bustAspect": 0.98
+  },
+  "CHA_FatOfficial1_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 36.52,
+    "y": 1.17,
+    "w": 62.74,
+    "h": 98.29
+   },
+   "aspectBody": 0.638,
+   "components": 10,
+   "bust": {
+    "top": 1.17,
+    "right": 0.73,
+    "bottom": 31.94,
+    "left": 36.52
+   },
+   "bustAspect": 0.939
+  },
+  "cha_faye_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.79,
+    "y": 21.29,
+    "w": 91.21,
+    "h": 64.31
+   },
+   "aspectBody": 1.418,
+   "components": 179,
+   "bust": {
+    "top": 21.29,
+    "right": 0.0,
+    "bottom": 34.93,
+    "left": 8.79
+   },
+   "bustAspect": 2.086
+  },
+  "CHA_FemaleCouriers_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 1.95,
+    "w": 44.97,
+    "h": 98.05
+   },
+   "aspectBody": 0.459,
+   "components": 19,
+   "bust": {
+    "top": 1.95,
+    "right": 52.69,
+    "bottom": 31.33,
+    "left": 2.34
+   },
+   "bustAspect": 0.675
+  },
+  "CHA_Fernando_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 1.76,
+    "w": 77.2,
+    "h": 98.24
+   },
+   "aspectBody": 0.786,
+   "components": 38,
+   "bust": {
+    "top": 1.76,
+    "right": 22.41,
+    "bottom": 31.39,
+    "left": 0.39
+   },
+   "bustAspect": 1.156
+  },
+  "CHA_Flagg_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 0.39,
+    "w": 48.88,
+    "h": 90.28
+   },
+   "aspectBody": 0.541,
+   "components": 80,
+   "bust": {
+    "top": 0.39,
+    "right": 49.37,
+    "bottom": 38.17,
+    "left": 1.76
+   },
+   "bustAspect": 0.796
+  },
+  "cha_florence_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 18.16,
+    "y": 20.7,
+    "w": 56.88,
+    "h": 71.92
+   },
+   "aspectBody": 0.791,
+   "components": 21,
+   "bust": {
+    "top": 20.7,
+    "right": 24.95,
+    "bottom": 30.34,
+    "left": 18.16
+   },
+   "bustAspect": 1.163
+  },
+  "CHA_Friday_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 9.38,
+    "w": 87.74,
+    "h": 90.62
+   },
+   "aspectBody": 0.968,
+   "components": 233,
+   "bust": {
+    "top": 9.38,
+    "right": 12.06,
+    "bottom": 28.95,
+    "left": 0.2
+   },
+   "bustAspect": 1.424
+  },
+  "CHA_Friday_SuitBroken_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.32,
+    "y": 9.38,
+    "w": 80.52,
+    "h": 90.62
+   },
+   "aspectBody": 0.888,
+   "components": 228,
+   "bust": {
+    "top": 9.38,
+    "right": 16.16,
+    "bottom": 28.95,
+    "left": 3.32
+   },
+   "bustAspect": 1.307
+  },
+  "CHA_Friday_SuitBroken_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.32,
+    "y": 9.38,
+    "w": 80.52,
+    "h": 90.62
+   },
+   "aspectBody": 0.888,
+   "components": 204,
+   "bust": {
+    "top": 9.38,
+    "right": 16.16,
+    "bottom": 28.95,
+    "left": 3.32
+   },
+   "bustAspect": 1.307
+  },
+  "CHA_Friday_SuitOpen eyes_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 9.38,
+    "w": 87.74,
+    "h": 90.62
+   },
+   "aspectBody": 0.968,
+   "components": 209,
+   "bust": {
+    "top": 9.38,
+    "right": 12.06,
+    "bottom": 28.95,
+    "left": 0.2
+   },
+   "bustAspect": 1.424
+  },
+  "CHA_Fuchin_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 18.36,
+    "w": 73.49,
+    "h": 81.64
+   },
+   "aspectBody": 0.9,
+   "components": 348,
+   "bust": {
+    "top": 18.36,
+    "right": 25.15,
+    "bottom": 26.08,
+    "left": 1.37
+   },
+   "bustAspect": 1.324
+  },
+  "CHA_G11_Suit_MaidUniform": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.93,
+    "y": 29.69,
+    "w": 71.73,
+    "h": 67.63
+   },
+   "aspectBody": 1.061,
+   "components": 59,
+   "bust": {
+    "top": 29.69,
+    "right": 25.34,
+    "bottom": 24.28,
+    "left": 2.93
+   },
+   "bustAspect": 1.56
+  },
+  "CHA_G41_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 16.21,
+    "w": 74.66,
+    "h": 83.79
+   },
+   "aspectBody": 0.891,
+   "components": 348,
+   "bust": {
+    "top": 16.21,
+    "right": 24.95,
+    "bottom": 26.76,
+    "left": 0.39
+   },
+   "bustAspect": 1.31
+  },
+  "CHA_Gaia_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 48.88,
+    "h": 99.07
+   },
+   "aspectBody": 0.493,
+   "components": 74,
+   "bust": {
+    "top": 0.2,
+    "right": 50.93,
+    "bottom": 32.39,
+    "left": 0.2
+   },
+   "bustAspect": 0.726
+  },
+  "CHA_Giselle_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.2,
+    "w": 65.48,
+    "h": 99.8
+   },
+   "aspectBody": 0.656,
+   "components": 53,
+   "bust": {
+    "top": 0.2,
+    "right": 34.13,
+    "bottom": 31.89,
+    "left": 0.39
+   },
+   "bustAspect": 0.965
+  },
+  "CHA_Green_NormalBoy01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 48.05,
+    "y": 0.59,
+    "w": 51.42,
+    "h": 99.41
+   },
+   "aspectBody": 0.517,
+   "components": 13,
+   "bust": {
+    "top": 0.59,
+    "right": 0.54,
+    "bottom": 31.76,
+    "left": 48.05
+   },
+   "bustAspect": 0.761
+  },
+  "CHA_Green_NormalFemale01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 63.72,
+    "h": 100.0
+   },
+   "aspectBody": 0.637,
+   "components": 8,
+   "bust": {
+    "top": 0.0,
+    "right": 36.28,
+    "bottom": 31.95,
+    "left": 0.0
+   },
+   "bustAspect": 0.937
+  },
+  "CHA_Green_NormalGirl01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.0,
+    "w": 44.97,
+    "h": 100.0
+   },
+   "aspectBody": 0.45,
+   "components": 8,
+   "bust": {
+    "top": 0.0,
+    "right": 53.66,
+    "bottom": 31.95,
+    "left": 1.37
+   },
+   "bustAspect": 0.661
+  },
+  "CHA_Green_NormalMale01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 4.1,
+    "w": 44.78,
+    "h": 95.9
+   },
+   "aspectBody": 0.467,
+   "components": 10,
+   "bust": {
+    "top": 4.1,
+    "right": 52.88,
+    "bottom": 30.64,
+    "left": 2.34
+   },
+   "bustAspect": 0.687
+  },
+  "CHA_Green_OldNormalFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 55.27,
+    "y": 1.95,
+    "w": 44.73,
+    "h": 98.05
+   },
+   "aspectBody": 0.456,
+   "components": 13,
+   "bust": {
+    "top": 1.95,
+    "right": 0.0,
+    "bottom": 31.33,
+    "left": 55.27
+   },
+   "bustAspect": 0.671
+  },
+  "CHA_Green_OldNormalMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 49.8,
+    "y": 0.2,
+    "w": 50.05,
+    "h": 99.66
+   },
+   "aspectBody": 0.502,
+   "components": 6,
+   "bust": {
+    "top": 0.2,
+    "right": 0.15,
+    "bottom": 31.99,
+    "left": 49.8
+   },
+   "bustAspect": 0.739
+  },
+  "CHA_Green_OldRichFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 46.09,
+    "y": 0.39,
+    "w": 53.91,
+    "h": 99.61
+   },
+   "aspectBody": 0.541,
+   "components": 8,
+   "bust": {
+    "top": 0.39,
+    "right": 0.0,
+    "bottom": 31.83,
+    "left": 46.09
+   },
+   "bustAspect": 0.796
+  },
+  "CHA_Green_OldRichMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 39.26,
+    "y": 0.39,
+    "w": 58.84,
+    "h": 99.61
+   },
+   "aspectBody": 0.591,
+   "components": 9,
+   "bust": {
+    "top": 0.39,
+    "right": 1.9,
+    "bottom": 31.83,
+    "left": 39.26
+   },
+   "bustAspect": 0.869
+  },
+  "CHA_Green_RichBoy01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 2.34,
+    "w": 48.68,
+    "h": 97.66
+   },
+   "aspectBody": 0.498,
+   "components": 9,
+   "bust": {
+    "top": 2.34,
+    "right": 51.32,
+    "bottom": 31.2,
+    "left": 0.0
+   },
+   "bustAspect": 0.733
+  },
+  "CHA_Green_RichFemale01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 61.96,
+    "h": 99.85
+   },
+   "aspectBody": 0.621,
+   "components": 8,
+   "bust": {
+    "top": 0.0,
+    "right": 38.04,
+    "bottom": 32.05,
+    "left": 0.0
+   },
+   "bustAspect": 0.913
+  },
+  "CHA_Green_RichGirl01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.0,
+    "w": 40.09,
+    "h": 100.0
+   },
+   "aspectBody": 0.401,
+   "components": 7,
+   "bust": {
+    "top": 0.0,
+    "right": 59.72,
+    "bottom": 31.95,
+    "left": 0.2
+   },
+   "bustAspect": 0.59
+  },
+  "CHA_Green_RichMale01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 44.38,
+    "h": 100.0
+   },
+   "aspectBody": 0.444,
+   "components": 9,
+   "bust": {
+    "top": 0.0,
+    "right": 55.62,
+    "bottom": 31.95,
+    "left": 0.0
+   },
+   "bustAspect": 0.653
+  },
+  "CHA_Griffin_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 2.54,
+    "w": 64.5,
+    "h": 97.46
+   },
+   "aspectBody": 0.662,
+   "components": 51,
+   "bust": {
+    "top": 2.54,
+    "right": 34.72,
+    "bottom": 31.14,
+    "left": 0.78
+   },
+   "bustAspect": 0.973
+  },
+  "CHA_Groza_Losses_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.1,
+    "y": 2.54,
+    "w": 56.3,
+    "h": 96.92
+   },
+   "aspectBody": 0.581,
+   "components": 153,
+   "bust": {
+    "top": 2.54,
+    "right": 39.6,
+    "bottom": 31.5,
+    "left": 4.1
+   },
+   "bustAspect": 0.854
+  },
+  "CHA_Groza_Mask_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.39,
+    "w": 97.51,
+    "h": 99.61
+   },
+   "aspectBody": 0.979,
+   "components": 87,
+   "bust": {
+    "top": 0.39,
+    "right": 1.9,
+    "bottom": 31.83,
+    "left": 0.59
+   },
+   "bustAspect": 1.44
+  },
+  "CHA_Groza_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 17.77,
+    "y": 28.32,
+    "w": 40.09,
+    "h": 69.19
+   },
+   "aspectBody": 0.579,
+   "components": 92,
+   "bust": {
+    "top": 28.32,
+    "right": 42.14,
+    "bottom": 24.58,
+    "left": 17.77
+   },
+   "bustAspect": 0.852
+  },
+  "CHA_Groza_R_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 20.51,
+    "y": 1.95,
+    "w": 51.22,
+    "h": 71.34
+   },
+   "aspectBody": 0.718,
+   "components": 124,
+   "bust": {
+    "top": 1.95,
+    "right": 28.27,
+    "bottom": 49.49,
+    "left": 20.51
+   },
+   "bustAspect": 1.056
+  },
+  "cha_groza_rest_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 11.33,
+    "y": 8.2,
+    "w": 71.73,
+    "h": 86.18
+   },
+   "aspectBody": 0.832,
+   "components": 24,
+   "bust": {
+    "top": 8.2,
+    "right": 16.94,
+    "bottom": 33.14,
+    "left": 11.33
+   },
+   "bustAspect": 1.224
+  },
+  "cha_groza_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 11.33,
+    "y": 8.2,
+    "w": 71.73,
+    "h": 86.18
+   },
+   "aspectBody": 0.832,
+   "components": 24,
+   "bust": {
+    "top": 8.2,
+    "right": 16.94,
+    "bottom": 33.14,
+    "left": 11.33
+   },
+   "bustAspect": 1.224
+  },
+  "CHA_Groza_Suit_Dress_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.39,
+    "w": 97.51,
+    "h": 99.61
+   },
+   "aspectBody": 0.979,
+   "components": 87,
+   "bust": {
+    "top": 0.39,
+    "right": 1.9,
+    "bottom": 31.83,
+    "left": 0.59
+   },
+   "bustAspect": 1.44
+  },
+  "cha_harpsy_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 26.37,
+    "y": 8.01,
+    "w": 44.97,
+    "h": 91.06
+   },
+   "aspectBody": 0.494,
+   "components": 13,
+   "bust": {
+    "top": 8.01,
+    "right": 28.66,
+    "bottom": 30.02,
+    "left": 26.37
+   },
+   "bustAspect": 0.726
+  },
+  "CHA_Havier_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.17,
+    "w": 45.95,
+    "h": 98.83
+   },
+   "aspectBody": 0.465,
+   "components": 64,
+   "bust": {
+    "top": 1.17,
+    "right": 51.9,
+    "bottom": 31.58,
+    "left": 2.15
+   },
+   "bustAspect": 0.684
+  },
+  "CHA_Hazel_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 6.05,
+    "y": 0.0,
+    "w": 54.35,
+    "h": 100.0
+   },
+   "aspectBody": 0.543,
+   "components": 80,
+   "bust": {
+    "top": 0.0,
+    "right": 39.6,
+    "bottom": 31.95,
+    "left": 6.05
+   },
+   "bustAspect": 0.799
+  },
+  "cha_helen_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 23.24,
+    "w": 79.74,
+    "h": 70.36
+   },
+   "aspectBody": 1.133,
+   "components": 15,
+   "bust": {
+    "top": 23.24,
+    "right": 19.29,
+    "bottom": 28.86,
+    "left": 0.98
+   },
+   "bustAspect": 1.667
+  },
+  "CHA_Helen_SSR_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 78.37,
+    "h": 99.61
+   },
+   "aspectBody": 0.787,
+   "components": 61,
+   "bust": {
+    "top": 0.39,
+    "right": 21.24,
+    "bottom": 31.83,
+    "left": 0.39
+   },
+   "bustAspect": 1.157
+  },
+  "CHA_Helen_Suit_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 0.98,
+    "w": 73.29,
+    "h": 98.1
+   },
+   "aspectBody": 0.747,
+   "components": 110,
+   "bust": {
+    "top": 0.98,
+    "right": 24.56,
+    "bottom": 32.27,
+    "left": 2.15
+   },
+   "bustAspect": 1.099
+  },
+  "CHA_Helen_Suit_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 1.17,
+    "w": 64.89,
+    "h": 98.68
+   },
+   "aspectBody": 0.658,
+   "components": 117,
+   "bust": {
+    "top": 1.17,
+    "right": 34.33,
+    "bottom": 31.68,
+    "left": 0.78
+   },
+   "bustAspect": 0.967
+  },
+  "CHA_Helen_Suit_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 1.17,
+    "w": 64.7,
+    "h": 98.83
+   },
+   "aspectBody": 0.655,
+   "components": 93,
+   "bust": {
+    "top": 1.17,
+    "right": 34.52,
+    "bottom": 31.58,
+    "left": 0.78
+   },
+   "bustAspect": 0.963
+  },
+  "cha_helena_npc_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 31.25,
+    "y": 10.94,
+    "w": 35.99,
+    "h": 85.21
+   },
+   "aspectBody": 0.422,
+   "components": 17,
+   "bust": {
+    "top": 10.94,
+    "right": 32.76,
+    "bottom": 31.07,
+    "left": 31.25
+   },
+   "bustAspect": 0.621
+  },
+  "CHA_Helena_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.69,
+    "y": 19.34,
+    "w": 63.33,
+    "h": 76.61
+   },
+   "aspectBody": 0.827,
+   "components": 80,
+   "bust": {
+    "top": 19.34,
+    "right": 31.98,
+    "bottom": 28.52,
+    "left": 4.69
+   },
+   "bustAspect": 1.216
+  },
+  "CHA_Helena_NPC_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 22.27,
+    "w": 64.11,
+    "h": 77.0
+   },
+   "aspectBody": 0.833,
+   "components": 60,
+   "bust": {
+    "top": 22.27,
+    "right": 32.18,
+    "bottom": 25.32,
+    "left": 3.71
+   },
+   "bustAspect": 1.224
+  },
+  "CHA_Helena_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 13.87,
+    "y": 2.73,
+    "w": 41.46,
+    "h": 94.97
+   },
+   "aspectBody": 0.437,
+   "components": 149,
+   "bust": {
+    "top": 2.73,
+    "right": 44.68,
+    "bottom": 32.64,
+    "left": 13.87
+   },
+   "bustAspect": 0.642
+  },
+  "CHA_Heli_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 32.81,
+    "w": 94.19,
+    "h": 67.19
+   },
+   "aspectBody": 1.402,
+   "components": 173,
+   "bust": {
+    "top": 32.81,
+    "right": 3.66,
+    "bottom": 21.45,
+    "left": 2.15
+   },
+   "bustAspect": 2.062
+  },
+  "CHA_Helianthus_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 0.78,
+    "w": 47.9,
+    "h": 98.88
+   },
+   "aspectBody": 0.484,
+   "components": 86,
+   "bust": {
+    "top": 0.78,
+    "right": 48.39,
+    "bottom": 31.93,
+    "left": 3.71
+   },
+   "bustAspect": 0.712
+  },
+  "CHA_Hunter_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 0.2,
+    "w": 69.97,
+    "h": 99.8
+   },
+   "aspectBody": 0.701,
+   "components": 127,
+   "bust": {
+    "top": 0.2,
+    "right": 28.86,
+    "bottom": 31.89,
+    "left": 1.17
+   },
+   "bustAspect": 1.031
+  },
+  "CHA_Idestam_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 72.71,
+    "h": 99.61
+   },
+   "aspectBody": 0.73,
+   "components": 56,
+   "bust": {
+    "top": 0.39,
+    "right": 26.9,
+    "bottom": 31.83,
+    "left": 0.39
+   },
+   "bustAspect": 1.073
+  },
+  "CHA_Inessa_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 50.24,
+    "h": 99.66
+   },
+   "aspectBody": 0.504,
+   "components": 195,
+   "bust": {
+    "top": 0.0,
+    "right": 49.76,
+    "bottom": 32.18,
+    "left": 0.0
+   },
+   "bustAspect": 0.741
+  },
+  "CHA_Inspector_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 6.25,
+    "w": 84.81,
+    "h": 91.26
+   },
+   "aspectBody": 0.929,
+   "components": 40,
+   "bust": {
+    "top": 6.25,
+    "right": 14.6,
+    "bottom": 31.64,
+    "left": 0.59
+   },
+   "bustAspect": 1.367
+  },
+  "CHA_Intruder_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 22.66,
+    "w": 93.02,
+    "h": 77.34
+   },
+   "aspectBody": 1.203,
+   "components": 173,
+   "bust": {
+    "top": 22.66,
+    "right": 6.01,
+    "bottom": 24.7,
+    "left": 0.98
+   },
+   "bustAspect": 1.769
+  },
+  "CHA_Isha_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.98,
+    "w": 66.06,
+    "h": 99.02
+   },
+   "aspectBody": 0.667,
+   "components": 81,
+   "bust": {
+    "top": 0.98,
+    "right": 33.74,
+    "bottom": 31.64,
+    "left": 0.2
+   },
+   "bustAspect": 0.981
+  },
+  "CHA_IsomerN_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 10.74,
+    "y": 1.56,
+    "w": 54.35,
+    "h": 98.1
+   },
+   "aspectBody": 0.554,
+   "components": 61,
+   "bust": {
+    "top": 1.56,
+    "right": 34.91,
+    "bottom": 31.68,
+    "left": 10.74
+   },
+   "bustAspect": 0.815
+  },
+  "CHA_Ivan_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 1.17,
+    "w": 53.76,
+    "h": 98.29
+   },
+   "aspectBody": 0.547,
+   "components": 2,
+   "bust": {
+    "top": 1.17,
+    "right": 45.07,
+    "bottom": 31.94,
+    "left": 1.17
+   },
+   "bustAspect": 0.804
+  },
+  "cha_jiangyu_npc_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.4,
+    "y": 15.04,
+    "w": 84.03,
+    "h": 84.81
+   },
+   "aspectBody": 0.991,
+   "components": 57,
+   "bust": {
+    "top": 15.04,
+    "right": 7.57,
+    "bottom": 27.24,
+    "left": 8.4
+   },
+   "bustAspect": 1.457
+  },
+  "CHA_Jiangyu_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.12,
+    "y": 2.93,
+    "w": 70.75,
+    "h": 94.58
+   },
+   "aspectBody": 0.748,
+   "components": 134,
+   "bust": {
+    "top": 2.93,
+    "right": 26.12,
+    "bottom": 32.71,
+    "left": 3.12
+   },
+   "bustAspect": 1.1
+  },
+  "CHA_Jude_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.59,
+    "w": 67.24,
+    "h": 99.41
+   },
+   "aspectBody": 0.676,
+   "components": 118,
+   "bust": {
+    "top": 0.59,
+    "right": 32.57,
+    "bottom": 31.76,
+    "left": 0.2
+   },
+   "bustAspect": 0.995
+  },
+  "CHA_Kalina_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.78,
+    "w": 76.61,
+    "h": 99.22
+   },
+   "aspectBody": 0.772,
+   "components": 90,
+   "bust": {
+    "top": 0.78,
+    "right": 23.0,
+    "bottom": 31.7,
+    "left": 0.39
+   },
+   "bustAspect": 1.136
+  },
+  "CHA_Kalina_Suit_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.39,
+    "w": 44.58,
+    "h": 94.78
+   },
+   "aspectBody": 0.47,
+   "components": 155,
+   "bust": {
+    "top": 0.39,
+    "right": 55.22,
+    "bottom": 35.11,
+    "left": 0.2
+   },
+   "bustAspect": 0.692
+  },
+  "CHA_Kalina_Suit_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 15.82,
+    "w": 61.77,
+    "h": 83.64
+   },
+   "aspectBody": 0.738,
+   "components": 144,
+   "bust": {
+    "top": 15.82,
+    "right": 35.89,
+    "bottom": 27.25,
+    "left": 2.34
+   },
+   "bustAspect": 1.086
+  },
+  "CHA_Kalina_Suit_Daily_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.78,
+    "w": 76.81,
+    "h": 99.22
+   },
+   "aspectBody": 0.774,
+   "components": 92,
+   "bust": {
+    "top": 0.78,
+    "right": 22.8,
+    "bottom": 31.7,
+    "left": 0.39
+   },
+   "bustAspect": 1.138
+  },
+  "CHA_Kalina_Suit_InvesGroup_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.39,
+    "w": 75.24,
+    "h": 99.46
+   },
+   "aspectBody": 0.757,
+   "components": 89,
+   "bust": {
+    "top": 0.39,
+    "right": 23.78,
+    "bottom": 31.93,
+    "left": 0.98
+   },
+   "bustAspect": 1.113
+  },
+  "CHA_kano_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 11.52,
+    "y": 1.56,
+    "w": 82.67,
+    "h": 98.44
+   },
+   "aspectBody": 0.84,
+   "components": 101,
+   "bust": {
+    "top": 1.56,
+    "right": 5.81,
+    "bottom": 31.45,
+    "left": 11.52
+   },
+   "bustAspect": 1.235
+  },
+  "CHA_Karl_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 0.59,
+    "w": 65.09,
+    "h": 99.41
+   },
+   "aspectBody": 0.655,
+   "components": 132,
+   "bust": {
+    "top": 0.59,
+    "right": 32.57,
+    "bottom": 31.76,
+    "left": 2.34
+   },
+   "bustAspect": 0.963
+  },
+  "CHA_Katia_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.0,
+    "w": 51.81,
+    "h": 100.0
+   },
+   "aspectBody": 0.518,
+   "components": 100,
+   "bust": {
+    "top": 0.0,
+    "right": 47.8,
+    "bottom": 31.95,
+    "left": 0.39
+   },
+   "bustAspect": 0.762
+  },
+  "cha_koleda_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 34.57,
+    "y": 10.35,
+    "w": 41.26,
+    "h": 85.99
+   },
+   "aspectBody": 0.48,
+   "components": 27,
+   "bust": {
+    "top": 10.35,
+    "right": 24.17,
+    "bottom": 31.13,
+    "left": 34.57
+   },
+   "bustAspect": 0.706
+  },
+  "CHA_Koleda_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 2.54,
+    "w": 50.44,
+    "h": 95.17
+   },
+   "aspectBody": 0.53,
+   "components": 20,
+   "bust": {
+    "top": 2.54,
+    "right": 48.19,
+    "bottom": 32.7,
+    "left": 1.37
+   },
+   "bustAspect": 0.779
+  },
+  "CHA_Konny_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 29.69,
+    "w": 57.67,
+    "h": 70.31
+   },
+   "aspectBody": 0.82,
+   "components": 96,
+   "bust": {
+    "top": 29.69,
+    "right": 41.55,
+    "bottom": 22.45,
+    "left": 0.78
+   },
+   "bustAspect": 1.206
+  },
+  "CHA_Koshmar_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 14.65,
+    "y": 2.34,
+    "w": 83.45,
+    "h": 80.52
+   },
+   "aspectBody": 1.036,
+   "components": 45,
+   "bust": {
+    "top": 2.34,
+    "right": 1.9,
+    "bottom": 42.86,
+    "left": 14.65
+   },
+   "bustAspect": 1.524
+  },
+  "CHA_Krasso_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.98,
+    "w": 84.03,
+    "h": 90.87
+   },
+   "aspectBody": 0.925,
+   "components": 109,
+   "bust": {
+    "top": 0.98,
+    "right": 14.99,
+    "bottom": 37.18,
+    "left": 0.98
+   },
+   "bustAspect": 1.36
+  },
+  "CHA_Kryuger_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 11.13,
+    "y": 7.23,
+    "w": 84.62,
+    "h": 89.5
+   },
+   "aspectBody": 0.945,
+   "components": 40,
+   "bust": {
+    "top": 7.23,
+    "right": 4.25,
+    "bottom": 31.86,
+    "left": 11.13
+   },
+   "bustAspect": 1.39
+  },
+  "CHA_Ksenia_SR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 1.37,
+    "w": 60.79,
+    "h": 98.63
+   },
+   "aspectBody": 0.616,
+   "components": 97,
+   "bust": {
+    "top": 1.37,
+    "right": 36.47,
+    "bottom": 31.51,
+    "left": 2.73
+   },
+   "bustAspect": 0.906
+  },
+  "cha_kuro_01": {
+   "w": 128,
+   "h": 128,
+   "bbox": {
+    "x": 0.0,
+    "y": 4.69,
+    "w": 100.0,
+    "h": 95.31
+   },
+   "aspectBody": 1.049,
+   "components": 1,
+   "bust": {
+    "top": 4.69,
+    "right": 0.0,
+    "bottom": 29.72,
+    "left": 0.0
+   },
+   "bustAspect": 1.543
+  },
+  "CHA_Laibnis_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 63.53,
+    "h": 100.0
+   },
+   "aspectBody": 0.635,
+   "components": 88,
+   "bust": {
+    "top": 0.0,
+    "right": 36.47,
+    "bottom": 31.95,
+    "left": 0.0
+   },
+   "bustAspect": 0.934
+  },
+  "CHA_Laibnis_Suit_InvesGroup_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 12.11,
+    "w": 61.77,
+    "h": 87.89
+   },
+   "aspectBody": 0.703,
+   "components": 90,
+   "bust": {
+    "top": 12.11,
+    "right": 37.06,
+    "bottom": 28.08,
+    "left": 1.17
+   },
+   "bustAspect": 1.033
+  },
+  "CHA_Lampetia_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 4.3,
+    "w": 95.95,
+    "h": 91.06
+   },
+   "aspectBody": 1.054,
+   "components": 66,
+   "bust": {
+    "top": 4.3,
+    "right": 3.66,
+    "bottom": 33.73,
+    "left": 0.39
+   },
+   "bustAspect": 1.549
+  },
+  "cha_lene_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 29.49,
+    "y": 9.38,
+    "w": 41.85,
+    "h": 86.77
+   },
+   "aspectBody": 0.482,
+   "components": 45,
+   "bust": {
+    "top": 9.38,
+    "right": 28.66,
+    "bottom": 31.57,
+    "left": 29.49
+   },
+   "bustAspect": 0.709
+  },
+  "CHA_Lene_Suit_ump40_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.2,
+    "w": 58.64,
+    "h": 99.27
+   },
+   "aspectBody": 0.591,
+   "components": 104,
+   "bust": {
+    "top": 0.2,
+    "right": 39.99,
+    "bottom": 32.25,
+    "left": 1.37
+   },
+   "bustAspect": 0.869
+  },
+  "cha_lenna_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 24.02,
+    "y": 7.62,
+    "w": 55.13,
+    "h": 88.92
+   },
+   "aspectBody": 0.62,
+   "components": 42,
+   "bust": {
+    "top": 7.62,
+    "right": 20.85,
+    "bottom": 31.87,
+    "left": 24.02
+   },
+   "bustAspect": 0.912
+  },
+  "CHA_Lenna_SSR_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 18.75,
+    "w": 61.96,
+    "h": 79.35
+   },
+   "aspectBody": 0.781,
+   "components": 82,
+   "bust": {
+    "top": 18.75,
+    "right": 34.33,
+    "bottom": 27.25,
+    "left": 3.71
+   },
+   "bustAspect": 1.148
+  },
+  "CHA_Lenna_Suit_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 6.05,
+    "y": 13.67,
+    "w": 52.0,
+    "h": 76.22
+   },
+   "aspectBody": 0.682,
+   "components": 71,
+   "bust": {
+    "top": 13.67,
+    "right": 41.94,
+    "bottom": 34.45,
+    "left": 6.05
+   },
+   "bustAspect": 1.003
+  },
+  "CHA_Lenten_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 43.75,
+    "y": 7.23,
+    "w": 55.32,
+    "h": 90.67
+   },
+   "aspectBody": 0.61,
+   "components": 115,
+   "bust": {
+    "top": 7.23,
+    "right": 0.93,
+    "bottom": 31.07,
+    "left": 43.75
+   },
+   "bustAspect": 0.897
+  },
+  "CHA_Lenten_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 63.53,
+    "h": 99.8
+   },
+   "aspectBody": 0.636,
+   "components": 95,
+   "bust": {
+    "top": 0.2,
+    "right": 36.28,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 0.936
+  },
+  "CHA_Lenten_Suit_Protection_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 33.59,
+    "y": 29.3,
+    "w": 66.26,
+    "h": 70.7
+   },
+   "aspectBody": 0.937,
+   "components": 128,
+   "bust": {
+    "top": 29.3,
+    "right": 0.15,
+    "bottom": 22.58,
+    "left": 33.59
+   },
+   "bustAspect": 1.378
+  },
+  "CHA_Levva_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 11.91,
+    "w": 57.86,
+    "h": 83.84
+   },
+   "aspectBody": 0.69,
+   "components": 86,
+   "bust": {
+    "top": 11.91,
+    "right": 39.99,
+    "bottom": 31.03,
+    "left": 2.15
+   },
+   "bustAspect": 1.015
+  },
+  "CHA_Levva_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 3.71,
+    "w": 58.06,
+    "h": 82.67
+   },
+   "aspectBody": 0.702,
+   "components": 76,
+   "bust": {
+    "top": 3.71,
+    "right": 41.16,
+    "bottom": 40.03,
+    "left": 0.78
+   },
+   "bustAspect": 1.033
+  },
+  "CHA_Levva_Suit_ump45_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 3.32,
+    "w": 58.25,
+    "h": 81.88
+   },
+   "aspectBody": 0.711,
+   "components": 70,
+   "bust": {
+    "top": 3.32,
+    "right": 41.36,
+    "bottom": 40.95,
+    "left": 0.39
+   },
+   "bustAspect": 1.046
+  },
+  "CHA_Levva_Suit_ump45_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.39,
+    "w": 69.58,
+    "h": 97.9
+   },
+   "aspectBody": 0.711,
+   "components": 105,
+   "bust": {
+    "top": 0.39,
+    "right": 30.22,
+    "bottom": 32.99,
+    "left": 0.2
+   },
+   "bustAspect": 1.045
+  },
+  "cha_lewis_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 27.54,
+    "y": 7.03,
+    "w": 45.56,
+    "h": 90.48
+   },
+   "aspectBody": 0.504,
+   "components": 10,
+   "bust": {
+    "top": 7.03,
+    "right": 26.9,
+    "bottom": 31.39,
+    "left": 27.54
+   },
+   "bustAspect": 0.74
+  },
+  "CHA_Liaison_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 1.17,
+    "w": 55.32,
+    "h": 98.29
+   },
+   "aspectBody": 0.563,
+   "components": 2,
+   "bust": {
+    "top": 1.17,
+    "right": 43.51,
+    "bottom": 31.94,
+    "left": 1.17
+   },
+   "bustAspect": 0.828
+  },
+  "CHA_Liberty_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 35.55,
+    "y": 9.77,
+    "w": 64.31,
+    "h": 89.5
+   },
+   "aspectBody": 0.718,
+   "components": 72,
+   "bust": {
+    "top": 9.77,
+    "right": 0.15,
+    "bottom": 29.32,
+    "left": 35.55
+   },
+   "bustAspect": 1.057
+  },
+  "CHA_Liberty_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 35.35,
+    "y": 9.57,
+    "w": 62.55,
+    "h": 89.5
+   },
+   "aspectBody": 0.699,
+   "components": 71,
+   "bust": {
+    "top": 9.57,
+    "right": 2.1,
+    "bottom": 29.52,
+    "left": 35.35
+   },
+   "bustAspect": 1.028
+  },
+  "cha_lieutenant_npc_01": {
+   "w": 128,
+   "h": 128,
+   "bbox": {
+    "x": 0.0,
+    "y": 1.56,
+    "w": 100.0,
+    "h": 98.44
+   },
+   "aspectBody": 1.016,
+   "components": 1,
+   "bust": {
+    "top": 1.56,
+    "right": 0.0,
+    "bottom": 30.72,
+    "left": 0.0
+   },
+   "bustAspect": 1.494
+  },
+  "cha_lind_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 23.44,
+    "y": 5.86,
+    "w": 50.05,
+    "h": 92.63
+   },
+   "aspectBody": 0.54,
+   "components": 3,
+   "bust": {
+    "top": 5.86,
+    "right": 26.51,
+    "bottom": 31.11,
+    "left": 23.44
+   },
+   "bustAspect": 0.795
+  },
+  "CHA_Lisa_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.56,
+    "w": 68.21,
+    "h": 98.44
+   },
+   "aspectBody": 0.693,
+   "components": 93,
+   "bust": {
+    "top": 1.56,
+    "right": 31.2,
+    "bottom": 31.45,
+    "left": 0.59
+   },
+   "bustAspect": 1.019
+  },
+  "cha_littara_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.4,
+    "y": 6.45,
+    "w": 79.93,
+    "h": 81.1
+   },
+   "aspectBody": 0.986,
+   "components": 40,
+   "bust": {
+    "top": 6.45,
+    "right": 11.67,
+    "bottom": 38.36,
+    "left": 8.4
+   },
+   "bustAspect": 1.449
+  },
+  "cha_liushi_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.52,
+    "y": 0.0,
+    "w": 85.21,
+    "h": 98.49
+   },
+   "aspectBody": 0.865,
+   "components": 11,
+   "bust": {
+    "top": 0.0,
+    "right": 11.28,
+    "bottom": 32.98,
+    "left": 3.52
+   },
+   "bustAspect": 1.272
+  },
+  "CHA_Lonnie_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 59.81,
+    "h": 99.8
+   },
+   "aspectBody": 0.599,
+   "components": 66,
+   "bust": {
+    "top": 0.2,
+    "right": 39.99,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 0.881
+  },
+  "CHA_Lorelei_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 1.56,
+    "w": 74.46,
+    "h": 98.44
+   },
+   "aspectBody": 0.756,
+   "components": 158,
+   "bust": {
+    "top": 1.56,
+    "right": 24.56,
+    "bottom": 31.45,
+    "left": 0.98
+   },
+   "bustAspect": 1.112
+  },
+  "CHA_Lorelei_SSR_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 0.78,
+    "w": 90.28,
+    "h": 99.22
+   },
+   "aspectBody": 0.91,
+   "components": 168,
+   "bust": {
+    "top": 0.78,
+    "right": 7.57,
+    "bottom": 31.7,
+    "left": 2.15
+   },
+   "bustAspect": 1.338
+  },
+  "CHA_Loring_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 1.76,
+    "w": 72.12,
+    "h": 97.31
+   },
+   "aspectBody": 0.741,
+   "components": 27,
+   "bust": {
+    "top": 1.76,
+    "right": 26.12,
+    "bottom": 32.02,
+    "left": 1.76
+   },
+   "bustAspect": 1.09
+  },
+  "cha_lotta_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 16.99,
+    "y": 24.8,
+    "w": 65.87,
+    "h": 75.2
+   },
+   "aspectBody": 0.876,
+   "components": 445,
+   "bust": {
+    "top": 24.8,
+    "right": 17.14,
+    "bottom": 24.01,
+    "left": 16.99
+   },
+   "bustAspect": 1.288
+  },
+  "CHA_Luca_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.2,
+    "w": 60.99,
+    "h": 99.8
+   },
+   "aspectBody": 0.611,
+   "components": 104,
+   "bust": {
+    "top": 0.2,
+    "right": 38.62,
+    "bottom": 31.89,
+    "left": 0.39
+   },
+   "bustAspect": 0.899
+  },
+  "CHA_Lumi_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 28.52,
+    "w": 75.05,
+    "h": 68.6
+   },
+   "aspectBody": 1.094,
+   "components": 29,
+   "bust": {
+    "top": 28.52,
+    "right": 21.24,
+    "bottom": 24.79,
+    "left": 3.71
+   },
+   "bustAspect": 1.609
+  },
+  "CHA_Lydia_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 3.12,
+    "w": 71.92,
+    "h": 95.95
+   },
+   "aspectBody": 0.75,
+   "components": 82,
+   "bust": {
+    "top": 3.12,
+    "right": 25.93,
+    "bottom": 31.58,
+    "left": 2.15
+   },
+   "bustAspect": 1.102
+  },
+  "CHA_M16_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 10.16,
+    "w": 94.38,
+    "h": 89.84
+   },
+   "aspectBody": 1.051,
+   "components": 197,
+   "bust": {
+    "top": 10.16,
+    "right": 4.05,
+    "bottom": 28.7,
+    "left": 1.56
+   },
+   "bustAspect": 1.545
+  },
+  "CHA_Machlian_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 22.07,
+    "y": 12.3,
+    "w": 52.78,
+    "h": 87.7
+   },
+   "aspectBody": 0.602,
+   "components": 1,
+   "bust": {
+    "top": 12.3,
+    "right": 25.15,
+    "bottom": 28.01,
+    "left": 22.07
+   },
+   "bustAspect": 0.885
+  },
+  "cha_macqiato_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 28.71,
+    "y": 4.69,
+    "w": 41.85,
+    "h": 93.02
+   },
+   "aspectBody": 0.45,
+   "components": 30,
+   "bust": {
+    "top": 4.69,
+    "right": 29.44,
+    "bottom": 32.01,
+    "left": 28.71
+   },
+   "bustAspect": 0.662
+  },
+  "CHA_Macqiato_SSR_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 5.66,
+    "y": 5.47,
+    "w": 55.71,
+    "h": 93.21
+   },
+   "aspectBody": 0.598,
+   "components": 187,
+   "bust": {
+    "top": 5.47,
+    "right": 38.62,
+    "bottom": 31.1,
+    "left": 5.66
+   },
+   "bustAspect": 0.879
+  },
+  "CHA_MaleCouriers_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.78,
+    "w": 55.32,
+    "h": 99.22
+   },
+   "aspectBody": 0.558,
+   "components": 8,
+   "bust": {
+    "top": 0.78,
+    "right": 43.31,
+    "bottom": 31.7,
+    "left": 1.37
+   },
+   "bustAspect": 0.82
+  },
+  "CHA_MaleVeteran01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.2,
+    "w": 60.21,
+    "h": 99.8
+   },
+   "aspectBody": 0.603,
+   "components": 34,
+   "bust": {
+    "top": 0.2,
+    "right": 39.4,
+    "bottom": 31.89,
+    "left": 0.39
+   },
+   "bustAspect": 0.887
+  },
+  "cha_manager_npc_01": {
+   "w": 128,
+   "h": 128,
+   "bbox": {
+    "x": 10.16,
+    "y": 3.91,
+    "w": 89.84,
+    "h": 96.09
+   },
+   "aspectBody": 0.935,
+   "components": 1,
+   "bust": {
+    "top": 3.91,
+    "right": 0.0,
+    "bottom": 29.97,
+    "left": 10.16
+   },
+   "bustAspect": 1.375
+  },
+  "CHA_ManagerB_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.17,
+    "w": 81.69,
+    "h": 98.83
+   },
+   "aspectBody": 0.827,
+   "components": 92,
+   "bust": {
+    "top": 1.17,
+    "right": 17.72,
+    "bottom": 31.58,
+    "left": 0.59
+   },
+   "bustAspect": 1.216
+  },
+  "CHA_ManagerB_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 0.2,
+    "w": 67.43,
+    "h": 99.8
+   },
+   "aspectBody": 0.676,
+   "components": 68,
+   "bust": {
+    "top": 0.2,
+    "right": 31.4,
+    "bottom": 31.89,
+    "left": 1.17
+   },
+   "bustAspect": 0.994
+  },
+  "CHA_MangiEmployee_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.98,
+    "w": 63.33,
+    "h": 98.68
+   },
+   "aspectBody": 0.642,
+   "components": 1,
+   "bust": {
+    "top": 0.98,
+    "right": 35.69,
+    "bottom": 31.87,
+    "left": 0.98
+   },
+   "bustAspect": 0.944
+  },
+  "CHA_MangiKnellA_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.98,
+    "w": 63.33,
+    "h": 99.02
+   },
+   "aspectBody": 0.64,
+   "components": 1,
+   "bust": {
+    "top": 0.98,
+    "right": 35.69,
+    "bottom": 31.64,
+    "left": 0.98
+   },
+   "bustAspect": 0.941
+  },
+  "CHA_MangiKnellB_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.17,
+    "w": 77.64,
+    "h": 98.83
+   },
+   "aspectBody": 0.786,
+   "components": 3,
+   "bust": {
+    "top": 1.17,
+    "right": 21.78,
+    "bottom": 31.53,
+    "left": 0.59
+   },
+   "bustAspect": 1.155
+  },
+  "CHA_MangiKnellC_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 1.37,
+    "y": 1.95,
+    "w": 91.89,
+    "h": 98.05
+   },
+   "aspectBody": 0.937,
+   "components": 7,
+   "bust": {
+    "top": 1.95,
+    "right": 6.74,
+    "bottom": 31.28,
+    "left": 1.37
+   },
+   "bustAspect": 1.378
+  },
+  "CHA_MangiKnellD_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.37,
+    "w": 90.72,
+    "h": 98.63
+   },
+   "aspectBody": 0.92,
+   "components": 1,
+   "bust": {
+    "top": 1.37,
+    "right": 7.13,
+    "bottom": 31.46,
+    "left": 2.15
+   },
+   "bustAspect": 1.353
+  },
+  "CHA_MAwomen_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.54,
+    "y": 1.17,
+    "w": 56.69,
+    "h": 98.29
+   },
+   "aspectBody": 0.577,
+   "components": 29,
+   "bust": {
+    "top": 1.17,
+    "right": 40.77,
+    "bottom": 31.94,
+    "left": 2.54
+   },
+   "bustAspect": 0.848
+  },
+  "cha_mayling_npc_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 25.39,
+    "y": 11.52,
+    "w": 46.92,
+    "h": 76.22
+   },
+   "aspectBody": 0.616,
+   "components": 30,
+   "bust": {
+    "top": 11.52,
+    "right": 27.69,
+    "bottom": 36.6,
+    "left": 25.39
+   },
+   "bustAspect": 0.905
+  },
+  "CHA_Mechelin_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 1.17,
+    "w": 45.17,
+    "h": 98.83
+   },
+   "aspectBody": 0.457,
+   "components": 69,
+   "bust": {
+    "top": 1.17,
+    "right": 54.05,
+    "bottom": 31.58,
+    "left": 0.78
+   },
+   "bustAspect": 0.672
+  },
+  "CHA_Mechty_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.95,
+    "y": 1.95,
+    "w": 65.48,
+    "h": 98.05
+   },
+   "aspectBody": 0.668,
+   "components": 127,
+   "bust": {
+    "top": 1.95,
+    "right": 32.57,
+    "bottom": 31.33,
+    "left": 1.95
+   },
+   "bustAspect": 0.982
+  },
+  "CHA_MedicalFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 7.81,
+    "y": 0.59,
+    "w": 44.19,
+    "h": 99.41
+   },
+   "aspectBody": 0.444,
+   "components": 20,
+   "bust": {
+    "top": 0.59,
+    "right": 48.0,
+    "bottom": 31.76,
+    "left": 7.81
+   },
+   "bustAspect": 0.654
+  },
+  "CHA_MedicalMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.1,
+    "y": 4.49,
+    "w": 71.34,
+    "h": 95.51
+   },
+   "aspectBody": 0.747,
+   "components": 17,
+   "bust": {
+    "top": 4.49,
+    "right": 24.56,
+    "bottom": 30.51,
+    "left": 4.1
+   },
+   "bustAspect": 1.098
+  },
+  "CHA_Medquinn_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 1.17,
+    "w": 53.56,
+    "h": 98.68
+   },
+   "aspectBody": 0.543,
+   "components": 82,
+   "bust": {
+    "top": 1.17,
+    "right": 46.04,
+    "bottom": 31.68,
+    "left": 0.39
+   },
+   "bustAspect": 0.798
+  },
+  "CHA_Medquinn_Suit_daily_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 16.41,
+    "w": 43.8,
+    "h": 82.67
+   },
+   "aspectBody": 0.53,
+   "components": 71,
+   "bust": {
+    "top": 16.41,
+    "right": 53.86,
+    "bottom": 27.33,
+    "left": 2.34
+   },
+   "bustAspect": 0.779
+  },
+  "CHA_Medquinn_Suit_daily_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 15.62,
+    "w": 46.34,
+    "h": 83.06
+   },
+   "aspectBody": 0.558,
+   "components": 125,
+   "bust": {
+    "top": 15.62,
+    "right": 51.9,
+    "bottom": 27.85,
+    "left": 1.76
+   },
+   "bustAspect": 0.82
+  },
+  "CHA_Misia_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 53.32,
+    "y": 1.17,
+    "w": 46.68,
+    "h": 50.44
+   },
+   "aspectBody": 0.925,
+   "components": 107,
+   "bust": {
+    "top": 1.17,
+    "right": 0.0,
+    "bottom": 64.48,
+    "left": 53.32
+   },
+   "bustAspect": 1.361
+  },
+  "cha_mityl_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 17.38,
+    "y": 16.41,
+    "w": 46.73,
+    "h": 78.76
+   },
+   "aspectBody": 0.593,
+   "components": 4,
+   "bust": {
+    "top": 16.41,
+    "right": 35.89,
+    "bottom": 29.99,
+    "left": 17.38
+   },
+   "bustAspect": 0.873
+  },
+  "CHA_Mopro1.5_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 5.47,
+    "y": 14.45,
+    "w": 89.75,
+    "h": 81.15
+   },
+   "aspectBody": 1.106,
+   "components": 16,
+   "bust": {
+    "top": 14.45,
+    "right": 4.79,
+    "bottom": 30.27,
+    "left": 5.47
+   },
+   "bustAspect": 1.626
+  },
+  "cha_mosinnagant_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 22.85,
+    "y": 12.11,
+    "w": 56.3,
+    "h": 87.55
+   },
+   "aspectBody": 0.643,
+   "components": 555,
+   "bust": {
+    "top": 12.11,
+    "right": 20.85,
+    "bottom": 28.31,
+    "left": 22.85
+   },
+   "bustAspect": 0.946
+  },
+  "CHA_MysteryMan_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 1.76,
+    "w": 71.34,
+    "h": 97.12
+   },
+   "aspectBody": 0.735,
+   "components": 3,
+   "bust": {
+    "top": 1.76,
+    "right": 25.93,
+    "bottom": 32.15,
+    "left": 2.73
+   },
+   "bustAspect": 1.08
+  },
+  "CHA_MysteryMan_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.76,
+    "y": 0.0,
+    "w": 62.94,
+    "h": 100.0
+   },
+   "aspectBody": 0.629,
+   "components": 24,
+   "bust": {
+    "top": 0.0,
+    "right": 35.3,
+    "bottom": 31.95,
+    "left": 1.76
+   },
+   "bustAspect": 0.926
+  },
+  "CHA_MysteryWoman_NPC_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 3.91,
+    "y": 4.88,
+    "w": 56.35,
+    "h": 95.12
+   },
+   "aspectBody": 0.592,
+   "components": 5,
+   "bust": {
+    "top": 4.88,
+    "right": 39.75,
+    "bottom": 30.34,
+    "left": 3.91
+   },
+   "bustAspect": 0.871
+  },
+  "CHA_Nagant_SR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 0.2,
+    "w": 52.0,
+    "h": 99.8
+   },
+   "aspectBody": 0.521,
+   "components": 134,
+   "bust": {
+    "top": 0.2,
+    "right": 46.83,
+    "bottom": 31.89,
+    "left": 1.17
+   },
+   "bustAspect": 0.766
+  },
+  "CHA_Narcissus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.2,
+    "w": 74.85,
+    "h": 99.8
+   },
+   "aspectBody": 0.75,
+   "components": 121,
+   "bust": {
+    "top": 0.2,
+    "right": 25.15,
+    "bottom": 31.89,
+    "left": 0.0
+   },
+   "bustAspect": 1.103
+  },
+  "CHA_Nele_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 0.59,
+    "w": 56.49,
+    "h": 99.27
+   },
+   "aspectBody": 0.569,
+   "components": 53,
+   "bust": {
+    "top": 0.59,
+    "right": 42.72,
+    "bottom": 31.86,
+    "left": 0.78
+   },
+   "bustAspect": 0.837
+  },
+  "CHA_Nemesis_Gnosis_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.3,
+    "y": 8.4,
+    "w": 80.91,
+    "h": 91.06
+   },
+   "aspectBody": 0.888,
+   "components": 85,
+   "bust": {
+    "top": 8.4,
+    "right": 14.79,
+    "bottom": 29.63,
+    "left": 4.3
+   },
+   "bustAspect": 1.307
+  },
+  "CHA_Nemesis_Human_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 1.17,
+    "w": 47.12,
+    "h": 98.83
+   },
+   "aspectBody": 0.477,
+   "components": 78,
+   "bust": {
+    "top": 1.17,
+    "right": 49.17,
+    "bottom": 31.58,
+    "left": 3.71
+   },
+   "bustAspect": 0.701
+  },
+  "CHA_Nemesis_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.88,
+    "y": 3.12,
+    "w": 35.21,
+    "h": 95.95
+   },
+   "aspectBody": 0.367,
+   "components": 56,
+   "bust": {
+    "top": 3.12,
+    "right": 59.91,
+    "bottom": 31.58,
+    "left": 4.88
+   },
+   "bustAspect": 0.54
+  },
+  "cha_nemesis_r_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 2.34,
+    "w": 93.8,
+    "h": 96.73
+   },
+   "aspectBody": 0.97,
+   "components": 67,
+   "bust": {
+    "top": 2.34,
+    "right": 6.2,
+    "bottom": 31.83,
+    "left": 0.0
+   },
+   "bustAspect": 1.426
+  },
+  "CHA_Nemesis_Rest_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 1.76,
+    "w": 37.74,
+    "h": 94.19
+   },
+   "aspectBody": 0.401,
+   "components": 49,
+   "bust": {
+    "top": 1.76,
+    "right": 61.08,
+    "bottom": 34.14,
+    "left": 1.17
+   },
+   "bustAspect": 0.589
+  },
+  "cha_nemesis_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 38.67,
+    "y": 23.63,
+    "w": 29.54,
+    "h": 71.34
+   },
+   "aspectBody": 0.414,
+   "components": 17,
+   "bust": {
+    "top": 23.63,
+    "right": 31.79,
+    "bottom": 27.81,
+    "left": 38.67
+   },
+   "bustAspect": 0.609
+  },
+  "cha_nikita_ssr_01": {
+   "w": 256,
+   "h": 256,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 100.0,
+    "h": 100.0
+   },
+   "aspectBody": 1.0,
+   "components": 1,
+   "bust": {
+    "top": 0.0,
+    "right": 0.0,
+    "bottom": 31.61,
+    "left": 0.0
+   },
+   "bustAspect": 1.471
+  },
+  "CHA_Nikolay_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.54,
+    "y": 1.56,
+    "w": 59.62,
+    "h": 98.44
+   },
+   "aspectBody": 0.606,
+   "components": 40,
+   "bust": {
+    "top": 1.56,
+    "right": 37.84,
+    "bottom": 31.45,
+    "left": 2.54
+   },
+   "bustAspect": 0.891
+  },
+  "CHA_Niter_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.79,
+    "y": 4.88,
+    "w": 87.55,
+    "h": 90.87
+   },
+   "aspectBody": 0.963,
+   "components": 85,
+   "bust": {
+    "top": 4.88,
+    "right": 3.66,
+    "bottom": 33.28,
+    "left": 8.79
+   },
+   "bustAspect": 1.417
+  },
+  "CHA_NobleGuardian_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 17.97,
+    "y": 2.93,
+    "w": 63.18,
+    "h": 97.07
+   },
+   "aspectBody": 0.651,
+   "components": 2,
+   "bust": {
+    "top": 2.93,
+    "right": 18.85,
+    "bottom": 30.96,
+    "left": 17.97
+   },
+   "bustAspect": 0.957
+  },
+  "CHA_Nyto_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.49,
+    "y": 7.03,
+    "w": 43.41,
+    "h": 85.79
+   },
+   "aspectBody": 0.506,
+   "components": 31,
+   "bust": {
+    "top": 7.03,
+    "right": 52.1,
+    "bottom": 34.58,
+    "left": 4.49
+   },
+   "bustAspect": 0.744
+  },
+  "CHA_Olek_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.3,
+    "y": 3.32,
+    "w": 59.81,
+    "h": 96.68
+   },
+   "aspectBody": 0.619,
+   "components": 32,
+   "bust": {
+    "top": 3.32,
+    "right": 35.89,
+    "bottom": 30.89,
+    "left": 4.3
+   },
+   "bustAspect": 0.91
+  },
+  "CHA_Orpheoreon_Kid_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 1.37,
+    "w": 52.78,
+    "h": 96.34
+   },
+   "aspectBody": 0.548,
+   "components": 59,
+   "bust": {
+    "top": 1.37,
+    "right": 46.44,
+    "bottom": 33.07,
+    "left": 0.78
+   },
+   "bustAspect": 0.806
+  },
+  "CHA_Orpheoreon_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.98,
+    "w": 63.92,
+    "h": 99.02
+   },
+   "aspectBody": 0.645,
+   "components": 83,
+   "bust": {
+    "top": 0.98,
+    "right": 34.72,
+    "bottom": 31.64,
+    "left": 1.37
+   },
+   "bustAspect": 0.949
+  },
+  "CHA_Orpheoreon_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.69,
+    "y": 0.59,
+    "w": 57.47,
+    "h": 98.68
+   },
+   "aspectBody": 0.582,
+   "components": 90,
+   "bust": {
+    "top": 0.59,
+    "right": 37.84,
+    "bottom": 32.26,
+    "left": 4.69
+   },
+   "bustAspect": 0.856
+  },
+  "CHA_Orphina_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.39,
+    "w": 63.72,
+    "h": 99.61
+   },
+   "aspectBody": 0.64,
+   "components": 48,
+   "bust": {
+    "top": 0.39,
+    "right": 35.69,
+    "bottom": 31.83,
+    "left": 0.59
+   },
+   "bustAspect": 0.941
+  },
+  "CHA_OTs-14_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 5.27,
+    "y": 1.56,
+    "w": 65.67,
+    "h": 98.44
+   },
+   "aspectBody": 0.667,
+   "components": 236,
+   "bust": {
+    "top": 1.56,
+    "right": 29.05,
+    "bottom": 31.45,
+    "left": 5.27
+   },
+   "bustAspect": 0.981
+  },
+  "CHA_OTs-14_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 25.98,
+    "y": 46.68,
+    "w": 15.67,
+    "h": 33.06
+   },
+   "aspectBody": 0.474,
+   "components": 190,
+   "bust": {
+    "top": 46.68,
+    "right": 58.35,
+    "bottom": 30.79,
+    "left": 25.98
+   },
+   "bustAspect": 0.697
+  },
+  "CHA_OTs-14_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 2.34,
+    "w": 88.53,
+    "h": 96.92
+   },
+   "aspectBody": 0.913,
+   "components": 59,
+   "bust": {
+    "top": 2.34,
+    "right": 9.13,
+    "bottom": 31.7,
+    "left": 2.34
+   },
+   "bustAspect": 1.343
+  },
+  "CHA_OTs-14_Wedding_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 1.56,
+    "w": 59.81,
+    "h": 98.44
+   },
+   "aspectBody": 0.608,
+   "components": 198,
+   "bust": {
+    "top": 1.56,
+    "right": 37.84,
+    "bottom": 31.45,
+    "left": 2.34
+   },
+   "bustAspect": 0.894
+  },
+  "cha_papasha_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 27.34,
+    "y": 8.79,
+    "w": 41.06,
+    "h": 85.01
+   },
+   "aspectBody": 0.483,
+   "components": 8,
+   "bust": {
+    "top": 8.79,
+    "right": 31.59,
+    "bottom": 33.36,
+    "left": 27.34
+   },
+   "bustAspect": 0.71
+  },
+  "CHA_Pavel_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 0.39,
+    "w": 70.95,
+    "h": 99.61
+   },
+   "aspectBody": 0.712,
+   "components": 35,
+   "bust": {
+    "top": 0.39,
+    "right": 26.32,
+    "bottom": 31.83,
+    "left": 2.73
+   },
+   "bustAspect": 1.047
+  },
+  "CHA_Pavel_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 34.38,
+    "y": 0.78,
+    "w": 65.48,
+    "h": 98.88
+   },
+   "aspectBody": 0.662,
+   "components": 56,
+   "bust": {
+    "top": 0.78,
+    "right": 0.15,
+    "bottom": 31.93,
+    "left": 34.38
+   },
+   "bustAspect": 0.974
+  },
+  "CHA_Pegaso_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.52,
+    "y": 2.34,
+    "w": 95.17,
+    "h": 97.66
+   },
+   "aspectBody": 0.975,
+   "components": 2,
+   "bust": {
+    "top": 2.34,
+    "right": 1.32,
+    "bottom": 31.2,
+    "left": 3.52
+   },
+   "bustAspect": 1.433
+  },
+  "cha_peri_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 28.12,
+    "y": 8.01,
+    "w": 53.56,
+    "h": 84.03
+   },
+   "aspectBody": 0.637,
+   "components": 9,
+   "bust": {
+    "top": 8.01,
+    "right": 18.31,
+    "bottom": 34.8,
+    "left": 28.12
+   },
+   "bustAspect": 0.937
+  },
+  "cha_peritya_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 22.27,
+    "y": 18.95,
+    "w": 55.32,
+    "h": 75.24
+   },
+   "aspectBody": 0.735,
+   "components": 3,
+   "bust": {
+    "top": 18.95,
+    "right": 22.41,
+    "bottom": 29.84,
+    "left": 22.27
+   },
+   "bustAspect": 1.081
+  },
+  "CHA_Persicaria_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 2.34,
+    "w": 58.25,
+    "h": 82.08
+   },
+   "aspectBody": 0.71,
+   "components": 88,
+   "bust": {
+    "top": 2.34,
+    "right": 41.16,
+    "bottom": 41.79,
+    "left": 0.59
+   },
+   "bustAspect": 1.044
+  },
+  "CHA_PersicariaDoll_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.95,
+    "w": 59.62,
+    "h": 97.31
+   },
+   "aspectBody": 0.613,
+   "components": 101,
+   "bust": {
+    "top": 1.95,
+    "right": 38.23,
+    "bottom": 31.82,
+    "left": 2.15
+   },
+   "bustAspect": 0.901
+  },
+  "cha_phaetusa_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.59,
+    "y": 1.37,
+    "w": 66.26,
+    "h": 98.63
+   },
+   "aspectBody": 0.672,
+   "components": 48,
+   "bust": {
+    "top": 1.37,
+    "right": 25.15,
+    "bottom": 31.51,
+    "left": 8.59
+   },
+   "bustAspect": 0.988
+  },
+  "CHA_PMCFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.54,
+    "y": 0.2,
+    "w": 76.61,
+    "h": 99.8
+   },
+   "aspectBody": 0.768,
+   "components": 6,
+   "bust": {
+    "top": 0.2,
+    "right": 20.85,
+    "bottom": 31.89,
+    "left": 2.54
+   },
+   "bustAspect": 1.129
+  },
+  "CHA_PMCMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 8.98,
+    "w": 66.06,
+    "h": 91.02
+   },
+   "aspectBody": 0.726,
+   "components": 5,
+   "bust": {
+    "top": 8.98,
+    "right": 31.59,
+    "bottom": 29.08,
+    "left": 2.34
+   },
+   "bustAspect": 1.067
+  },
+  "CHA_Poludnitsa_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.69,
+    "y": 4.1,
+    "w": 45.17,
+    "h": 95.75
+   },
+   "aspectBody": 0.472,
+   "components": 31,
+   "bust": {
+    "top": 4.1,
+    "right": 50.15,
+    "bottom": 30.74,
+    "left": 4.69
+   },
+   "bustAspect": 0.694
+  },
+  "CHA_Pose_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.59,
+    "w": 84.81,
+    "h": 99.41
+   },
+   "aspectBody": 0.853,
+   "components": 2,
+   "bust": {
+    "top": 0.59,
+    "right": 14.6,
+    "bottom": 31.76,
+    "left": 0.59
+   },
+   "bustAspect": 1.255
+  },
+  "CHA_predecessor_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 3.71,
+    "w": 60.79,
+    "h": 75.24
+   },
+   "aspectBody": 0.808,
+   "components": 55,
+   "bust": {
+    "top": 3.71,
+    "right": 36.47,
+    "bottom": 45.07,
+    "left": 2.73
+   },
+   "bustAspect": 1.188
+  },
+  "CHA_PSAFemale_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 41.99,
+    "y": 3.52,
+    "w": 37.16,
+    "h": 90.09
+   },
+   "aspectBody": 0.412,
+   "components": 14,
+   "bust": {
+    "top": 3.52,
+    "right": 20.85,
+    "bottom": 35.18,
+    "left": 41.99
+   },
+   "bustAspect": 0.607
+  },
+  "CHA_PSAFemale_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 46.48,
+    "y": 2.34,
+    "w": 37.16,
+    "h": 90.09
+   },
+   "aspectBody": 0.412,
+   "components": 14,
+   "bust": {
+    "top": 2.34,
+    "right": 16.36,
+    "bottom": 36.35,
+    "left": 46.48
+   },
+   "bustAspect": 0.607
+  },
+  "CHA_PSAMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 54.69,
+    "y": 0.59,
+    "w": 44.19,
+    "h": 99.27
+   },
+   "aspectBody": 0.445,
+   "components": 13,
+   "bust": {
+    "top": 0.59,
+    "right": 1.12,
+    "bottom": 31.86,
+    "left": 54.69
+   },
+   "bustAspect": 0.655
+  },
+  "CHA_PSAMale_03": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 34.57,
+    "y": 2.34,
+    "w": 57.47,
+    "h": 97.12
+   },
+   "aspectBody": 0.592,
+   "components": 10,
+   "bust": {
+    "top": 2.34,
+    "right": 7.96,
+    "bottom": 31.57,
+    "left": 34.57
+   },
+   "bustAspect": 0.87
+  },
+  "cha_qiongjiu_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 28.52,
+    "y": 6.05,
+    "w": 39.7,
+    "h": 89.7
+   },
+   "aspectBody": 0.443,
+   "components": 48,
+   "bust": {
+    "top": 6.05,
+    "right": 31.79,
+    "bottom": 32.9,
+    "left": 28.52
+   },
+   "bustAspect": 0.651
+  },
+  "cha_qiuhua_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 16.21,
+    "y": 28.32,
+    "w": 67.04,
+    "h": 67.24
+   },
+   "aspectBody": 0.997,
+   "components": 26,
+   "bust": {
+    "top": 28.32,
+    "right": 16.75,
+    "bottom": 25.91,
+    "left": 16.21
+   },
+   "bustAspect": 1.466
+  },
+  "CHA_RegularDoll_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.2,
+    "w": 55.32,
+    "h": 98.88
+   },
+   "aspectBody": 0.56,
+   "components": 21,
+   "bust": {
+    "top": 0.2,
+    "right": 44.29,
+    "bottom": 32.52,
+    "left": 0.39
+   },
+   "bustAspect": 0.823
+  },
+  "CHA_Researcher_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.98,
+    "w": 64.7,
+    "h": 98.88
+   },
+   "aspectBody": 0.654,
+   "components": 11,
+   "bust": {
+    "top": 0.98,
+    "right": 33.94,
+    "bottom": 31.74,
+    "left": 1.37
+   },
+   "bustAspect": 0.962
+  },
+  "CHA_Researcher_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 1.17,
+    "w": 58.64,
+    "h": 98.29
+   },
+   "aspectBody": 0.597,
+   "components": 11,
+   "bust": {
+    "top": 1.17,
+    "right": 39.79,
+    "bottom": 31.94,
+    "left": 1.56
+   },
+   "bustAspect": 0.877
+  },
+  "CHA_RNDmale_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 0.39,
+    "w": 46.53,
+    "h": 69.38
+   },
+   "aspectBody": 0.671,
+   "components": 102,
+   "bust": {
+    "top": 0.39,
+    "right": 51.32,
+    "bottom": 52.38,
+    "left": 2.15
+   },
+   "bustAspect": 0.986
+  },
+  "CHA_RNDmale_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 0.39,
+    "w": 46.53,
+    "h": 69.38
+   },
+   "aspectBody": 0.671,
+   "components": 102,
+   "bust": {
+    "top": 0.39,
+    "right": 51.32,
+    "bottom": 52.38,
+    "left": 2.15
+   },
+   "bustAspect": 0.986
+  },
+  "cha_robella_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.2,
+    "y": 29.69,
+    "w": 72.9,
+    "h": 70.31
+   },
+   "aspectBody": 1.037,
+   "components": 38,
+   "bust": {
+    "top": 29.69,
+    "right": 18.9,
+    "bottom": 22.45,
+    "left": 8.2
+   },
+   "bustAspect": 1.525
+  },
+  "CHA_Robella_Suit_GriffinUniform_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.49,
+    "y": 9.57,
+    "w": 68.21,
+    "h": 90.43
+   },
+   "aspectBody": 0.754,
+   "components": 236,
+   "bust": {
+    "top": 9.57,
+    "right": 27.29,
+    "bottom": 28.89,
+    "left": 4.49
+   },
+   "bustAspect": 1.109
+  },
+  "CHA_Rosaline_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.76,
+    "w": 60.99,
+    "h": 81.88
+   },
+   "aspectBody": 0.745,
+   "components": 48,
+   "bust": {
+    "top": 1.76,
+    "right": 38.43,
+    "bottom": 42.51,
+    "left": 0.59
+   },
+   "bustAspect": 1.095
+  },
+  "CHA_RPK-16_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 3.12,
+    "w": 57.28,
+    "h": 96.88
+   },
+   "aspectBody": 0.591,
+   "components": 34,
+   "bust": {
+    "top": 3.12,
+    "right": 41.16,
+    "bottom": 30.95,
+    "left": 1.56
+   },
+   "bustAspect": 0.869
+  },
+  "CHA_RPK16_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 69.19,
+    "h": 99.61
+   },
+   "aspectBody": 0.695,
+   "components": 36,
+   "bust": {
+    "top": 0.39,
+    "right": 30.42,
+    "bottom": 31.83,
+    "left": 0.39
+   },
+   "bustAspect": 1.021
+  },
+  "CHA_Ruchey_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 1.76,
+    "w": 62.35,
+    "h": 97.71
+   },
+   "aspectBody": 0.638,
+   "components": 79,
+   "bust": {
+    "top": 1.76,
+    "right": 36.28,
+    "bottom": 31.75,
+    "left": 1.37
+   },
+   "bustAspect": 0.939
+  },
+  "CHA_Rurik_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 41.6,
+    "y": 1.37,
+    "w": 56.1,
+    "h": 98.29
+   },
+   "aspectBody": 0.571,
+   "components": 102,
+   "bust": {
+    "top": 1.37,
+    "right": 2.29,
+    "bottom": 31.75,
+    "left": 41.6
+   },
+   "bustAspect": 0.839
+  },
+  "cha_sabrina_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 24.8,
+    "y": 8.01,
+    "w": 63.92,
+    "h": 87.94
+   },
+   "aspectBody": 0.727,
+   "components": 8,
+   "bust": {
+    "top": 8.01,
+    "right": 11.28,
+    "bottom": 32.14,
+    "left": 24.8
+   },
+   "bustAspect": 1.069
+  },
+  "CHA_Saga_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 14.65,
+    "w": 65.09,
+    "h": 83.84
+   },
+   "aspectBody": 0.776,
+   "components": 102,
+   "bust": {
+    "top": 14.65,
+    "right": 33.35,
+    "bottom": 28.29,
+    "left": 1.56
+   },
+   "bustAspect": 1.142
+  },
+  "CHA_Sakura_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 1.37,
+    "w": 63.53,
+    "h": 86.57
+   },
+   "aspectBody": 0.734,
+   "components": 255,
+   "bust": {
+    "top": 1.37,
+    "right": 36.47,
+    "bottom": 39.71,
+    "left": 0.0
+   },
+   "bustAspect": 1.079
+  },
+  "cha_sakura_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 6.84,
+    "y": 19.14,
+    "w": 78.76,
+    "h": 79.35
+   },
+   "aspectBody": 0.993,
+   "components": 3,
+   "bust": {
+    "top": 19.14,
+    "right": 14.4,
+    "bottom": 26.86,
+    "left": 6.84
+   },
+   "bustAspect": 1.46
+  },
+  "CHA_Seele_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.78,
+    "w": 65.09,
+    "h": 98.88
+   },
+   "aspectBody": 0.658,
+   "components": 48,
+   "bust": {
+    "top": 0.78,
+    "right": 34.72,
+    "bottom": 31.93,
+    "left": 0.2
+   },
+   "bustAspect": 0.968
+  },
+  "CHA_Sergey_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 61.57,
+    "h": 99.8
+   },
+   "aspectBody": 0.617,
+   "components": 20,
+   "bust": {
+    "top": 0.2,
+    "right": 38.23,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 0.907
+  },
+  "CHA_Sexdwarf_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 21.09,
+    "y": 2.73,
+    "w": 49.66,
+    "h": 92.24
+   },
+   "aspectBody": 0.538,
+   "components": 127,
+   "bust": {
+    "top": 2.73,
+    "right": 29.25,
+    "bottom": 34.5,
+    "left": 21.09
+   },
+   "bustAspect": 0.792
+  },
+  "CHA_Sexdwarf_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 18.16,
+    "y": 16.8,
+    "w": 46.73,
+    "h": 74.07
+   },
+   "aspectBody": 0.631,
+   "components": 115,
+   "bust": {
+    "top": 16.8,
+    "right": 35.11,
+    "bottom": 32.79,
+    "left": 18.16
+   },
+   "bustAspect": 0.928
+  },
+  "cha_sextans_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 32.23,
+    "y": 2.93,
+    "w": 65.09,
+    "h": 93.21
+   },
+   "aspectBody": 0.698,
+   "components": 14,
+   "bust": {
+    "top": 2.93,
+    "right": 2.69,
+    "bottom": 33.64,
+    "left": 32.23
+   },
+   "bustAspect": 1.027
+  },
+  "CHA_Shadowless_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.52,
+    "y": 1.37,
+    "w": 65.48,
+    "h": 96.14
+   },
+   "aspectBody": 0.681,
+   "components": 60,
+   "bust": {
+    "top": 1.37,
+    "right": 31.01,
+    "bottom": 33.21,
+    "left": 3.52
+   },
+   "bustAspect": 1.002
+  },
+  "cha_sharkry_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 19.73,
+    "y": 25.0,
+    "w": 52.59,
+    "h": 74.27
+   },
+   "aspectBody": 0.708,
+   "components": 107,
+   "bust": {
+    "top": 25.0,
+    "right": 27.69,
+    "bottom": 24.45,
+    "left": 19.73
+   },
+   "bustAspect": 1.041
+  },
+  "CHA_Sharkry_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 21.29,
+    "y": 11.52,
+    "w": 43.41,
+    "h": 76.03
+   },
+   "aspectBody": 0.571,
+   "components": 77,
+   "bust": {
+    "top": 11.52,
+    "right": 35.3,
+    "bottom": 36.73,
+    "left": 21.29
+   },
+   "bustAspect": 0.84
+  },
+  "CHA_Sia_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.2,
+    "w": 42.24,
+    "h": 99.07
+   },
+   "aspectBody": 0.426,
+   "components": 64,
+   "bust": {
+    "top": 0.2,
+    "right": 57.18,
+    "bottom": 32.39,
+    "left": 0.59
+   },
+   "bustAspect": 0.627
+  },
+  "CHA_Sloane_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.39,
+    "w": 62.74,
+    "h": 99.61
+   },
+   "aspectBody": 0.63,
+   "components": 25,
+   "bust": {
+    "top": 0.39,
+    "right": 36.67,
+    "bottom": 31.83,
+    "left": 0.59
+   },
+   "bustAspect": 0.926
+  },
+  "CHA_Snavel_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 59.62,
+    "h": 99.8
+   },
+   "aspectBody": 0.597,
+   "components": 133,
+   "bust": {
+    "top": 0.2,
+    "right": 40.19,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 0.878
+  },
+  "CHA_Soldier01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 1.56,
+    "w": 58.64,
+    "h": 97.51
+   },
+   "aspectBody": 0.601,
+   "components": 2,
+   "bust": {
+    "top": 1.56,
+    "right": 39.79,
+    "bottom": 32.08,
+    "left": 1.56
+   },
+   "bustAspect": 0.884
+  },
+  "CHA_Soldier01_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 1.17,
+    "w": 57.86,
+    "h": 98.29
+   },
+   "aspectBody": 0.589,
+   "components": 12,
+   "bust": {
+    "top": 1.17,
+    "right": 40.97,
+    "bottom": 31.94,
+    "left": 1.17
+   },
+   "bustAspect": 0.866
+  },
+  "CHA_SoliderFemale_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 60.21,
+    "h": 99.46
+   },
+   "aspectBody": 0.605,
+   "components": 17,
+   "bust": {
+    "top": 0.39,
+    "right": 39.4,
+    "bottom": 31.93,
+    "left": 0.39
+   },
+   "bustAspect": 0.89
+  },
+  "CHA_SoliderMale_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.39,
+    "w": 47.12,
+    "h": 99.46
+   },
+   "aspectBody": 0.474,
+   "components": 13,
+   "bust": {
+    "top": 0.39,
+    "right": 52.29,
+    "bottom": 31.93,
+    "left": 0.59
+   },
+   "bustAspect": 0.697
+  },
+  "CHA_Sop_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 0.2,
+    "w": 53.96,
+    "h": 88.33
+   },
+   "aspectBody": 0.611,
+   "components": 296,
+   "bust": {
+    "top": 0.2,
+    "right": 45.46,
+    "bottom": 39.69,
+    "left": 0.59
+   },
+   "bustAspect": 0.898
+  },
+  "CHA_SopModJr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 53.12,
+    "w": 54.93,
+    "h": 45.56
+   },
+   "aspectBody": 1.206,
+   "components": 42,
+   "bust": {
+    "top": 53.12,
+    "right": 45.07,
+    "bottom": 15.85,
+    "left": 0.0
+   },
+   "bustAspect": 1.773
+  },
+  "CHA_Soppo_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.56,
+    "w": 58.06,
+    "h": 85.99
+   },
+   "aspectBody": 0.675,
+   "components": 350,
+   "bust": {
+    "top": 1.56,
+    "right": 41.36,
+    "bottom": 39.92,
+    "left": 0.59
+   },
+   "bustAspect": 0.993
+  },
+  "cha_soppo_griffinuniform_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 19.73,
+    "y": 0.39,
+    "w": 54.93,
+    "h": 97.9
+   },
+   "aspectBody": 0.561,
+   "components": 2,
+   "bust": {
+    "top": 0.39,
+    "right": 25.34,
+    "bottom": 32.99,
+    "left": 19.73
+   },
+   "bustAspect": 0.825
+  },
+  "CHA_SpecialAgentFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 1.37,
+    "w": 52.0,
+    "h": 98.63
+   },
+   "aspectBody": 0.527,
+   "components": 14,
+   "bust": {
+    "top": 1.37,
+    "right": 45.26,
+    "bottom": 31.51,
+    "left": 2.73
+   },
+   "bustAspect": 0.775
+  },
+  "CHA_SpecialAgentMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 1.17,
+    "w": 52.59,
+    "h": 98.83
+   },
+   "aspectBody": 0.532,
+   "components": 20,
+   "bust": {
+    "top": 1.17,
+    "right": 46.24,
+    "bottom": 31.58,
+    "left": 1.17
+   },
+   "bustAspect": 0.783
+  },
+  "CHA_Springfield_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.39,
+    "w": 63.13,
+    "h": 99.61
+   },
+   "aspectBody": 0.634,
+   "components": 66,
+   "bust": {
+    "top": 0.39,
+    "right": 35.5,
+    "bottom": 31.83,
+    "left": 1.37
+   },
+   "bustAspect": 0.932
+  },
+  "CHA_Springfield_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.91,
+    "y": 4.1,
+    "w": 81.69,
+    "h": 95.9
+   },
+   "aspectBody": 0.852,
+   "components": 65,
+   "bust": {
+    "top": 4.1,
+    "right": 14.4,
+    "bottom": 30.64,
+    "left": 3.91
+   },
+   "bustAspect": 1.253
+  },
+  "cha_springfield_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 16.99,
+    "y": 22.85,
+    "w": 56.49,
+    "h": 77.0
+   },
+   "aspectBody": 0.734,
+   "components": 25,
+   "bust": {
+    "top": 22.85,
+    "right": 26.51,
+    "bottom": 24.74,
+    "left": 16.99
+   },
+   "bustAspect": 1.079
+  },
+  "CHA_Starvoid_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 1.17,
+    "w": 92.82,
+    "h": 98.83
+   },
+   "aspectBody": 0.939,
+   "components": 76,
+   "bust": {
+    "top": 1.17,
+    "right": 5.03,
+    "bottom": 31.58,
+    "left": 2.15
+   },
+   "bustAspect": 1.381
+  },
+  "CHA_Starvoid_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 12.5,
+    "w": 93.6,
+    "h": 87.5
+   },
+   "aspectBody": 1.07,
+   "components": 144,
+   "bust": {
+    "top": 12.5,
+    "right": 5.42,
+    "bottom": 27.95,
+    "left": 0.98
+   },
+   "bustAspect": 1.573
+  },
+  "CHA_Strauss_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.59,
+    "y": 1.37,
+    "w": 94.38,
+    "h": 98.49
+   },
+   "aspectBody": 0.958,
+   "components": 164,
+   "bust": {
+    "top": 1.37,
+    "right": 5.03,
+    "bottom": 31.61,
+    "left": 0.59
+   },
+   "bustAspect": 1.409
+  },
+  "CHA_Suomi_Mask_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 0.78,
+    "w": 79.74,
+    "h": 99.07
+   },
+   "aspectBody": 0.805,
+   "components": 153,
+   "bust": {
+    "top": 0.78,
+    "right": 18.7,
+    "bottom": 31.8,
+    "left": 1.56
+   },
+   "bustAspect": 1.184
+  },
+  "CHA_Suomi_Rest_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 6.84,
+    "w": 46.14,
+    "h": 88.72
+   },
+   "aspectBody": 0.52,
+   "components": 152,
+   "bust": {
+    "top": 6.84,
+    "right": 53.66,
+    "bottom": 32.79,
+    "left": 0.2
+   },
+   "bustAspect": 0.765
+  },
+  "cha_suomi_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 22.85,
+    "y": 0.0,
+    "w": 53.56,
+    "h": 99.66
+   },
+   "aspectBody": 0.537,
+   "components": 7,
+   "bust": {
+    "top": 0.0,
+    "right": 23.58,
+    "bottom": 32.18,
+    "left": 22.85
+   },
+   "bustAspect": 0.79
+  },
+  "CHA_Sweeper_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 2.15,
+    "w": 51.61,
+    "h": 96.34
+   },
+   "aspectBody": 0.536,
+   "components": 235,
+   "bust": {
+    "top": 2.15,
+    "right": 45.65,
+    "bottom": 32.29,
+    "left": 2.73
+   },
+   "bustAspect": 0.788
+  },
+  "CHA_Tokarev_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 4.88,
+    "y": 3.52,
+    "w": 90.48,
+    "h": 96.48
+   },
+   "aspectBody": 0.938,
+   "components": 93,
+   "bust": {
+    "top": 3.52,
+    "right": 4.64,
+    "bottom": 30.83,
+    "left": 4.88
+   },
+   "bustAspect": 1.379
+  },
+  "cha_tololo_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 38.28,
+    "y": 28.52,
+    "w": 25.44,
+    "h": 64.7
+   },
+   "aspectBody": 0.393,
+   "components": 41,
+   "bust": {
+    "top": 28.52,
+    "right": 36.28,
+    "bottom": 27.44,
+    "left": 38.28
+   },
+   "bustAspect": 0.578
+  },
+  "CHA_Type56-1_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 1.56,
+    "w": 82.86,
+    "h": 98.44
+   },
+   "aspectBody": 0.842,
+   "components": 53,
+   "bust": {
+    "top": 1.56,
+    "right": 16.36,
+    "bottom": 31.45,
+    "left": 0.78
+   },
+   "bustAspect": 1.238
+  },
+  "CHA_U_NPC_SP": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.78,
+    "y": 0.59,
+    "w": 54.54,
+    "h": 98.88
+   },
+   "aspectBody": 0.552,
+   "components": 28,
+   "bust": {
+    "top": 0.59,
+    "right": 44.68,
+    "bottom": 32.13,
+    "left": 0.78
+   },
+   "bustAspect": 0.811
+  },
+  "CHA_Ullrid_Mask_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.15,
+    "y": 0.78,
+    "w": 54.74,
+    "h": 98.88
+   },
+   "aspectBody": 0.554,
+   "components": 322,
+   "bust": {
+    "top": 0.78,
+    "right": 43.12,
+    "bottom": 31.93,
+    "left": 2.15
+   },
+   "bustAspect": 0.814
+  },
+  "cha_ullrid_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 1.95,
+    "w": 100.0,
+    "h": 93.02
+   },
+   "aspectBody": 1.075,
+   "components": 140,
+   "bust": {
+    "top": 1.95,
+    "right": 0.0,
+    "bottom": 34.75,
+    "left": 0.0
+   },
+   "bustAspect": 1.581
+  },
+  "CHA_Unitas_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 0.59,
+    "w": 62.55,
+    "h": 99.41
+   },
+   "aspectBody": 0.629,
+   "components": 53,
+   "bust": {
+    "top": 0.59,
+    "right": 34.72,
+    "bottom": 31.76,
+    "left": 2.73
+   },
+   "bustAspect": 0.925
+  },
+  "CHA_Unitas_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.73,
+    "y": 0.59,
+    "w": 62.55,
+    "h": 99.41
+   },
+   "aspectBody": 0.629,
+   "components": 53,
+   "bust": {
+    "top": 0.59,
+    "right": 34.72,
+    "bottom": 31.76,
+    "left": 2.73
+   },
+   "bustAspect": 0.925
+  },
+  "CHA_UnsearchableGirl_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 79.93,
+    "h": 98.88
+   },
+   "aspectBody": 0.808,
+   "components": 93,
+   "bust": {
+    "top": 0.0,
+    "right": 20.07,
+    "bottom": 32.71,
+    "left": 0.0
+   },
+   "bustAspect": 1.189
+  },
+  "CHA_URNCofficer_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.39,
+    "w": 75.44,
+    "h": 99.61
+   },
+   "aspectBody": 0.757,
+   "components": 12,
+   "bust": {
+    "top": 0.39,
+    "right": 24.17,
+    "bottom": 31.83,
+    "left": 0.39
+   },
+   "bustAspect": 1.114
+  },
+  "CHA_Ussery_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 51.56,
+    "y": 0.78,
+    "w": 47.9,
+    "h": 85.4
+   },
+   "aspectBody": 0.561,
+   "components": 34,
+   "bust": {
+    "top": 0.78,
+    "right": 0.54,
+    "bottom": 41.1,
+    "left": 51.56
+   },
+   "bustAspect": 0.825
+  },
+  "CHA_V3_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 26.17,
+    "w": 59.62,
+    "h": 25.05
+   },
+   "aspectBody": 2.38,
+   "components": 5,
+   "bust": {
+    "top": 26.17,
+    "right": 39.21,
+    "bottom": 56.75,
+    "left": 1.17
+   },
+   "bustAspect": 3.5
+  },
+  "cha_vector_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 25.98,
+    "y": 8.01,
+    "w": 49.46,
+    "h": 90.67
+   },
+   "aspectBody": 0.546,
+   "components": 19,
+   "bust": {
+    "top": 8.01,
+    "right": 24.56,
+    "bottom": 30.29,
+    "left": 25.98
+   },
+   "bustAspect": 0.802
+  },
+  "CHA_Vepley_Paradeus_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.52,
+    "y": 5.86,
+    "w": 50.24,
+    "h": 92.43
+   },
+   "aspectBody": 0.544,
+   "components": 134,
+   "bust": {
+    "top": 5.86,
+    "right": 46.24,
+    "bottom": 31.24,
+    "left": 3.52
+   },
+   "bustAspect": 0.799
+  },
+  "CHA_Vepley_Rest_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.34,
+    "y": 7.23,
+    "w": 47.31,
+    "h": 89.89
+   },
+   "aspectBody": 0.526,
+   "components": 143,
+   "bust": {
+    "top": 7.23,
+    "right": 50.34,
+    "bottom": 31.6,
+    "left": 2.34
+   },
+   "bustAspect": 0.774
+  },
+  "cha_vepley_sr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 33.98,
+    "y": 10.35,
+    "w": 44.78,
+    "h": 79.93
+   },
+   "aspectBody": 0.56,
+   "components": 6,
+   "bust": {
+    "top": 10.35,
+    "right": 21.24,
+    "bottom": 35.25,
+    "left": 33.98
+   },
+   "bustAspect": 0.824
+  },
+  "CHA_Vepley_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 3.71,
+    "y": 6.45,
+    "w": 54.15,
+    "h": 92.04
+   },
+   "aspectBody": 0.588,
+   "components": 139,
+   "bust": {
+    "top": 6.45,
+    "right": 42.14,
+    "bottom": 30.92,
+    "left": 3.71
+   },
+   "bustAspect": 0.865
+  },
+  "CHA_Vera_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.37,
+    "y": 0.98,
+    "w": 55.71,
+    "h": 98.29
+   },
+   "aspectBody": 0.567,
+   "components": 45,
+   "bust": {
+    "top": 0.98,
+    "right": 42.92,
+    "bottom": 32.14,
+    "left": 1.37
+   },
+   "bustAspect": 0.834
+  },
+  "CHA_Vladimir_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.93,
+    "y": 2.73,
+    "w": 41.46,
+    "h": 78.37
+   },
+   "aspectBody": 0.529,
+   "components": 32,
+   "bust": {
+    "top": 2.73,
+    "right": 55.62,
+    "bottom": 43.93,
+    "left": 2.93
+   },
+   "bustAspect": 0.778
+  },
+  "CHA_Voymastina_SSR_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 78.76,
+    "h": 96.73
+   },
+   "aspectBody": 0.814,
+   "components": 30,
+   "bust": {
+    "top": 0.2,
+    "right": 21.04,
+    "bottom": 33.98,
+    "left": 0.2
+   },
+   "bustAspect": 1.197
+  },
+  "cha_voymastina_ssr_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 28.91,
+    "y": 6.64,
+    "w": 44.97,
+    "h": 93.36
+   },
+   "aspectBody": 0.482,
+   "components": 9,
+   "bust": {
+    "top": 6.64,
+    "right": 26.12,
+    "bottom": 29.83,
+    "left": 28.91
+   },
+   "bustAspect": 0.708
+  },
+  "cha_welrod_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 19.14,
+    "y": 9.77,
+    "w": 53.17,
+    "h": 84.23
+   },
+   "aspectBody": 0.631,
+   "components": 18,
+   "bust": {
+    "top": 9.77,
+    "right": 27.69,
+    "bottom": 32.91,
+    "left": 19.14
+   },
+   "bustAspect": 0.928
+  },
+  "CHA_WildHunt__01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 8.59,
+    "y": 14.84,
+    "w": 72.9,
+    "h": 85.16
+   },
+   "aspectBody": 0.856,
+   "components": 5,
+   "bust": {
+    "top": 14.84,
+    "right": 18.51,
+    "bottom": 27.2,
+    "left": 8.59
+   },
+   "bustAspect": 1.259
+  },
+  "CHA_Wolfgang_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.2,
+    "w": 63.53,
+    "h": 99.8
+   },
+   "aspectBody": 0.636,
+   "components": 135,
+   "bust": {
+    "top": 0.2,
+    "right": 36.47,
+    "bottom": 31.89,
+    "left": 0.0
+   },
+   "bustAspect": 0.936
+  },
+  "CHA_WomanA_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 0.39,
+    "w": 82.67,
+    "h": 99.61
+   },
+   "aspectBody": 0.83,
+   "components": 107,
+   "bust": {
+    "top": 0.39,
+    "right": 16.36,
+    "bottom": 31.83,
+    "left": 0.98
+   },
+   "bustAspect": 1.22
+  },
+  "CHA_Yakov_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 2.15,
+    "w": 97.51,
+    "h": 96.53
+   },
+   "aspectBody": 1.01,
+   "components": 46,
+   "bust": {
+    "top": 2.15,
+    "right": 1.32,
+    "bottom": 32.16,
+    "left": 1.17
+   },
+   "bustAspect": 1.485
+  },
+  "CHA_Yellow_FemaleWorker_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 5.66,
+    "y": 0.78,
+    "w": 56.49,
+    "h": 99.22
+   },
+   "aspectBody": 0.569,
+   "components": 16,
+   "bust": {
+    "top": 0.78,
+    "right": 37.84,
+    "bottom": 31.7,
+    "left": 5.66
+   },
+   "bustAspect": 0.837
+  },
+  "CHA_Yellow_GuardFemale_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 6.84,
+    "y": 0.39,
+    "w": 68.8,
+    "h": 99.61
+   },
+   "aspectBody": 0.691,
+   "components": 20,
+   "bust": {
+    "top": 0.39,
+    "right": 24.37,
+    "bottom": 31.83,
+    "left": 6.84
+   },
+   "bustAspect": 1.016
+  },
+  "CHA_Yellow_GuardMale_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.56,
+    "y": 0.39,
+    "w": 61.38,
+    "h": 99.61
+   },
+   "aspectBody": 0.616,
+   "components": 11,
+   "bust": {
+    "top": 0.39,
+    "right": 37.06,
+    "bottom": 31.83,
+    "left": 1.56
+   },
+   "bustAspect": 0.906
+  },
+  "CHA_Yellow_NormalBoy01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 53.52,
+    "y": 0.0,
+    "w": 40.09,
+    "h": 100.0
+   },
+   "aspectBody": 0.401,
+   "components": 11,
+   "bust": {
+    "top": 0.0,
+    "right": 6.4,
+    "bottom": 31.95,
+    "left": 53.52
+   },
+   "bustAspect": 0.59
+  },
+  "CHA_Yellow_NormalFemale01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.0,
+    "w": 63.53,
+    "h": 100.0
+   },
+   "aspectBody": 0.635,
+   "components": 15,
+   "bust": {
+    "top": 0.0,
+    "right": 36.28,
+    "bottom": 31.95,
+    "left": 0.2
+   },
+   "bustAspect": 0.934
+  },
+  "CHA_Yellow_NormalGirl01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 38.72,
+    "h": 99.8
+   },
+   "aspectBody": 0.388,
+   "components": 12,
+   "bust": {
+    "top": 0.2,
+    "right": 61.08,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 0.571
+  },
+  "CHA_Yellow_NormalMale01_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.0,
+    "w": 44.97,
+    "h": 100.0
+   },
+   "aspectBody": 0.45,
+   "components": 12,
+   "bust": {
+    "top": 0.0,
+    "right": 54.83,
+    "bottom": 31.95,
+    "left": 0.2
+   },
+   "bustAspect": 0.661
+  },
+  "CHA_Yellow_OldNormalFemale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.2,
+    "w": 66.06,
+    "h": 99.8
+   },
+   "aspectBody": 0.662,
+   "components": 11,
+   "bust": {
+    "top": 0.2,
+    "right": 33.94,
+    "bottom": 31.89,
+    "left": 0.0
+   },
+   "bustAspect": 0.973
+  },
+  "CHA_Yellow_OldNormalMale01_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.39,
+    "y": 0.0,
+    "w": 67.04,
+    "h": 100.0
+   },
+   "aspectBody": 0.67,
+   "components": 9,
+   "bust": {
+    "top": 0.0,
+    "right": 32.57,
+    "bottom": 31.95,
+    "left": 0.39
+   },
+   "bustAspect": 0.986
+  },
+  "cha_yoohee_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 23.44,
+    "y": 8.79,
+    "w": 55.32,
+    "h": 83.64
+   },
+   "aspectBody": 0.661,
+   "components": 26,
+   "bust": {
+    "top": 8.79,
+    "right": 21.24,
+    "bottom": 34.29,
+    "left": 23.44
+   },
+   "bustAspect": 0.973
+  },
+  "CHA_YoungWorker_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.2,
+    "y": 0.2,
+    "w": 38.72,
+    "h": 99.8
+   },
+   "aspectBody": 0.388,
+   "components": 17,
+   "bust": {
+    "top": 0.2,
+    "right": 61.08,
+    "bottom": 31.89,
+    "left": 0.2
+   },
+   "bustAspect": 0.571
+  },
+  "cha_zhaohui_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 5.47,
+    "y": 0.59,
+    "w": 87.55,
+    "h": 93.99
+   },
+   "aspectBody": 0.931,
+   "components": 149,
+   "bust": {
+    "top": 0.59,
+    "right": 6.98,
+    "bottom": 35.45,
+    "left": 5.47
+   },
+   "bustAspect": 1.37
+  },
+  "CHA_Zimmermann_NPC_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 2.54,
+    "y": 1.56,
+    "w": 69.38,
+    "h": 98.44
+   },
+   "aspectBody": 0.705,
+   "components": 65,
+   "bust": {
+    "top": 1.56,
+    "right": 28.08,
+    "bottom": 31.45,
+    "left": 2.54
+   },
+   "bustAspect": 1.037
+  },
+  "CHA_Zimmermann_NPC_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 1.17,
+    "y": 2.15,
+    "w": 70.17,
+    "h": 97.12
+   },
+   "aspectBody": 0.722,
+   "components": 42,
+   "bust": {
+    "top": 2.15,
+    "right": 28.66,
+    "bottom": 31.76,
+    "left": 1.17
+   },
+   "bustAspect": 1.062
+  },
+  "greencat": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 29.69,
+    "y": 5.47,
+    "w": 52.0,
+    "h": 70.75
+   },
+   "aspectBody": 0.735,
+   "components": 147,
+   "bust": {
+    "top": 5.47,
+    "right": 18.31,
+    "bottom": 46.37,
+    "left": 29.69
+   },
+   "bustAspect": 1.081
+  },
+  ".png": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 31.25,
+    "y": 10.94,
+    "w": 35.99,
+    "h": 85.21
+   },
+   "aspectBody": 0.422,
+   "components": 17,
+   "bust": {
+    "top": 10.94,
+    "right": 32.76,
+    "bottom": 31.07,
+    "left": 31.25
+   },
+   "bustAspect": 0.621
+  },
+  "cha_agent_03": {
+   "w": 1518,
+   "h": 1845,
+   "bbox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 100.0,
+    "h": 99.89
+   },
+   "aspectBody": 0.824,
+   "components": 3,
+   "bust": {
+    "top": 0.0,
+    "right": 0.0,
+    "bottom": 32.02,
+    "left": 0.0
+   },
+   "bustAspect": 1.211
+  },
+  "cha_colphne_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 38.09,
+    "y": 7.81,
+    "w": 32.28,
+    "h": 84.81
+   },
+   "aspectBody": 0.381,
+   "components": 18,
+   "bust": {
+    "top": 7.81,
+    "right": 29.64,
+    "bottom": 34.46,
+    "left": 38.09
+   },
+   "bustAspect": 0.56
+  },
+  "cha_destroyer_02": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 23.24,
+    "y": 18.95,
+    "w": 49.85,
+    "h": 79.93
+   },
+   "aspectBody": 0.624,
+   "components": 8,
+   "bust": {
+    "top": 18.95,
+    "right": 26.9,
+    "bottom": 26.65,
+    "left": 23.24
+   },
+   "bustAspect": 0.917
+  },
+  "cha_destroyer_npc_sp": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 23.24,
+    "y": 18.95,
+    "w": 49.85,
+    "h": 79.93
+   },
+   "aspectBody": 0.624,
+   "components": 8,
+   "bust": {
+    "top": 18.95,
+    "right": 26.9,
+    "bottom": 26.65,
+    "left": 23.24
+   },
+   "bustAspect": 0.917
+  },
+  "cha_konny_suit_nyto_01": {
+   "w": 1024,
+   "h": 1024,
+   "bbox": {
+    "x": 16.41,
+    "y": 36.13,
+    "w": 67.29,
+    "h": 27.83
+   },
+   "aspectBody": 2.418,
+   "components": 1,
+   "bust": {
+    "top": 36.13,
+    "right": 16.31,
+    "bottom": 44.84,
+    "left": 16.41
+   },
+   "bustAspect": 3.555
+  },
+  "cha_masshelena_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 0.98,
+    "y": 23.24,
+    "w": 79.74,
+    "h": 70.36
+   },
+   "aspectBody": 1.133,
+   "components": 15,
+   "bust": {
+    "top": 23.24,
+    "right": 19.29,
+    "bottom": 28.86,
+    "left": 0.98
+   },
+   "bustAspect": 1.667
+  },
+  "cha_mityl_ssr_01": {
+   "w": 2048,
+   "h": 2048,
+   "bbox": {
+    "x": 17.38,
+    "y": 16.41,
+    "w": 46.73,
+    "h": 78.76
+   },
+   "aspectBody": 0.593,
+   "components": 4,
+   "bust": {
+    "top": 16.41,
+    "right": 35.89,
+    "bottom": 29.99,
+    "left": 17.38
+   },
+   "bustAspect": 0.873
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "Version": 3,
+ "FileReferences": {
+  "Moc": "CHA_Sweeper_NPC_01.moc3",
+  "Textures": [
+   "CHA_Sweeper_NPC_01.2048/texture_00.png"
+  ],
+  "DisplayInfo": "CHA_Sweeper_NPC_01.cdi3.json",
+  "Expressions": [
+   {
+    "Name": "Angry",
+    "File": "expressions/EMO_Sweeper_Angry_01.exp3.json"
+   },
+   {
+    "Name": "Bored",
+    "File": "expressions/EMO_Sweeper_Bored_01.exp3.json"
+   },
+   {
+    "Name": "Cry",
+    "File": "expressions/EMO_Sweeper_Cry_01.exp3.json"
+   },
+   {
+    "Name": "Happy",
+    "File": "expressions/EMO_Sweeper_Happy_01.exp3.json"
+   },
+   {
+    "Name": "Idle",
+    "File": "expressions/EMO_Sweeper_Idle_01.exp3.json"
+   },
+   {
+    "Name": "Injury",
+    "File": "expressions/EMO_Sweeper_Injury_01.exp3.json"
+   },
+   {
+    "Name": "Ridicule",
+    "File": "expressions/EMO_Sweeper_Ridicule_01.exp3.json"
+   },
+   {
+    "Name": "Serious",
+    "File": "expressions/EMO_Sweeper_Serious_01.exp3.json"
+   },
+   {
+    "Name": "Shy",
+    "File": "expressions/EMO_Sweeper_Shy_01.exp3.json"
+   },
+   {
+    "Name": "Smile",
+    "File": "expressions/EMO_Sweeper_Smile_01.exp3.json"
+   },
+   {
+    "Name": "Sorrow",
+    "File": "expressions/EMO_Sweeper_Sorrow_01.exp3.json"
+   },
+   {
+    "Name": "Surprised",
+    "File": "expressions/EMO_Sweeper_Surprised_01.exp3.json"
+   }
+  ],
+  "Motions": {
+   "": [
+    {
+     "File": "motions/motions/Mouthopen_10s.motion3.json",
+     "FadeInTime": 0,
+     "FadeOutTime": 0
+    },
+    {
+     "File": "motions/motions/Mouthopen_2s.motion3.json",
+     "FadeInTime": 0,
+     "FadeOutTime": 0
+    },
+    {
+     "File": "motions/motions/Mouthopen_5s.motion3.json",
+     "FadeInTime": 0,
+     "FadeOutTime": 0
+    }
+   ]
+  }
+ },
+ "Groups": [
+  {
+   "Target": "Parameter",
+   "Name": "LipSync",
+   "Ids": [
+    "ParamMouthOpenY"
+   ]
+  },
+  {
+   "Target": "Parameter",
+   "Name": "EyeBlink",
+   "Ids": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen"
+   ]
+  }
+ ],
+ "HitAreas": []
+}

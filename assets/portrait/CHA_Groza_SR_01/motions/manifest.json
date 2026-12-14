@@ -1,0 +1,11 @@
+{
+ "_comment": "由 tools/dump_live2d_motions.py 生成；items[state] 是本地导出动作。authoritative=false 表示该角色 animationData 原本没有此 state，曲线取自同名的其它角色发布数据（参数集按 cdi3 交集校验）。",
+ "items": {
+  "ntp": {
+   "authoritative": true,
+   "file": "motions/NTP.motion3.json",
+   "sha1": "0a8e8ea66bb995788ce9920b196c33c403d0c209",
+   "source": "animationData.clip"
+  }
+ }
+}

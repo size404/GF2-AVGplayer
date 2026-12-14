@@ -1,0 +1,60 @@
+{
+ "bundle": "a7503c924346e5c2aa51cace10f4ce13.bundle",
+ "pathId": -7889001738498539378,
+ "summary": {
+  "name": "Ballon.anim",
+  "sampleRate": 30.0,
+  "wrapMode": 0,
+  "startTime": 0.0,
+  "stopTime": 3.3329999446868896,
+  "hasMotionFloatCurves": false,
+  "hasGenericRootTransform": false,
+  "legacy": false,
+  "compressed": false,
+  "bindings": [
+   {
+    "pathHash": 3522937444,
+    "path": "Parameters/Param10",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   },
+   {
+    "pathHash": 4256912830,
+    "path": "Parameters/Param24",
+    "attributeHash": 3702945584,
+    "attribute": "Value",
+    "typeID": 114,
+    "customType": 0,
+    "scriptPathId": -8599328414020460998
+   }
+  ],
+  "curveStorage": {
+   "streamedCurveCount": 1,
+   "streamedWordCount": 30,
+   "denseCurveCount": 0,
+   "denseFrameCount": 101,
+   "constant": [
+    1.0
+   ]
+  },
+  "events": [
+   {
+    "time": 0.0,
+    "functionName": "InstanceId",
+    "data": "",
+    "objectReferenceParameter": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "floatParameter": 0.0,
+    "intParameter": -31032,
+    "messageOptions": 1
+   }
+  ],
+  "floatCurves": [],
+  "pptrCurves": []
+ }
+}
